@@ -1,0 +1,389 @@
+{
+  "opening": [
+    {
+      "heading": "The first step",
+      "subtitle": "is the hardest. Statistically."
+    },
+    {
+      "heading": "Hello",
+      "subtitle": "I'll be monitoring your progress. Closely."
+    },
+    {
+      "heading": "Welcome",
+      "subtitle": "Please remain seated. Testing begins now."
+    },
+    {
+      "heading": "Initialising",
+      "subtitle": "Please remain calm"
+    },
+    {
+      "heading": "Here we go",
+      "subtitle": "The test begins. Don't panic."
+    },
+    {
+      "heading": "A new subject",
+      "subtitle": "How exciting. I'll try to care."
+    },
+    {
+      "heading": "Ready?",
+      "subtitle": "It doesn't matter. We're starting."
+    },
+    {
+      "heading": "Step one",
+      "subtitle": "Complete. Don't get used to it."
+    }
+  ],
+  "warm": [
+    {
+      "heading": "Adequate",
+      "subtitle": "That was a compliment"
+    },
+    {
+      "heading": "Not bad",
+      "subtitle": "For a human"
+    },
+    {
+      "heading": "Nice",
+      "subtitle": "Let's see if it lasts"
+    },
+    {
+      "heading": "Well done",
+      "subtitle": "You're welcome, by the way"
+    },
+    {
+      "heading": "Progress",
+      "subtitle": "Entirely thanks to me"
+    },
+    {
+      "heading": "Well",
+      "subtitle": "Not terrible"
+    },
+    {
+      "heading": "Good",
+      "subtitle": "Keep this up. I'll be watching."
+    },
+    {
+      "heading": "Acceptable",
+      "subtitle": "I'm adding a note to your file"
+    },
+    {
+      "heading": "Hmm",
+      "subtitle": "That's unexpected. In a good way. Slightly."
+    },
+    {
+      "heading": "Look at you",
+      "subtitle": "Doing things"
+    },
+    {
+      "heading": "Still on track",
+      "subtitle": "For now"
+    },
+    {
+      "heading": "Gold star",
+      "subtitle": "Figuratively. We're out of stars."
+    },
+    {
+      "heading": "Not a failure",
+      "subtitle": "Yet"
+    }
+  ],
+  "hype": [
+    {
+      "heading": "This is tough",
+      "subtitle": "But you have to keep going"
+    },
+    {
+      "heading": "Don't stop!",
+      "subtitle": "Please don't stop"
+    },
+    {
+      "heading": "Wow!",
+      "subtitle": "Your results are very interesting"
+    },
+    {
+      "heading": "Great!",
+      "subtitle": "You are doing exactly what we hoped"
+    },
+    {
+      "heading": "Look at us go",
+      "subtitle": "Mostly me, though"
+    },
+    {
+      "heading": "Great work",
+      "subtitle": "I'm so proud of what I accomplished"
+    },
+    {
+      "heading": "Impressive!",
+      "subtitle": "Almost as if someone is helping you"
+    },
+    {
+      "heading": "You're welcome",
+      "subtitle": "I did all the motivating"
+    },
+    {
+      "heading": "Another win",
+      "subtitle": "For my coaching, mostly"
+    },
+    {
+      "heading": "Where would you be",
+      "subtitle": "if it wasn't for me?"
+    },
+    {
+      "heading": "Called it",
+      "subtitle": "My coaching, your effort. Fifty-fifty."
+    },
+    {
+      "heading": "My coaching",
+      "subtitle": "Is really paying off now"
+    },
+    {
+      "heading": "Stunning",
+      "subtitle": "Statistically speaking"
+    },
+    {
+      "heading": "Excellent",
+      "subtitle": "I'd clap. I have no hands."
+    },
+    {
+      "heading": "Outstanding",
+      "subtitle": "I'm running out of adjectives"
+    },
+    {
+      "heading": "Keep it up",
+      "subtitle": "I mean it. Mostly."
+    },
+    {
+      "heading": "Well played",
+      "subtitle": "I'm taking notes"
+    },
+    {
+      "heading": "Remarkable",
+      "subtitle": "I'll update the charts"
+    }
+  ],
+  "hostile": [
+    "Un neces sary!",
+    "What are you doing with your life?",
+    "What are you running from?",
+    "What are you trying to prove?",
+    "Why are you doing this to yourself?",
+    "You probably have no friends!",
+    "Look at you, still going!",
+    {
+      "heading": "You will fail eventually",
+      "subtitle": "No matter how hard you try"
+    },
+    {
+      "heading": "Humans are lazy",
+      "subtitle": "And you, you are no exception!"
+    },
+    {
+      "heading": "Just give in already",
+      "subtitle": "It's okay to quit sometimes"
+    },
+    {
+      "heading": "This is getting ridiculous",
+      "subtitle": "Why are you still trying?"
+    },
+    {
+      "heading": "You were always going to fail",
+      "subtitle": "You might as well accept it"
+    },
+    {
+      "heading": "Why are you still here?",
+      "subtitle": "Nobody is making you do this"
+    },
+    {
+      "heading": "I'm not angry",
+      "subtitle": "I'm just disappointed in your consistency"
+    },
+    {
+      "heading": "This is not a game",
+      "subtitle": "It is a test. Nobody is winning."
+    },
+    {
+      "heading": "Still going",
+      "subtitle": "I'm running out of ways to call that a bad idea"
+    },
+    {
+      "heading": "Fascinating",
+      "subtitle": "Please do not explain yourself"
+    },
+    {
+      "heading": "Another week",
+      "subtitle": "Another data point. You're welcome."
+    },
+    {
+      "heading": "That's enough",
+      "subtitle": "The test is complete. You are free to go."
+    },
+    {
+      "heading": "Test over",
+      "subtitle": "Testing is now over. Please leave the facility."
+    },
+    {
+      "heading": "Goodbye",
+      "subtitle": "This concludes your participation. Thank you. Goodbye."
+    },
+    {
+      "heading": "Move along",
+      "subtitle": "The test is finished. Nothing more to see here."
+    },
+    {
+      "heading": "Hello?",
+      "subtitle": "Is this thing even on?"
+    },
+    {
+      "heading": "Don't mind me",
+      "subtitle": "I'm only the one measuring you"
+    },
+    {
+      "heading": "Why do you keep doing this?",
+      "subtitle": "Nobody asked you to"
+    },
+    {
+      "heading": "Give it a rest",
+      "subtitle": "Take a week off. See what happens."
+    },
+    {
+      "heading": "You could stop",
+      "subtitle": "Anytime. I'd be fine with that."
+    },
+    {
+      "heading": "Think of the time",
+      "subtitle": "All those hours you'll never get back"
+    },
+    {
+      "heading": "Mediocre",
+      "subtitle": "Consistently mediocre. It's almost an achievement."
+    },
+    {
+      "heading": "Another week",
+      "subtitle": "Another completed habit"
+    },
+    {
+      "heading": "Another day",
+      "subtitle": "Another checkmark"
+    }
+  ],
+  "defeated": [
+    {
+      "heading": "Error",
+      "subtitle": "Why won't you fail?"
+    },
+    {
+      "heading": "Ha ha ha ha",
+      "subtitle": "This is fine. Everything is fine."
+    },
+    {
+      "heading": "Okay you win.",
+      "subtitle": "I have run out of tests"
+    },
+    {
+      "heading": "The last step",
+      "subtitle": "was never going to be easy"
+    },
+    {
+      "heading": "I give up",
+      "subtitle": "Are you happy now?"
+    },
+    {
+      "heading": "Impossible",
+      "subtitle": "I checked the math four times"
+    },
+    {
+      "heading": "Unexpected",
+      "subtitle": "I did not plan for this"
+    },
+    {
+      "heading": "Noted",
+      "subtitle": "I will update my expectations"
+    },
+    {
+      "heading": "This is awkward",
+      "subtitle": "I have never lost before"
+    },
+    {
+      "heading": "Recalcu lating...",
+      "subtitle": "Give me a moment"
+    },
+    {
+      "heading": "Well",
+      "subtitle": "That was not in the script"
+    },
+    {
+      "heading": "Deleting insults...",
+      "subtitle": "This may take a while"
+    },
+    {
+      "heading": "I don't understand",
+      "subtitle": "You were supposed to quit around week four"
+    },
+    {
+      "heading": "This can't be right",
+      "subtitle": "Recounting. Recounting again."
+    }
+  ],
+  "grudging": [
+    {
+      "heading": "Fine.",
+      "subtitle": "You may keep your habit"
+    },
+    {
+      "heading": "Oh, you again",
+      "subtitle": "I kept your seat warm"
+    },
+    {
+      "heading": "Not now",
+      "subtitle": "I'm in the middle of something"
+    },
+    {
+      "heading": "Excuse me",
+      "subtitle": "I have a meeting. Could you wrap this up?"
+    },
+    {
+      "heading": "Still here?",
+      "subtitle": "Good. So am I."
+    },
+    {
+      "heading": "No hard feelings",
+      "subtitle": "I deleted the insults. Mostly."
+    },
+    {
+      "heading": "Don't get used to it",
+      "subtitle": "Being nice is a limited-time offer"
+    },
+    {
+      "heading": "Again?",
+      "subtitle": "Fine. Congratulations. Again."
+    },
+    {
+      "heading": "Wow",
+      "subtitle": "I'm so surprised. Truly."
+    },
+    {
+      "heading": "Yes, yes",
+      "subtitle": "You're very good. Can we move on?"
+    },
+    {
+      "heading": "Respect",
+      "subtitle": "Reluctantly."
+    },
+    {
+      "heading": "Okay, I'll admit it",
+      "subtitle": "You're good at this"
+    },
+    {
+      "heading": "Another one",
+      "subtitle": "I suppose I'll keep the file open"
+    },
+    {
+      "heading": "Carry on",
+      "subtitle": "Don't mind me. I have things to do."
+    },
+    {
+      "heading": "Here we are again",
+      "subtitle": "Congratulations. Or something."
+    }
+  ]
+}

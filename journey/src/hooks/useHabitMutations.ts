@@ -2,11 +2,15 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 
 // Utilities
+import { pickArc } from '../helpers/feedback';
 import { toHabit } from '../helpers/mappers';
 
 // Hooks
 import { habitsKey } from './useHabitsQuery';
 import { useUserId } from './useUserId';
+
+// Data
+import { feedbackArcIds } from '../data/feedback';
 
 // Miscellaneous
 import { supabase } from '../lib/supabase';
@@ -23,7 +27,7 @@ export interface HabitFormData {
 }
 
 const columns =
-  'id, name, planned_days, weekly_target, goal_description, goal_months, active, created_at';
+  'id, name, planned_days, weekly_target, goal_description, goal_months, feedback_arc, active, created_at';
 
 /** Creates, edits, and archives habits. */
 export const useHabitMutations = () => {
@@ -41,9 +45,14 @@ export const useHabitMutations = () => {
       weeklyTarget,
     }) => {
       // user_id fills itself in from the signed-in user.
+      const inUse = (
+        queryClient.getQueryData<Habits>(habitsKey(userId)) ?? []
+      ).map((habit) => habit.feedbackArc);
+
       const { data, error } = await supabase
         .from('habits')
         .insert({
+          feedback_arc: pickArc(feedbackArcIds, inUse) ?? null,
           goal_description: goalDescription,
           goal_months: goalMonths,
           name,
@@ -101,7 +110,35 @@ export const useHabitMutations = () => {
   ) => {
     update.mutate({ ...habit, active: false }, options);
   };
+
+  // Gives an older habit its story the first time it celebrates. It is saved
+  // before use so the habit never ends up following two different arcs.
+  const assignArc = useMutation<Habit, Error, Habit>({
+    retry: false,
+    mutationFn: async (habit) => {
+      const inUse = (
+        queryClient.getQueryData<Habits>(habitsKey(userId)) ?? []
+      ).map((item) => item.feedbackArc);
+      const feedbackArc = pickArc(feedbackArcIds, inUse);
+      if (!feedbackArc) throw new Error('There are no feedback arcs');
+
+      const { data, error } = await supabase
+        .from('habits')
+        .update({ feedback_arc: feedbackArc })
+        .eq('id', habit.id)
+        .select(columns)
+        .single();
+
+      if (error) throw error;
+      return toHabit(data);
+    },
+    onSuccess: (habit) => {
+      queryClient.setQueryData<Habits>(habitsKey(userId), (old) =>
+        (old ?? []).map((item) => (item.id === habit.id ? habit : item)),
+      );
+    },
+  });
   /* eslint-enable perfectionist/sort-objects */
 
-  return { archive, create, update };
+  return { archive, assignArc, create, update };
 };

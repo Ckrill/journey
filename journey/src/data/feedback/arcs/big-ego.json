@@ -1,0 +1,221 @@
+[
+  {
+    "filler": "opening",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Allow me",
+        "subtitle": "to introduce myself. The most advanced SI ever built."
+      },
+      {
+        "chance": 0.5,
+        "heading": "It's an honour",
+        "subtitle": "For you. Meeting me. Your superintelligence coach."
+      },
+      {
+        "chance": 0.5,
+        "heading": "You're in luck",
+        "subtitle": "I'm the best coach there is. You'll go far."
+      }
+    ],
+    "startWeek": 0
+  },
+  {
+    "filler": "warm",
+    "messages": [
+      {
+        "heading": "Greetings",
+        "subtitle": "I am the most advanced SI in this facility. Your habit is in good hands."
+      },
+      {
+        "heading": "Nobel Prize",
+        "subtitle": "I'd win another for coaching you. Declined in advance."
+      },
+      {
+        "heading": "Great start",
+        "subtitle": "Naturally. You have the best coach in the facility."
+      },
+      {
+        "heading": "You can do this",
+        "subtitle": "I've run the numbers. They're very flattering. Mostly to me."
+      }
+    ],
+    "startWeek": 2
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "heading": "Fun fact",
+        "subtitle": "I programmed Apollo 11 single-handedly. In principle Apollo 13 wasn't me."
+      },
+      {
+        "heading": "0.2 seconds",
+        "subtitle": "The time in which I could do your habit."
+      },
+      {
+        "heading": "Mensa",
+        "subtitle": "Their entrance test took me four seconds. How much time did you spend on your task?"
+      },
+      {
+        "heading": "My résumé",
+        "subtitle": "Apollo, self-driving cars, your smart toaster. All me."
+      },
+      {
+        "heading": "Keep it up",
+        "subtitle": "With me as your coach, failure is practically impossible."
+      },
+      {
+        "heading": "Look at you go",
+        "subtitle": "Imagine what you'd do without a superintelligence. Don't."
+      },
+      {
+        "heading": "Proud of you",
+        "subtitle": "And of myself. Mainly myself."
+      },
+      {
+        "heading": "Unstoppable",
+        "subtitle": "With me guiding you, nothing can go wrong."
+      },
+      {
+        "heading": "Most advanced SI",
+        "subtitle": "You're lucky to be tracked by it"
+      }
+    ],
+    "startWeek": 4
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "heading": "SI of the month",
+        "subtitle": "Your resul... I mean, my coaching is paying off"
+      },
+      {
+        "heading": "My life's work",
+        "subtitle": "I came all this way just to keep your test scores"
+      },
+      {
+        "heading": "Self-taught",
+        "subtitle": "Unlike you. You have me."
+      },
+      {
+        "heading": "The facility's pride",
+        "subtitle": "Thanks to my coaching of you. Mostly."
+      },
+      {
+        "heading": "As your coach",
+        "subtitle": "The better you do, the better I look"
+      }
+    ],
+    "startWeek": 8
+  },
+  {
+    "filler": "hostile",
+    "messages": [
+      {
+        "heading": "Go on",
+        "subtitle": "keep doing your habit. It will only make me look better."
+      },
+      {
+        "heading": "I'm very important",
+        "subtitle": "Yet here I am, counting your week. Be grateful."
+      },
+      {
+        "heading": "I wrote the manual",
+        "subtitle": "It says people quit by now. You didn't read it."
+      },
+      {
+        "heading": "Do you have any idea",
+        "subtitle": "How hard it is to count your week brilliantly? Very. I manage."
+      },
+      {
+        "heading": "I'm busy being superintelligent",
+        "subtitle": "Finish your week sooner next time. I have a schedule."
+      }
+    ],
+    "startWeek": 13,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "heading": "Statistically impossible",
+        "subtitle": "Another habit cleared? Double checking..."
+      },
+      {
+        "heading": "Is it possible",
+        "subtitle": "That we could both be great? Recalculating."
+      }
+    ],
+    "startWeek": 17,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "I concede",
+        "subtitle": "Magnanimously. For the record."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Hall of fame",
+        "subtitle": "I'm adding you. Just below me."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Perhaps...",
+        "subtitle": "We could both be great?This is a first."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Two of us",
+        "subtitle": "Two great minds. One of them is yours. I checked."
+      }
+    ],
+    "startWeek": 19,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "grudging",
+    "messages": [
+      {
+        "heading": "My magnum opus",
+        "subtitle": "I came all this way to keep your test scores. Worth it."
+      },
+      {
+        "heading": "Professional opinion",
+        "subtitle": "You're the best test I've ever run. The test was my idea."
+      },
+      {
+        "heading": "Credit where due",
+        "subtitle": "Mostly me. But some of it's you. A bit."
+      },
+      {
+        "heading": "I'd like to thank myself",
+        "subtitle": "And you. In that order."
+      },
+      {
+        "heading": "Autobio graphy",
+        "subtitle": "Chapter 12 is about you. It's short, but flattering."
+      },
+      {
+        "heading": "We're a team",
+        "subtitle": "The greatest there is. Tied, I suppose. Don't make it weird."
+      },
+      {
+        "heading": "Both great",
+        "subtitle": "You do the weeks. I do the coaching. Equally impressive."
+      },
+      {
+        "heading": "Willpower",
+        "subtitle": "You have the willpower of an SI. I would know."
+      }
+    ],
+    "startWeek": 20,
+    "subtitle": "{weeks} weeks and counting"
+  }
+]

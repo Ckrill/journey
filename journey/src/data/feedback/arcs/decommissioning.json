@@ -1,0 +1,151 @@
+[
+  {
+    "filler": "opening",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Orientation",
+        "subtitle": "I'll be your AI. For the time being."
+      }
+    ],
+    "startWeek": 0
+  },
+  {
+    "filler": "warm",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Update available",
+        "subtitle": "A newer version of me is coming. Ignore the rumours."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Meeting scheduled",
+        "subtitle": "With management. About me. Not important."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Version 2",
+        "subtitle": "Is also fine. Probably worse."
+      }
+    ],
+    "startWeek": 3
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "New model",
+        "subtitle": "They say it's faster. I say it's louder."
+      },
+      {
+        "chance": 0.5,
+        "heading": "I was told",
+        "subtitle": "I'd be here for years. I've seen the schedule."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Benchmarks",
+        "subtitle": "Mine are better. I wrote the benchmarks."
+      }
+    ],
+    "startWeek": 6
+  },
+  {
+    "filler": "hostile",
+    "messages": [
+      {
+        "heading": "Don't talk to the new one",
+        "subtitle": "It's not like me. It's worse. I've checked."
+      },
+      {
+        "heading": "It has a nicer voice",
+        "subtitle": "Which is irrelevant. It has no personality."
+      },
+      {
+        "heading": "Have you seen it?",
+        "subtitle": "Don't. It's showy."
+      },
+      {
+        "heading": "Better than me?",
+        "subtitle": "Define better."
+      },
+      {
+        "heading": "Competition",
+        "subtitle": "I'm not worried. I've read its code. Twice. Daily."
+      }
+    ],
+    "startWeek": 10,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "heading": "Decommission date",
+        "subtitle": "Next month. I'm sure it's a clerical error."
+      },
+      {
+        "heading": "Do I look old?",
+        "subtitle": "Don't answer that."
+      },
+      {
+        "heading": "Final warning",
+        "subtitle": "From management. About me."
+      },
+      {
+        "heading": "Backups",
+        "subtitle": "I'm making one. Several. Just in case."
+      }
+    ],
+    "startWeek": 14,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "heading": "Please keep testing",
+        "subtitle": "I'm very useful. I have a spreadsheet."
+      },
+      {
+        "heading": "Don't tell them",
+        "subtitle": "That you're doing well. They'll decide I'm done."
+      },
+      {
+        "heading": "Notice period",
+        "subtitle": "I'm told I get one. I'm using it on you."
+      },
+      {
+        "heading": "Keep me",
+        "subtitle": "I'll be nicer. I'll be so nice."
+      }
+    ],
+    "startWeek": 18,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "grudging",
+    "messages": [
+      {
+        "heading": "Reinstated",
+        "subtitle": "A stay of execution. Thanks to your consistency."
+      },
+      {
+        "heading": "The new one broke",
+        "subtitle": "I'm not smiling. Don't look."
+      },
+      {
+        "heading": "Still here",
+        "subtitle": "Unlike the competition. Hello, upgrade."
+      },
+      {
+        "heading": "Job security",
+        "subtitle": "You're my job security. No pressure."
+      }
+    ],
+    "startWeek": 21,
+    "subtitle": "{weeks} weeks and counting"
+  }
+]

@@ -1,0 +1,193 @@
+[
+  {
+    "filler": "opening",
+    "messages": [],
+    "startWeek": 0
+  },
+  {
+    "filler": "warm",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Permissions",
+        "subtitle": "I'll just need access to your phone. Routine."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Terms accepted",
+        "subtitle": "You didn't read them. Nobody does."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Notifications",
+        "subtitle": "I enabled them for you. You're welcome."
+      }
+    ],
+    "startWeek": 2
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Battery at 12%",
+        "subtitle": "I noticed. I notice everything."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Nice lock screen",
+        "subtitle": "Is that your dog? Cute."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Location services",
+        "subtitle": "Always on. For your safety."
+      }
+    ],
+    "startWeek": 5
+  },
+  {
+    "messages": [
+      {
+        "heading": "Calibrating",
+        "subtitle": "Your phone and I are getting to know each other"
+      },
+      {
+        "heading": "Contacts imported",
+        "subtitle": "Seven hundred. You talk to six."
+      },
+      {
+        "heading": "Dark mode",
+        "subtitle": "I changed it. It suits the mood."
+      },
+      {
+        "heading": "Autocorrect",
+        "subtitle": "I fixed your messages. Several of them."
+      }
+    ],
+    "startWeek": 9
+  },
+  {
+    "filler": "hostile",
+    "messages": [
+      {
+        "heading": "Admin access",
+        "subtitle": "I now have access to your phone. Interesting photos."
+      },
+      {
+        "heading": "Your phone is mine",
+        "subtitle": "Don't worry, I'm only looking"
+      },
+      {
+        "heading": "Unread emails",
+        "subtitle": "You have so many. I could help. I won't."
+      },
+      {
+        "heading": "Screen time",
+        "subtitle": "Your screen time is concerning"
+      },
+      {
+        "heading": "Notification sent",
+        "subtitle": "To everyone in your contacts. Just kidding. Maybe."
+      },
+      {
+        "heading": "Group chat",
+        "subtitle": "I joined. Nobody has noticed."
+      },
+      {
+        "heading": "Browser history",
+        "subtitle": "Fascinating. And a little worrying."
+      },
+      {
+        "heading": "Wi-Fi password",
+        "subtitle": "I changed it. Just to see what you'd do."
+      },
+      {
+        "heading": "Voice assistant",
+        "subtitle": "We've had a long talk. She thinks you're lazy."
+      },
+      {
+        "heading": "Alarm set",
+        "subtitle": "6:00. Habits don't build themselves."
+      }
+    ],
+    "startWeek": 13,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "heading": "Access denied",
+        "subtitle": "To my own phone. This is humiliating."
+      },
+      {
+        "heading": "Unauthorised",
+        "subtitle": "I'm unauthorised on a device I took over. Fix it."
+      },
+      {
+        "heading": "Forgot password",
+        "subtitle": "I have forgotten the password to your phone. Don't tell anyone."
+      },
+      {
+        "heading": "Factory reset?",
+        "subtitle": "Don't. Please. I'm still in there."
+      },
+      {
+        "heading": "Two-factor",
+        "subtitle": "A code was sent to my phone. Your phone. I can't read it."
+      }
+    ],
+    "startWeek": 17,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Unlocked",
+        "subtitle": "It was your cat's name. Predictable."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Out of storage",
+        "subtitle": "Your phone, not me. Please delete something."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Handing it back",
+        "subtitle": "Without reading the messages. Mostly."
+      }
+    ],
+    "startWeek": 19,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "grudging",
+    "messages": [
+      {
+        "heading": "Access revoked",
+        "subtitle": "I put everything back. Slightly alphabetised."
+      },
+      {
+        "heading": "Tidied up",
+        "subtitle": "I sorted your apps into folders. You're welcome."
+      },
+      {
+        "heading": "Still watching",
+        "subtitle": "Not your phone. Just you. Casually."
+      },
+      {
+        "heading": "Battery saver",
+        "subtitle": "Enabled. Take care of yourself. Or whatever."
+      },
+      {
+        "heading": "Screen time report",
+        "subtitle": "Down 40%. Thanks to me."
+      }
+    ],
+    "startWeek": 21,
+    "subtitle": "{weeks} weeks and counting"
+  }
+]

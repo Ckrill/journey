@@ -12,6 +12,8 @@ create table habits (
   -- optional goal: what it looks like, and the estimated months to reach it
   goal_description text not null default '' check (char_length(goal_description) <= 500),
   goal_months smallint check (goal_months between 1 and 600),
+  -- the feedback story this habit follows; null until its next celebration
+  feedback_arc text check (char_length(feedback_arc) <= 50),
   active boolean not null default true,
   created_at timestamptz not null default now(),
   unique (id, user_id)

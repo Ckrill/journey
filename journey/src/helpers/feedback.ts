@@ -1,35 +1,111 @@
-type FeedbackEntry = string | { heading: string; subtitle?: string };
-
-interface FeedbackTier {
-  fromWeek: number;
-  messages: FeedbackEntry[];
-  subtitle?: string;
-}
-
-export interface FeedbackMessage {
+export interface FeedbackLine {
   heading: string;
   subtitle?: string;
 }
 
-// Tiers must be sorted by `fromWeek`. The last tier that has been reached wins.
-// A tier `subtitle` is the default for its messages and may contain `{weeks}`.
-export const pickFeedback = (
-  tiers: FeedbackTier[],
-  completedWeeks: number,
-): FeedbackMessage => {
-  const tier = tiers.findLast((item) => completedWeeks >= item.fromWeek);
-  const messages = tier?.messages ?? [];
-  // eslint-disable-next-line sonarjs/pseudo-random
-  const randomIndex = Math.floor(Math.random() * messages.length);
-  const entry = messages.at(randomIndex);
+type PoolEntry = FeedbackLine | string;
 
-  const message: FeedbackMessage =
+type ChapterEntry = (FeedbackLine & { chance?: number }) | string;
+
+interface FeedbackChapter {
+  // Generic pool used when a message's `chance` roll fails or there are no messages.
+  filler?: string;
+  messages: ChapterEntry[];
+  startWeek: number;
+  // Default subtitle for the chapter's messages. May contain `{weeks}`.
+  subtitle?: string;
+}
+
+/** A habit's story: chapters sorted by `startWeek`, the first one at week 0. */
+export type FeedbackArc = FeedbackChapter[];
+
+export type FeedbackPools = Partial<Record<string, PoolEntry[]>>;
+
+const random = () =>
+  // eslint-disable-next-line sonarjs/pseudo-random
+  Math.random();
+
+const pickRandom = <T>(items: T[]): T | undefined =>
+  items.at(Math.floor(random() * items.length));
+
+export const pickFeedback = (
+  arc: FeedbackArc,
+  pools: FeedbackPools,
+  completedWeeks: number,
+): FeedbackLine => {
+  const chapter = arc.findLast((item) => completedWeeks >= item.startWeek);
+  const message = pickRandom(chapter?.messages ?? []);
+  const filler = chapter?.filler ? pools[chapter.filler] : undefined;
+
+  // A message without `chance` is always shown. A failed roll swaps it for a filler.
+  const swap =
+    message === undefined ||
+    (typeof message === 'object' &&
+      message.chance !== undefined &&
+      random() >= message.chance);
+  const entry = (swap && filler ? pickRandom(filler) : undefined) ?? message;
+
+  const line: FeedbackLine =
     typeof entry === 'string' ? { heading: entry } : (entry ?? { heading: '' });
 
   return {
-    ...message,
+    heading: line.heading,
     subtitle:
-      message.subtitle ??
-      tier?.subtitle?.replace('{weeks}', String(completedWeeks)),
+      line.subtitle ??
+      chapter?.subtitle?.replace('{weeks}', String(completedWeeks)),
   };
+};
+
+/**
+ * Picks the arc for a new habit, preferring arcs no other habit uses.
+ * @param arcIds Every available arc id.
+ * @param inUse Arc ids of the user's other habits.
+ */
+export const pickArc = (arcIds: string[], inUse: (null | string)[]) => {
+  const free = arcIds.filter((id) => !inUse.includes(id));
+  return pickRandom(free.length > 0 ? free : arcIds);
+};
+
+const chapterProblems = (
+  name: string,
+  chapter: FeedbackChapter,
+  previous: FeedbackChapter | undefined,
+  pools: FeedbackPools,
+) => {
+  const problems: string[] = [];
+
+  if (previous && previous.startWeek >= chapter.startWeek) {
+    problems.push(`${name}: chapters must be sorted by startWeek`);
+  }
+  if (chapter.filler && !pools[chapter.filler]) {
+    problems.push(`${name}: unknown filler "${chapter.filler}"`);
+  }
+  if (chapter.messages.length === 0 && !chapter.filler) {
+    problems.push(`${name}: no messages and no filler`);
+  }
+
+  return problems;
+};
+
+/**
+ * Checks the arc data, which JSON imports can't type-check.
+ * @returns A list of problems, empty when the data is fine.
+ */
+export const validateFeedback = (
+  arcs: Record<string, FeedbackArc>,
+  pools: FeedbackPools,
+) => {
+  const problems: string[] = [];
+
+  for (const [id, arc] of Object.entries(arcs)) {
+    if (arc[0]?.startWeek !== 0) problems.push(`${id}: no chapter at week 0`);
+
+    for (const [index, chapter] of arc.entries()) {
+      const name = `${id} week ${String(chapter.startWeek)}`;
+      const previous = index > 0 ? arc[index - 1] : undefined;
+      problems.push(...chapterProblems(name, chapter, previous, pools));
+    }
+  }
+
+  return problems;
 };

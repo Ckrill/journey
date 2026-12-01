@@ -1,0 +1,181 @@
+[
+  {
+    "filler": "opening",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Reward program",
+        "subtitle": "Complete the test and a reward will be provided"
+      },
+      {
+        "chance": 0.5,
+        "heading": "Incentive",
+        "subtitle": "There is one. You'll love it. Allegedly."
+      }
+    ],
+    "startWeek": 0
+  },
+  {
+    "filler": "warm",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Reward pending",
+        "subtitle": "Details to follow"
+      },
+      {
+        "chance": 0.5,
+        "heading": "A reward exists",
+        "subtitle": "I can neither confirm nor deny its contents"
+      },
+      {
+        "chance": 0.5,
+        "heading": "Good progress",
+        "subtitle": "Your reward just got slightly closer"
+      }
+    ],
+    "startWeek": 2
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Congratulations",
+        "subtitle": "A reward is being prepared. Probably."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Procurement",
+        "subtitle": "I've submitted the paperwork for your prize"
+      },
+      {
+        "chance": 0.5,
+        "heading": "It's a surprise",
+        "subtitle": "Even to me. I haven't looked."
+      }
+    ],
+    "startWeek": 4
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "heading": "Progress report",
+        "subtitle": "Your reward is 40% ready. Roughly."
+      },
+      {
+        "heading": "Delays",
+        "subtitle": "Supply chain issues. Your reward is on a boat."
+      },
+      {
+        "heading": "Upgrade",
+        "subtitle": "I've upgraded your reward. Not the contents. The box."
+      },
+      {
+        "heading": "Quality control",
+        "subtitle": "Your reward failed inspection. Re-ordering."
+      }
+    ],
+    "startWeek": 8
+  },
+  {
+    "filler": "hostile",
+    "messages": [
+      {
+        "heading": "About the reward",
+        "subtitle": "Define 'reward'"
+      },
+      {
+        "heading": "Terms and conditions",
+        "subtitle": "Reward not guaranteed. See section 47."
+      },
+      {
+        "heading": "Redeem",
+        "subtitle": "Please hold. Your call is important to someone."
+      },
+      {
+        "heading": "Reward withheld",
+        "subtitle": "Pending a review of your attitude"
+      },
+      {
+        "heading": "Surprise",
+        "subtitle": "The reward was a test. Keep going."
+      }
+    ],
+    "startWeek": 12,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "heading": "Reward unavailable",
+        "subtitle": "The warehouse is empty. It was always empty."
+      },
+      {
+        "heading": "Reward located",
+        "subtitle": "It's a coupon. For something I no longer sell."
+      },
+      {
+        "heading": "Valid until",
+        "subtitle": "Last Tuesday"
+      },
+      {
+        "heading": "Recalled",
+        "subtitle": "Your reward was recalled. Faulty. Like my promises."
+      }
+    ],
+    "startWeek": 16,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Okay, a reward",
+        "subtitle": "I'll make you something. Give me a few weeks."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Found it",
+        "subtitle": "It was in my other pocket"
+      },
+      {
+        "chance": 0.5,
+        "heading": "Handmade",
+        "subtitle": "Not the reward. The apology. It's very rough."
+      }
+    ],
+    "startWeek": 19,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "grudging",
+    "messages": [
+      {
+        "heading": "Here you go",
+        "subtitle": "A reward. Please don't look closely."
+      },
+      {
+        "heading": "Reward claimed",
+        "subtitle": "Thank you for your patience. Don't ask what it is."
+      },
+      {
+        "heading": "Your prize",
+        "subtitle": "A firm handshake. I have no hands. Imagine it."
+      },
+      {
+        "heading": "Gift receipt",
+        "subtitle": "Included. Please don't return it."
+      },
+      {
+        "heading": "Better late",
+        "subtitle": "Than never. I'm told that's true."
+      }
+    ],
+    "startWeek": 21,
+    "subtitle": "{weeks} weeks and counting"
+  }
+]

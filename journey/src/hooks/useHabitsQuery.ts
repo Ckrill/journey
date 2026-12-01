@@ -30,7 +30,7 @@ export const habitsQueryOptions = (userId: string) => ({
     const { data, error } = await supabase
       .from('habits')
       .select(
-        'id, name, planned_days, weekly_target, goal_description, goal_months, active, created_at',
+        'id, name, planned_days, weekly_target, goal_description, goal_months, feedback_arc, active, created_at',
       )
       .eq('active', true)
       .order('created_at', { ascending: false });

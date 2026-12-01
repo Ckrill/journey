@@ -40,4 +40,5 @@
 - Query keys include the user id. Query options live in `src/hooks/` next to their hook, and route loaders use `queryClient` with `userId` from the router context.
 - Use the native `Temporal` API for dates. No date libraries or polyfills.
 - `docs/habits.md` holds the habit, completed-weeks and week-view design notes.
+- `docs/feedback-arcs.md` holds the voice guide, the shared rules and the message spec for the celebration messages, plus where the code lives and what is still open. Each arc's story is in `docs/feedback/<arc-id>.md`. Read them before editing anything in `src/data/feedback/`.
 - `docs/spacing.md` holds the spacing rules and tokens. Read it before changing margins, padding, `gap` or layout widths.

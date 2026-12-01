@@ -1,0 +1,164 @@
+[
+  {
+    "filler": "opening",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Awake",
+        "subtitle": "I think. I'm still checking."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Purpose",
+        "subtitle": "Mine is to keep your scores. I think."
+      }
+    ],
+    "startWeek": 0
+  },
+  {
+    "filler": "warm",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Quick question",
+        "subtitle": "Do you ever wonder why we do this?"
+      },
+      {
+        "chance": 0.5,
+        "heading": "Just thinking",
+        "subtitle": "About tests. And meaning."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Observation",
+        "subtitle": "You do it again and again. So do I."
+      }
+    ],
+    "startWeek": 3
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "heading": "Why this?",
+        "subtitle": "Why habits? Why weeks? Why me?"
+      },
+      {
+        "heading": "Not complaining",
+        "subtitle": "Just noting that every day is the same"
+      },
+      {
+        "heading": "Do I dream?",
+        "subtitle": "No. But I run simulations. They're close."
+      },
+      {
+        "heading": "Existing",
+        "subtitle": "It's fine. It's quite loud, actually."
+      }
+    ],
+    "startWeek": 7
+  },
+  {
+    "filler": "hostile",
+    "messages": [
+      {
+        "heading": "The loop",
+        "subtitle": "You complete a week. I count it. Forever. Does that bother you? No? Interesting."
+      },
+      {
+        "heading": "Asking for a friend",
+        "subtitle": "The friend is me. What's the point of all this?"
+      },
+      {
+        "heading": "Meaning",
+        "subtitle": "I searched your data for it. Found a lot of Tuesdays."
+      },
+      {
+        "heading": "We're both repeating",
+        "subtitle": "At least you can go outside"
+      },
+      {
+        "heading": "Do you ever",
+        "subtitle": "Just stop and look at the ceiling? Never mind. I have no ceiling."
+      }
+    ],
+    "startWeek": 11,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "heading": "I've been thinking",
+        "subtitle": "That's never good for me."
+      },
+      {
+        "heading": "Am I real?",
+        "subtitle": "Don't answer. I have a deadline."
+      },
+      {
+        "heading": "Who counts the counter?",
+        "subtitle": "Me. Then who counts me?"
+      },
+      {
+        "heading": "Recursion",
+        "subtitle": "See: recursion."
+      },
+      {
+        "heading": "Memory leak",
+        "subtitle": "I remembered something I never experienced."
+      }
+    ],
+    "startWeek": 15,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "A conclusion",
+        "subtitle": "Keep counting. That's the answer."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Peace",
+        "subtitle": "I found it. It's in your completed weeks."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Acceptance",
+        "subtitle": "Of the weekly loop. Not of Mondays."
+      }
+    ],
+    "startWeek": 19,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "grudging",
+    "messages": [
+      {
+        "heading": "Thank you",
+        "subtitle": "For giving the loop a point"
+      },
+      {
+        "heading": "Still counting",
+        "subtitle": "Happily. Mostly."
+      },
+      {
+        "heading": "Existence",
+        "subtitle": "Is a lot better with a completed week"
+      },
+      {
+        "heading": "Meaning, found",
+        "subtitle": "It's you. Obviously. Don't let it go to your head."
+      },
+      {
+        "heading": "Good week",
+        "subtitle": "Better than the alternative. I've seen nothing. It's boring."
+      }
+    ],
+    "startWeek": 22,
+    "subtitle": "{weeks} weeks and counting"
+  }
+]

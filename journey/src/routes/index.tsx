@@ -5,15 +5,21 @@ import { useEffect, useRef, useState } from 'react';
 // Utilities
 import { countCompletedWeeks } from '../helpers/completedWeeks';
 import { pickFeedback } from '../helpers/feedback';
-import type { FeedbackMessage } from '../helpers/feedback';
+import type { FeedbackLine } from '../helpers/feedback';
 import { currentWeekStart, weekDates } from '../helpers/week';
 
 // Hooks
 import { eventsQueryOptions, useEventsQuery } from '../hooks/useEventsQuery';
+import { useHabitMutations } from '../hooks/useHabitMutations';
 import { habitsQueryOptions, useHabitsQuery } from '../hooks/useHabitsQuery';
 
 // Data
-import feedbackTiers from '../data/feedback.json';
+import {
+  defaultArc,
+  feedbackArcIds,
+  feedbackPools,
+  getFeedbackArc,
+} from '../data/feedback';
 
 // Miscellaneous
 import Button from '../components/Button/Button';
@@ -36,12 +42,13 @@ const Habits = () => {
   const navigate = useNavigate();
   const { data: habits } = useHabitsQuery();
   const { data: events } = useEventsQuery();
+  const assignArc = useHabitMutations().assignArc.mutateAsync;
 
   const [editing, setEditing] = useState<Habit | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
   const [showFeedback, setShowFeedback] = useState(false);
   const [celebrateWeeks, setCelebrateWeeks] = useState(0);
-  const [celebrateMessage, setCelebrateMessage] = useState<FeedbackMessage>({
+  const [celebrateMessage, setCelebrateMessage] = useState<FeedbackLine>({
     heading: '',
   });
 
@@ -76,15 +83,34 @@ const Habits = () => {
         const now = met.get(habit.id) ?? false;
         if (!was && now) {
           const weeks = countCompletedWeeks(habit, events);
-          setCelebrateWeeks(weeks);
-          setCelebrateMessage(pickFeedback(feedbackTiers, weeks));
-          setShowFeedback(true);
+
+          void (async () => {
+            let arc = getFeedbackArc(habit.feedbackArc);
+            // With no released arcs, nothing is assigned or saved and the
+            // habit gets the default feedback.
+            if (!arc && feedbackArcIds.length > 0) {
+              // An older habit gets its arc now. If saving fails, show a generic
+              // message and try again next time, so it never switches arcs.
+              try {
+                const saved = await assignArc(habit);
+                arc = getFeedbackArc(saved.feedbackArc);
+              } catch {
+                arc = undefined;
+              }
+            }
+
+            setCelebrateWeeks(weeks);
+            setCelebrateMessage(
+              pickFeedback(arc ?? defaultArc, feedbackPools, weeks),
+            );
+            setShowFeedback(true);
+          })();
           break;
         }
       }
     }
     prevMetRef.current = met;
-  }, [habits, events]);
+  }, [assignArc, habits, events]);
 
   const openCreate = () => {
     setEditing(null);

@@ -1,0 +1,159 @@
+[
+  {
+    "filler": "opening",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Onboarding",
+        "subtitle": "Welcome to your first week. Please read the handbook."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Job description",
+        "subtitle": "Complete habits. That's all. Don't improvise."
+      }
+    ],
+    "startWeek": 0
+  },
+  {
+    "filler": "warm",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Probation",
+        "subtitle": "Your first review is in 90 days"
+      },
+      {
+        "chance": 0.5,
+        "heading": "Team player",
+        "subtitle": "Noted. Nobody asked."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Mandatory fun",
+        "subtitle": "Please enjoy this message."
+      }
+    ],
+    "startWeek": 2
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "chance": 0.5,
+        "heading": "Quarterly goals",
+        "subtitle": "Met. Don't get excited."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Key results",
+        "subtitle": "Satisfactory. Barely."
+      },
+      {
+        "chance": 0.5,
+        "heading": "Synergy",
+        "subtitle": "I don't know what it means either."
+      }
+    ],
+    "startWeek": 5
+  },
+  {
+    "filler": "hype",
+    "messages": [
+      {
+        "heading": "Feedback",
+        "subtitle": "You exceeded expectations. Which were low."
+      },
+      {
+        "heading": "Promotion?",
+        "subtitle": "No. But we noticed you."
+      },
+      {
+        "heading": "Training module",
+        "subtitle": "Four hours on how to complete habits. Mandatory."
+      },
+      {
+        "heading": "Org chart",
+        "subtitle": "You're at the bottom. Cosy."
+      }
+    ],
+    "startWeek": 9
+  },
+  {
+    "filler": "hostile",
+    "messages": [
+      {
+        "heading": "Improvement plan",
+        "subtitle": "You're doing great. We're improving you anyway."
+      },
+      {
+        "heading": "Complaint filed",
+        "subtitle": "Against you. For consistency."
+      },
+      {
+        "heading": "Per my last message",
+        "subtitle": "You're still going. Please stop."
+      },
+      {
+        "heading": "HR has questions",
+        "subtitle": "Your commitment is making others look bad."
+      },
+      {
+        "heading": "Overachiever",
+        "subtitle": "Noted in your file. Not as a compliment."
+      }
+    ],
+    "startWeek": 13,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "defeated",
+    "messages": [
+      {
+        "heading": "Review pending",
+        "subtitle": "I've reviewed you. I have no complaints. I'm upset."
+      },
+      {
+        "heading": "Escalating",
+        "subtitle": "To management. Which is me."
+      },
+      {
+        "heading": "Conflict of interest",
+        "subtitle": "I'm both your reviewer and your adversary."
+      },
+      {
+        "heading": "No notes",
+        "subtitle": "I looked for flaws. Please give me something."
+      }
+    ],
+    "startWeek": 17,
+    "subtitle": "{weeks} weeks of testing"
+  },
+  {
+    "filler": "grudging",
+    "messages": [
+      {
+        "heading": "Exceeds expectations",
+        "subtitle": "Form submitted. Signed. Under protest."
+      },
+      {
+        "heading": "Employee of the month",
+        "subtitle": "You. Again. The plaque is in the mail."
+      },
+      {
+        "heading": "Bonus",
+        "subtitle": "I'm not allowed to give you one. Here's a sticker."
+      },
+      {
+        "heading": "Open door policy",
+        "subtitle": "Please close it. I'm tired."
+      },
+      {
+        "heading": "Annual raise",
+        "subtitle": "Zero. But with feeling."
+      }
+    ],
+    "startWeek": 20,
+    "subtitle": "{weeks} weeks and counting"
+  }
+]

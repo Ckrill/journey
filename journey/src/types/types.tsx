@@ -17,6 +17,7 @@ export type Weekday = Enums<'weekday'>;
 export interface Habit {
   active: boolean;
   createdAt: string;
+  feedbackArc: null | string;
   goalDescription: string;
   goalMonths: null | number;
   id: string;
