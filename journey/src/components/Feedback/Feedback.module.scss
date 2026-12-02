@@ -86,7 +86,7 @@
   font-family: var(--font-family-display);
   font-size: clamp(calc(75rem / 16), 25vw, calc(150rem / 16));
   font-weight: 900;
-  line-height: 0.9em;
+  line-height: 0.9;
   text-align: center;
   text-transform: uppercase;
   overflow-wrap: break-word;
@@ -133,6 +133,7 @@
   font-family: var(--font-family-display);
   font-size: clamp(calc(20rem / 16), 7vw, calc(50rem / 16));
   font-weight: 900;
+  line-height: 0.9;
   text-align: center;
   text-transform: uppercase;
   transform: skewY(-20deg) translateX(-100%);

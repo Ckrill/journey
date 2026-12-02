@@ -122,11 +122,11 @@ Arcs that have no milestone line yet can use an arc-neutral generic one ("a year
 
 A chapter's `messages` list holds arc lines, and a pool in `generic.json` holds generic ones. Both use the same line shape.
 
-| Field      | Required           | What it is                                                                                     |
-| ---------- | ------------------ | ---------------------------------------------------------------------------------------------- |
-| `heading`  | Yes                | The big text. A plain string is shorthand for a line with only a heading.                      |
-| `subtitle` | No                 | The sting or the explanation. Without one, the chapter's `subtitle`, then "N weeks travelled". |
-| `chance`   | No, arc lines only | A number from 0 to 1. A failed roll swaps the line for a `filler` line. See the rule below.    |
+| Field      | Required           | What it is                                                                                   |
+| ---------- | ------------------ | -------------------------------------------------------------------------------------------- |
+| `heading`  | Yes                | The big text. A plain string is shorthand for a line with only a heading.                    |
+| `subtitle` | No                 | The sting or the explanation. Without one, the chapter's `subtitle`, then a dialog fallback. |
+| `chance`   | No, arc lines only | A number from 0 to 1. A failed roll swaps the line for a `filler` line. See the rule below.  |
 
 - **Placeholder.** `{weeks}` is the only one. It becomes the habit's completed weeks. It works in a chapter's `subtitle`, and in a line's heading and subtitle once the planned code change in the checklist is made (today only the chapter subtitle works). There is no `{habit}`: the voice never names the real habit, so "about you" means your weeks and your persistence.
 - **Heading size.** The dialog picks a font size from the heading's length and its longest word, so both count. The size drops at these limits:
@@ -195,7 +195,7 @@ A habit that hasn't switched on the experimental module still needs feedback. It
   - **Week 13:** amazement at a long run ("How?!", "Is this a record?!", "Godlike!", "Never ending!").
   - **Week 26 onwards:** proud and steady ("Proud of you", "Built to last", "That's a habit"). It stays here for every later week, so it has the most lines to avoid repeating.
   - No week-52 milestone for now. It can be added later.
-- **Subtitle.** The default sets no chapter subtitle, so every line shows "N weeks travelled" from the dialog, which is also what the app calls the count elsewhere. A line may have its own subtitle, but keep them rare. The welcome lines have one each, since week 1 is the first thing a new user sees.
+- **Subtitle.** The default sets no chapter subtitle, so every line shows a fallback from the dialog: "N weeks travelled" (the name the app uses for the count elsewhere), "N weeks on the road", "N weeks and counting", "N weeks completed" or "Week N in the books". The dialog picks one at random each time it opens. A line may have its own subtitle, but keep them rare. The welcome lines have one each, since week 1 is the first thing a new user sees.
 - **Not an arc.** It is not registered in `feedbackArcIds`, so `pickArc` never assigns it and it is never stored on a habit. `index.ts` exports it as `defaultArc` and validates it with the arcs in development.
 - **Open:** the cheering chapter still holds the gamer-style hype lines from the old pool ("Hell Yeah!", "Heck Yes!", "Whack!", "Wicked Sick!"). Decide whether they stay in a friendly default.
 
@@ -205,7 +205,7 @@ A habit that hasn't switched on the experimental module still needs feedback. It
 - `src/helpers/feedback.ts`: `pickFeedback` (chapter, `chance` roll, filler, subtitle), `pickArc` (random arc, preferring unused ones) and `validateFeedback`.
 - `src/routes/index.tsx`: the celebration effect. It looks up the habit's arc, assigns one first if the habit has none, then calls `pickFeedback`.
 - `src/hooks/useHabitMutations.ts`: `create` picks the arc for a new habit, and `assignArc` gives one to an older habit.
-- `src/components/Feedback/`: the dialog. `Feedback.tsx` falls back to "N weeks travelled" when a message has no subtitle. `headingSize.ts` picks a font size from the heading length.
+- `src/components/Feedback/`: the dialog. `Feedback.tsx` holds the fallback subtitles and picks one at random each time the dialog opens, when a message has no subtitle. `headingSize.ts` picks a font size from the heading length.
 - `supabase/schema.sql`: the nullable `habits.feedback_arc text` column. It has already been added to the live database.
 
 ## Adding or changing an arc

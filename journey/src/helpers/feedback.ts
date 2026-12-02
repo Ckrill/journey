@@ -25,8 +25,11 @@ const random = () =>
   // eslint-disable-next-line sonarjs/pseudo-random
   Math.random();
 
-const pickRandom = <T>(items: T[]): T | undefined =>
-  items.at(Math.floor(random() * items.length));
+export function pickRandom<T>(items: readonly [T, ...T[]]): T;
+export function pickRandom<T>(items: readonly T[]): T | undefined;
+export function pickRandom<T>(items: readonly T[]) {
+  return items.at(Math.floor(random() * items.length));
+}
 
 export const pickFeedback = (
   arc: FeedbackArc,

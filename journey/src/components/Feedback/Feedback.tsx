@@ -1,5 +1,8 @@
 // External
-import { useEffect, useId, useRef } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
+
+// Utilities
+import { pickRandom } from '../../helpers/feedback';
 
 // Contexts
 import { useSettings } from '../../contexts/settingsContext';
@@ -7,11 +10,21 @@ import { useSettings } from '../../contexts/settingsContext';
 // Assets
 import thump from '../../assets/sounds/thump.mp3';
 
-// Utilities
 import { getHeadingSize } from './headingSize';
 
 // Styles
 import styles from './Feedback.module.scss';
+
+type FallbackSubtitle = (weeks: number, unit: string) => string;
+
+// Shown when a line has no subtitle of its own.
+const fallbackSubtitles: [FallbackSubtitle, ...FallbackSubtitle[]] = [
+  (weeks, unit) => `${String(weeks)} ${unit} travelled`,
+  (weeks, unit) => `${String(weeks)} ${unit} in the right direction`,
+  (weeks, unit) => `${String(weeks)} ${unit} and counting`,
+  (weeks, unit) => `${String(weeks)} ${unit} completed`,
+  (weeks) => `Week ${String(weeks)} is in the books`,
+];
 
 interface Props {
   completedWeeks: number;
@@ -35,6 +48,18 @@ const Feedback = ({
   const audioPlayerRef = useRef<HTMLAudioElement | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const headingId = useId();
+
+  // Pick on open, so the wording stays put while the dialog is showing.
+  const [fallbackSubtitle, setFallbackSubtitle] = useState<FallbackSubtitle>(
+    () => fallbackSubtitles[0],
+  );
+  const [wasShown, setWasShown] = useState(show);
+  if (show !== wasShown) {
+    setWasShown(show);
+    if (show) {
+      setFallbackSubtitle(() => pickRandom(fallbackSubtitles));
+    }
+  }
 
   useEffect(() => {
     if (!show) return;
@@ -93,7 +118,10 @@ const Feedback = ({
 
         <p className={styles.paragraph}>
           {subtitle ??
-            `${String(completedWeeks)} ${completedWeeks === 1 ? 'week' : 'weeks'} travelled`}
+            fallbackSubtitle(
+              completedWeeks,
+              completedWeeks === 1 ? 'week' : 'weeks',
+            )}
         </p>
       </div>
     </dialog>

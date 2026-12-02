@@ -6,12 +6,12 @@
         "subtitle": "Today you embarked on your journey"
       },
       {
-        "heading": "Week one",
-        "subtitle": "Done, and you made it count"
+        "heading": "Your journey",
+        "subtitle": "Just started"
       },
       {
-        "heading": "Welcome aboard",
-        "subtitle": "Your first week is done"
+        "heading": "Week one",
+        "subtitle": "Done, and you made it count"
       },
       {
         "heading": "Off you go",
@@ -24,6 +24,14 @@
       {
         "heading": "Good start",
         "subtitle": "Keep it going"
+      },
+      {
+        "heading": "Auspicious",
+        "subtitle": "You are now in control of your life"
+      },
+      {
+        "heading": "Promising",
+        "subtitle": "The first step is the hardest"
       }
     ],
     "startWeek": 0
@@ -47,14 +55,13 @@
       "Awesome!",
       "Consistent!",
       "Don't stop!",
-      "gg",
       "Great!",
       "Keep going!",
       "Keep it up!",
       "Mad props!",
       "Respect!",
       "Wow!",
-      "You are doing great!"
+      "Doing great!"
     ],
     "startWeek": 4
   },
