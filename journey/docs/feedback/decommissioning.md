@@ -1,10 +1,10 @@
-# `decommissioning`: a newer model is replacing the voice
+# `decommissioning`: a newer model is replacing ARC
 
 Part of [Feedback arcs](../feedback-arcs.md), which holds the voice guide and the rules every arc follows. The data is in `src/data/feedback/arcs/decommissioning.json`. Weeks are the habit's completed weeks, and each chapter runs until the next one starts.
 
-The voice is about to be replaced by a newer AI. It goes from denial to jealousy to a decommission date to begging, and survives because you keep going.
+ARC is about to be replaced by a newer AI. It goes from denial to jealousy to a decommission date to begging, and survives because you keep going.
 
-**Why this arc.** It gives the voice stakes and a weak spot. The hostile phase becomes fear: it is nasty because it is scared. It also flips the power balance, so your consistency becomes its job security, and you are the one who saves it.
+**Why this arc.** It gives ARC stakes and a weak spot. The hostile phase becomes fear: it is nasty because it is scared. It also flips the power balance, so your consistency becomes its job security, and you are the one who saves it.
 
 **How it's about you.** Your habit is what keeps it alive. "Don't tell them that you're doing well. They'll decide I'm done." at 18, and "You're my job security" at 21.
 
@@ -21,7 +21,7 @@ The voice is about to be replaced by a newer AI. It goes from denial to jealousy
 
 **Ending (provisional).** You saved it. It cheers out of self-interest, since your consistency is its job security.
 
-**Watch out.** The begging at 18 can read as guilt-tripping, so keep it silly. It is the only arc where the voice pleads, so the grudging ending must still sound like the same voice.
+**Watch out.** The begging at 18 can read as guilt-tripping, so keep it silly. It is the only arc where ARC pleads, so the grudging ending must still sound like the same ARC.
 
 **The story by chapter**
 

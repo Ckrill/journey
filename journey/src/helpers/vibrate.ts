@@ -42,6 +42,21 @@ const confettiPulses = (start: number): Pulse[] =>
     { at: 340, duration: 10 },
   ].map((pulse) => ({ ...pulse, at: start + pulse.at }));
 
+// A tremor that builds, matching the omen animation on the feedback checkbox.
+export const vibrateOmen = () => {
+  play([
+    { at: 0, duration: 10 },
+    { at: 70, duration: 15 },
+    { at: 140, duration: 20 },
+    { at: 210, duration: 25 },
+    { at: 280, duration: 30 },
+    { at: 350, duration: 40 },
+    { at: 420, duration: 50 },
+    { at: 500, duration: 60 },
+    { at: 580, duration: 70 },
+  ]);
+};
+
 const TICK_DURATION = 15;
 
 /** Ticks along with the count-up and, on a celebration, pops with the confetti. */

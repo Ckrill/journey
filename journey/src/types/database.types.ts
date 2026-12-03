@@ -21,6 +21,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           date: string
           habit_id: string
@@ -46,8 +47,9 @@ export type Database = {
       habits: {
         Row: {
           active: boolean
+          arc: string | null
+          arc_started_on: string | null
           created_at: string
-          feedback_arc: string | null
           goal_description: string
           goal_months: number | null
           id: string
@@ -56,10 +58,12 @@ export type Database = {
           user_id: string
           weekly_target: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
+          arc?: string | null
+          arc_started_on?: string | null
           created_at?: string
-          feedback_arc?: string | null
           goal_description?: string
           goal_months?: number | null
           id?: string
@@ -70,8 +74,9 @@ export type Database = {
         }
         Update: {
           active?: boolean
+          arc?: string | null
+          arc_started_on?: string | null
           created_at?: string
-          feedback_arc?: string | null
           goal_description?: string
           goal_months?: number | null
           id?: string
@@ -91,6 +96,7 @@ export type Database = {
           p256dh: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           auth: string
           created_at?: string
@@ -118,6 +124,7 @@ export type Database = {
           user_id: string
           went_well: string
         }
+        ComputedFields: never
         Insert: {
           blockers?: string
           next_steps?: string
@@ -146,6 +153,7 @@ export type Database = {
           user_id: string
           weekday: Database["public"]["Enums"]["weekday"]
         }
+        ComputedFields: never
         Insert: {
           id?: string
           kind: string
@@ -171,7 +179,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      delete_account: { Args: never; Returns: undefined }
+      delete_account: { Args: Record<PropertyKey, never>; Returns: undefined }
     }
     Enums: {
       weekday: "mon" | "tue" | "wed" | "thu" | "fri" | "sat" | "sun"

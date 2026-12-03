@@ -8,7 +8,7 @@ A reward is promised from the first week. It is prepared, delayed, upgraded, wit
 
 **How it's about you.** The reward is for you. Each week brings it "closer", the excuses escalate, at 16 you learn it never existed, and at 21 you get an absurd prize anyway. Your persistence earned something, even if it's silly.
 
-**Recurring bits.** "Reward" in nearly every heading. The voice's excuses (a boat, paperwork, a failed inspection). "Valid until / Last Tuesday" at 16. The apology at 19 and "Gift receipt" at 21.
+**Recurring bits.** "Reward" in nearly every heading. ARC's excuses (a boat, paperwork, a failed inspection). "Valid until / Last Tuesday" at 16. The apology at 19 and "Gift receipt" at 21.
 
 **Plants and payoffs (provisional).** A payoff is in a later chapter than its plant.
 

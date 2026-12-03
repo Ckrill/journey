@@ -1,8 +1,8 @@
-# `phone-hack`: the voice gets into your phone
+# `phone-hack`: ARC gets into your phone
 
 Part of [Feedback arcs](../feedback-arcs.md), which holds the voice guide and the rules every arc follows. The data is in `src/data/feedback/arcs/phone-hack.json`. Weeks are the habit's completed weeks, and each chapter runs until the next one starts.
 
-The voice asks for permissions, gets them, snoops, takes over, locks itself out of your phone, gets back in and finally hands it back.
+ARC asks for permissions, gets them, snoops, takes over, locks itself out of your phone, gets back in and finally hands it back.
 
 **Why this arc.** It is the one closest to home. The app lives on a phone, so jokes about the phone land in the hand holding it. It is its own arc because the phone hacking is a different story from the virus story, and it needs room to build.
 

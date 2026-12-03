@@ -12,8 +12,13 @@ create table habits (
   -- optional goal: what it looks like, and the estimated months to reach it
   goal_description text not null default '' check (char_length(goal_description) <= 500),
   goal_months smallint check (goal_months between 1 and 600),
-  -- the feedback story this habit follows; null until its next celebration
-  feedback_arc text check (char_length(feedback_arc) <= 50),
+  -- the feedback story this habit follows; null means the experimental
+  -- feedback module is off and the habit gets the default feedback
+  arc text check (char_length(arc) <= 50),
+  -- the Monday the story started on; the story week counts completed weeks
+  -- from there. Null exactly when arc is null.
+  arc_started_on date,
+  check ((arc is null) = (arc_started_on is null)),
   active boolean not null default true,
   created_at timestamptz not null default now(),
   unique (id, user_id)

@@ -73,6 +73,7 @@
 }
 
 .sheet {
+  position: relative;
   box-sizing: border-box;
   padding-block: var(--space-xl) var(--space-l);
   padding-inline: var(--space-l);

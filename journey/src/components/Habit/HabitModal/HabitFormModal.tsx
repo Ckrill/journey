@@ -1,9 +1,11 @@
 // External
+import clsx from 'clsx';
 import { useEffect, useId } from 'react';
-import { useForm } from 'react-hook-form';
+import { useForm, useWatch } from 'react-hook-form';
 
 // Utilities
 import { errorMessage } from '../../../helpers/errors';
+import { pickArc } from '../../../helpers/feedback';
 import { WEEKDAY_LABELS, WEEKDAYS } from '../../../helpers/week';
 
 // Hooks
@@ -11,6 +13,11 @@ import {
   type HabitFormData,
   useHabitMutations,
 } from '../../../hooks/useHabitMutations';
+import { useHabitsQuery } from '../../../hooks/useHabitsQuery';
+import { useOmen } from '../../../hooks/useOmen';
+
+// Data
+import { arcIds, getArcName } from '../../../data/feedback';
 
 // Miscellaneous
 import Button from '../../Button/Button';
@@ -23,10 +30,13 @@ import Textarea from '../../Form/Textarea/Textarea';
 import Heading from '../../Heading/Heading';
 import Modal from '../../Modal/Modal';
 import ErrorMessage from '../../Notice/ErrorMessage';
+import Omen from '../../Omen/Omen';
+import { omenShudder } from '../../Omen/omenShudder';
 import Paragraph from '../../Paragraph/Paragraph';
 import ParagraphGroup from '../../ParagraphGroup/ParagraphGroup';
 import Section from '../../Section/Section';
 import SectionContainer from '../../Section/SectionContainer';
+import FeedbackModuleField from './FeedbackModuleField';
 
 // Types
 import type { Habit } from '../../../types/types';
@@ -44,10 +54,17 @@ interface Props {
   open: boolean;
 }
 
-const HabitFormModal = ({ habit, onClose, open }: Props) => {
+const HabitFormModal = ({ habit, onClose: closeModal, open }: Props) => {
   const titleId = useId();
   const { archive, create, update } = useHabitMutations();
+  const { data: habits } = useHabitsQuery();
+  const omen = useOmen();
   const isEdit = habit !== null;
+
+  const onClose = () => {
+    omen.end();
+    closeModal();
+  };
 
   // React Query mutation objects are recreated each render, but their `reset`
   // methods are stable — depend on those, not the whole mutation.
@@ -55,12 +72,15 @@ const HabitFormModal = ({ habit, onClose, open }: Props) => {
   const { reset: resetUpdate } = update;
 
   const {
+    control,
     formState: { errors },
     handleSubmit,
     register,
     reset,
+    setValue,
   } = useForm<HabitFormData>({
     defaultValues: {
+      arc: null,
       goalDescription: '',
       goalMonths: null,
       name: '',
@@ -74,6 +94,7 @@ const HabitFormModal = ({ habit, onClose, open }: Props) => {
     resetCreate();
     resetUpdate();
     reset({
+      arc: habit?.arc ?? null,
       goalDescription: habit?.goalDescription ?? '',
       goalMonths: habit?.goalMonths ?? null,
       name: habit?.name ?? '',
@@ -95,6 +116,7 @@ const HabitFormModal = ({ habit, onClose, open }: Props) => {
       update.mutate(
         {
           ...habit,
+          arc: data.arc,
           goalDescription: data.goalDescription,
           goalMonths: data.goalMonths,
           name: data.name,
@@ -108,6 +130,20 @@ const HabitFormModal = ({ habit, onClose, open }: Props) => {
     }
   };
 
+  // Checking the box picks an arc at once, so the user sees which one it is.
+  // The habit's own arc comes back if it is checked again, so its story isn't
+  // restarted by accident.
+  const selectedArc = useWatch({ control, name: 'arc' });
+
+  const toggleFeedbackModule = (checked: boolean, source: HTMLElement) => {
+    const inUse = habits.map((item) => item.arc);
+    const arc = checked ? (habit?.arc ?? pickArc(arcIds, inUse) ?? null) : null;
+
+    setValue('arc', arc);
+    if (arc === null) omen.end();
+    else omen.play(source);
+  };
+
   const handleArchive = () => {
     if (habit) archive(habit, { onSuccess: onClose });
   };
@@ -119,6 +155,7 @@ const HabitFormModal = ({ habit, onClose, open }: Props) => {
   return (
     <Modal labelledBy={titleId} onClose={onClose} open={open}>
       <form
+        className={clsx(omen.playing && omenShudder)}
         noValidate
         onSubmit={(e) => {
           void handleSubmit(onSubmit)(e);
@@ -220,6 +257,19 @@ const HabitFormModal = ({ habit, onClose, open }: Props) => {
                 {...register('goalDescription')}
               />
 
+              {arcIds.length > 0 && (
+                <FeedbackModuleField
+                  arcName={
+                    selectedArc === null ? undefined : getArcName(selectedArc)
+                  }
+                  checked={selectedArc !== null}
+                  disabled={isPending}
+                  omen={omen.playing}
+                  onChange={toggleFeedbackModule}
+                  onOmenEnd={omen.end}
+                />
+              )}
+
               <FormActions>
                 <ButtonGroup>
                   <Button disabled={isPending} type="submit">
@@ -251,6 +301,8 @@ const HabitFormModal = ({ habit, onClose, open }: Props) => {
           </Section>
         </SectionContainer>
       </form>
+
+      <Omen origin={omen.origin} />
     </Modal>
   );
 };

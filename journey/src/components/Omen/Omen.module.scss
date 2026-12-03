@@ -1,0 +1,122 @@
+@property --ring-radius {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --hue-rotation {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  // Everything under the ring is darkened, recoloured and blurred, and the ring
+  // is tinted. The mask keeps only a band at the edge of a growing circle.
+  --ring-width: 100vmax;
+  --hue-rotation: 0deg;
+
+  background-color: color-mix(in srgb, black 10%, transparent);
+  backdrop-filter: contrast(0.7) sepia(0.1) hue-rotate(var(--hue-rotation))
+    saturate(50) brightness(1) blur(3px);
+  mask-image: radial-gradient(
+    circle at var(--origin-x) var(--origin-y),
+    transparent calc(var(--ring-radius) - var(--ring-width)),
+    #000 calc(var(--ring-radius) - var(--ring-width) / 2),
+    transparent var(--ring-radius)
+  );
+  animation: ring-out 2.4s ease-out backwards;
+}
+
+@keyframes ring-out {
+  from {
+    --ring-radius: 0px;
+    --hue-rotation: 0deg;
+
+    opacity: 1;
+  }
+
+  to {
+    --ring-radius: 200vmax;
+    --hue-rotation: 2000deg;
+
+    opacity: 0;
+  }
+}
+
+// A faint tremor that builds from nothing, as if something is stirring below,
+// then settles. It only moves sideways, so it never lands like an impact.
+.shudder {
+  animation: shudder 1.3s linear;
+}
+
+@keyframes shudder {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  10% {
+    translate: -0.17px 0;
+  }
+
+  15% {
+    translate: 0.17px 0;
+  }
+
+  20% {
+    translate: -0.33px 0;
+  }
+
+  25% {
+    translate: 0.33px 0;
+  }
+
+  30% {
+    translate: -0.5px 0;
+  }
+
+  35% {
+    translate: 0.5px 0;
+  }
+
+  40% {
+    translate: -0.67px 0;
+  }
+
+  45% {
+    translate: 0.67px 0;
+  }
+
+  50% {
+    translate: -1px 0;
+  }
+
+  55% {
+    translate: 1px 0;
+  }
+
+  60% {
+    translate: -1px 0;
+  }
+
+  65% {
+    translate: 1px 0;
+  }
+
+  75% {
+    translate: -0.5px 0;
+  }
+
+  85% {
+    translate: 0.33px 0;
+  }
+
+  92% {
+    translate: -0.17px 0;
+  }
+}

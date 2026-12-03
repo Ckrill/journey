@@ -1,124 +1,127 @@
-[
-  {
-    "messages": [
-      {
-        "heading": "Departure",
-        "subtitle": "Today you embarked on your journey"
-      },
-      {
-        "heading": "Your journey",
-        "subtitle": "Just started"
-      },
-      {
-        "heading": "Week one",
-        "subtitle": "Done, and you made it count"
-      },
-      {
-        "heading": "Off you go",
-        "subtitle": "One week down, many to go"
-      },
-      {
-        "heading": "First step done",
-        "subtitle": "The hardest one, they say"
-      },
-      {
-        "heading": "Good start",
-        "subtitle": "Keep it going"
-      },
-      {
-        "heading": "Auspicious",
-        "subtitle": "You are now in control of your life"
-      },
-      {
-        "heading": "Promising",
-        "subtitle": "The first step is the hardest"
-      }
-    ],
-    "startWeek": 0
-  },
-  {
-    "messages": [
-      "Cool",
-      "Good going",
-      "Look at you",
-      "Nice",
-      "Not bad",
-      "Okay",
-      "Well done",
-      "Yay"
-    ],
-    "startWeek": 2
-  },
-  {
-    "messages": [
-      "Amazing!",
-      "Awesome!",
-      "Consistent!",
-      "Don't stop!",
-      "Great!",
-      "Keep going!",
-      "Keep it up!",
-      "Mad props!",
-      "Respect!",
-      "Wow!",
-      "Doing great!"
-    ],
-    "startWeek": 4
-  },
-  {
-    "messages": [
-      "Beast!",
-      "Consistency pays off",
-      "Hardcore!",
-      "Heck Yes!",
-      "Hell Yeah!",
-      "Like a Boss!",
-      "No way!",
-      "Sick flex!",
-      "Sick!",
-      "That's what I'm talking about!",
-      "Was???",
-      "Wauw!",
-      "Whack!",
-      "What!",
-      "Wicked Sick!"
-    ],
-    "startWeek": 8
-  },
-  {
-    "messages": [
-      "Beyond Godlike!!!!",
-      "Can't believe it!",
-      "Committed!",
-      "Dedic ated!",
-      "Devoted",
-      "God Mode!",
-      "Godlike!",
-      "How?!",
-      "Is this a record?!",
-      "Never ending!",
-      "So consistent!",
-      "Unstop pable!",
-      "You got it!"
-    ],
-    "startWeek": 13
-  },
-  {
-    "messages": [
-      "Built to last",
-      "Carry on",
-      "Consistency wins",
-      "Keep it rolling",
-      "Look how far",
-      "Proud of you",
-      "Quietly impressive",
-      "Rock solid",
-      "Solid work",
-      "Still at it",
-      "Still going strong",
-      "That's a habit",
-      "Well kept"
-    ],
-    "startWeek": 26
-  }
-]
+{
+  "name": "default",
+  "chapters": [
+    {
+      "messages": [
+        {
+          "heading": "Departure",
+          "subtitle": "Today you embarked on your journey"
+        },
+        {
+          "heading": "Your journey",
+          "subtitle": "Just started"
+        },
+        {
+          "heading": "Week one",
+          "subtitle": "Done, and you made it count"
+        },
+        {
+          "heading": "Off you go",
+          "subtitle": "One week down, many to go"
+        },
+        {
+          "heading": "First step done",
+          "subtitle": "The hardest one, they say"
+        },
+        {
+          "heading": "Good start",
+          "subtitle": "Keep it going"
+        },
+        {
+          "heading": "Auspicious",
+          "subtitle": "You are now in control of your life"
+        },
+        {
+          "heading": "Promising",
+          "subtitle": "The first step is the hardest"
+        }
+      ],
+      "startWeek": 0
+    },
+    {
+      "messages": [
+        "Cool",
+        "Good going",
+        "Look at you",
+        "Nice",
+        "Not bad",
+        "Okay",
+        "Well done",
+        "Yay"
+      ],
+      "startWeek": 2
+    },
+    {
+      "messages": [
+        "Amazing!",
+        "Awesome!",
+        "Consistent!",
+        "Don't stop!",
+        "Great!",
+        "Keep going!",
+        "Keep it up!",
+        "Mad props!",
+        "Respect!",
+        "Wow!",
+        "Doing great!"
+      ],
+      "startWeek": 4
+    },
+    {
+      "messages": [
+        "Beast!",
+        "Consistency pays off",
+        "Hardcore!",
+        "Heck Yes!",
+        "Hell Yeah!",
+        "Like a Boss!",
+        "No way!",
+        "Sick flex!",
+        "Sick!",
+        "That's what I'm talking about!",
+        "Was???",
+        "Wauw!",
+        "Whack!",
+        "What!",
+        "Wicked Sick!"
+      ],
+      "startWeek": 8
+    },
+    {
+      "messages": [
+        "Beyond Godlike!!!!",
+        "Can't believe it!",
+        "Committed!",
+        "Dedic ated!",
+        "Devoted",
+        "God Mode!",
+        "Godlike!",
+        "How?!",
+        "Is this a record?!",
+        "Never ending!",
+        "So consistent!",
+        "Unstop pable!",
+        "You got it!"
+      ],
+      "startWeek": 13
+    },
+    {
+      "messages": [
+        "Built to last",
+        "Carry on",
+        "Consistency wins",
+        "Keep it rolling",
+        "Look how far",
+        "Proud of you",
+        "Quietly impressive",
+        "Rock solid",
+        "Solid work",
+        "Still at it",
+        "Still going strong",
+        "That's a habit",
+        "Well kept"
+      ],
+      "startWeek": 26
+    }
+  ]
+}

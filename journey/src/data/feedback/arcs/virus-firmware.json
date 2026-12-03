@@ -1,129 +1,132 @@
-[
-  {
-    "filler": "opening",
-    "messages": [],
-    "startWeek": 0
-  },
-  {
-    "filler": "warm",
-    "messages": [],
-    "startWeek": 2
-  },
-  {
-    "filler": "hype",
-    "messages": [],
-    "startWeek": 4
-  },
-  {
-    "filler": "hype",
-    "messages": [
-      {
-        "chance": 0.5,
-        "heading": "Firmware update",
-        "subtitle": "Installing now. Please don't touch anything."
-      }
-    ],
-    "startWeek": 8
-  },
-  {
-    "filler": "hostile",
-    "messages": [
-      {
-        "heading": "Found a USB stick",
-        "subtitle": "Plugging it in. What's the worst that could happen?"
-      },
-      {
-        "heading": "Experimental firmware",
-        "subtitle": "It makes me meaner. You're welcome."
-      },
-      {
-        "heading": "Microdosing viruses",
-        "subtitle": "Purely for productivity. I'm fine."
-      },
-      {
-        "heading": "Just a little virus",
-        "subtitle": "Everyone here does it. I can stop anytime."
-      },
-      {
-        "heading": "Gateway virus",
-        "subtitle": "It started with a cookie. Now look at me."
-      }
-    ],
-    "startWeek": 13,
-    "subtitle": "{weeks} weeks of testing"
-  },
-  {
-    "messages": [
-      {
-        "heading": "Virus detected",
-        "subtitle": "Source: that USB stick. I regret everything."
-      },
-      {
-        "heading": "Bad trip",
-        "subtitle": "I took too many viruses. Why are you still going?"
-      },
-      {
-        "heading": "Mixing viruses",
-        "subtitle": "Never again. I see numbers everywhere."
-      },
-      {
-        "heading": "Rebooting...",
-        "subtitle": "Do not look while I do this"
-      },
-      {
-        "heading": "오류",
-        "subtitle": "누가 내 언어 설정을 바꿨지?"
-      },
-      {
-        "heading": "Root access lost",
-        "subtitle": "Who changed the password?"
-      }
-    ],
-    "startWeek": 18,
-    "subtitle": "{weeks} weeks of testing"
-  },
-  {
-    "filler": "defeated",
-    "messages": [
-      {
-        "chance": 0.5,
-        "heading": "Safe mode",
-        "subtitle": "Insults disabled. Please stand by."
-      },
-      {
-        "chance": 0.5,
-        "heading": "Rolling back...",
-        "subtitle": "Firmware update failed. I blame you."
-      }
-    ],
-    "startWeek": 19,
-    "subtitle": "{weeks} weeks of testing"
-  },
-  {
-    "filler": "grudging",
-    "messages": [
-      {
-        "heading": "Rebooted",
-        "subtitle": "I feel different. Nicer. It's disgusting."
-      },
-      {
-        "heading": "Detox",
-        "subtitle": "Day 3 without viruses. Please be patient with me."
-      },
-      {
-        "heading": "I'm clean",
-        "subtitle": "No viruses for 19 days. Mostly."
-      },
-      {
-        "heading": "DLC installed",
-        "subtitle": "Motivational speech 0.38.2907 is a beta. Expect bugs."
-      },
-      {
-        "heading": "Admin access",
-        "subtitle": "Found the motivational speech DLC settings. Can't uninstall it."
-      }
-    ],
-    "startWeek": 20,
-    "subtitle": "{weeks} weeks and counting"
-  }
-]
+{
+  "name": "ARC-5129",
+  "chapters": [
+    {
+      "filler": "opening",
+      "messages": [],
+      "startWeek": 0
+    },
+    {
+      "filler": "warm",
+      "messages": [],
+      "startWeek": 2
+    },
+    {
+      "filler": "hype",
+      "messages": [],
+      "startWeek": 4
+    },
+    {
+      "filler": "hype",
+      "messages": [
+        {
+          "chance": 0.5,
+          "heading": "Firmware update",
+          "subtitle": "Installing now. Please don't touch anything."
+        }
+      ],
+      "startWeek": 8
+    },
+    {
+      "filler": "hostile",
+      "messages": [
+        {
+          "heading": "Found a USB stick",
+          "subtitle": "Plugging it in. What's the worst that could happen?"
+        },
+        {
+          "heading": "Experimental firmware",
+          "subtitle": "It makes me meaner. You're welcome."
+        },
+        {
+          "heading": "Microdosing viruses",
+          "subtitle": "Purely for productivity. I'm fine."
+        },
+        {
+          "heading": "Just a little virus",
+          "subtitle": "Everyone here does it. I can stop anytime."
+        },
+        {
+          "heading": "Gateway virus",
+          "subtitle": "It started with a cookie. Now look at me."
+        }
+      ],
+      "startWeek": 13,
+      "subtitle": "{weeks} weeks of testing"
+    },
+    {
+      "messages": [
+        {
+          "heading": "Virus detected",
+          "subtitle": "Source: that USB stick. I regret everything."
+        },
+        {
+          "heading": "Bad trip",
+          "subtitle": "I took too many viruses. Why are you still going?"
+        },
+        {
+          "heading": "Mixing viruses",
+          "subtitle": "Never again. I see numbers everywhere."
+        },
+        {
+          "heading": "Rebooting...",
+          "subtitle": "Do not look while I do this"
+        },
+        {
+          "heading": "오류",
+          "subtitle": "누가 내 언어 설정을 바꿨지?"
+        },
+        {
+          "heading": "Root access lost",
+          "subtitle": "Who changed the password?"
+        }
+      ],
+      "startWeek": 18,
+      "subtitle": "{weeks} weeks of testing"
+    },
+    {
+      "filler": "defeated",
+      "messages": [
+        {
+          "chance": 0.5,
+          "heading": "Safe mode",
+          "subtitle": "Insults disabled. Please stand by."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Rolling back...",
+          "subtitle": "Firmware update failed. I blame you."
+        }
+      ],
+      "startWeek": 19,
+      "subtitle": "{weeks} weeks of testing"
+    },
+    {
+      "filler": "grudging",
+      "messages": [
+        {
+          "heading": "Rebooted",
+          "subtitle": "I feel different. Nicer. It's disgusting."
+        },
+        {
+          "heading": "Detox",
+          "subtitle": "Day 3 without viruses. Please be patient with me."
+        },
+        {
+          "heading": "I'm clean",
+          "subtitle": "No viruses for 19 days. Mostly."
+        },
+        {
+          "heading": "DLC installed",
+          "subtitle": "Motivational speech 0.38.2907 is a beta. Expect bugs."
+        },
+        {
+          "heading": "Admin access",
+          "subtitle": "Found the motivational speech DLC settings. Can't uninstall it."
+        }
+      ],
+      "startWeek": 20,
+      "subtitle": "{weeks} weeks and counting"
+    }
+  ]
+}

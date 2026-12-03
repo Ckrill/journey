@@ -1,0 +1,117 @@
+.container {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  inline-size: 100%;
+}
+
+// Once checked, the row stays faintly tinted, as if something has moved in.
+.row {
+  box-sizing: border-box;
+  display: flex;
+  gap: var(--space-s);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-s) var(--space-l);
+  margin-inline: calc(-1 * var(--space-l));
+  background-color: transparent;
+  transition: background-color var(--duration-slow);
+}
+
+// The glitch fringes: a dark aubergine and a brighter violet, so the split reads
+// against the plum text.
+.arc {
+  --glitch-aubergine: #3d1042;
+  --glitch-violet: #a45ec7;
+
+  box-sizing: border-box;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-block-size: var(--size-touch-min);
+  padding-inline: var(--space-m);
+  font-family: var(--font-family-mono);
+  font-size: calc(16rem / 16);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-field);
+  background-color: var(--color-field);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--radius-base);
+  translate: 0 0;
+  transition: border-color var(--duration-slow);
+
+  .row[data-checked] & {
+    color: var(--color-brand-secondary);
+    background-color: var(--color-background);
+  }
+
+  .row:not([data-checked]) & {
+    color: var(--color-text-muted);
+    background-color: var(--color-background);
+  }
+}
+
+// The omen: the form trembles, the ring goes out and the name scrambles and
+// glitches. The row's own flare is the longest, so it ends the omen.
+.row[data-omen] {
+  animation: flare 2s ease-in;
+
+  .arc {
+    animation: glitch 1.4s steps(1);
+  }
+}
+
+@keyframes flare {
+  50% {
+    background-color: color-mix(
+      in srgb,
+      var(--color-brand-secondary) 100%,
+      transparent
+    );
+  }
+}
+
+@keyframes glitch {
+  0%,
+  100% {
+    text-shadow: none;
+    translate: 0 0;
+  }
+
+  10% {
+    text-shadow:
+      3px 0 var(--glitch-violet),
+      -3px 0 var(--glitch-aubergine);
+    translate: -3px 0;
+  }
+
+  25% {
+    text-shadow: none;
+    translate: 2px 0;
+  }
+
+  40% {
+    text-shadow:
+      -3px 0 var(--glitch-violet),
+      3px 0 var(--glitch-aubergine);
+    translate: 3px 0;
+  }
+
+  55% {
+    text-shadow: none;
+    translate: -1px 0;
+  }
+
+  70% {
+    text-shadow:
+      2px 0 var(--glitch-violet),
+      -2px 0 var(--glitch-aubergine);
+    translate: 2px 0;
+  }
+
+  85% {
+    text-shadow: none;
+    translate: 0 0;
+  }
+}

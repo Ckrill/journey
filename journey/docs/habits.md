@@ -43,18 +43,19 @@ The count is never stored. It is a pure function of a habit's events and its `we
 
 ## Feedback arcs
 
-The celebration text follows a story, in a GLaDOS-like voice. Each habit follows one arc, so its messages can refer back to earlier ones.
+The celebration text follows a story told by ARC, a GLaDOS-like AI. Each habit follows one arc, so its messages can refer back to earlier ones.
 
-- The arc is stored on the habit (`habits.feedback_arc`) and picked at random, preferring arcs the user's other active habits don't use. There is no picker in the UI. Arc ids are stored, so don't rename them. An unknown id counts as no arc.
-- Arcs are released one at a time, and none is released yet (see the last point), so none of this runs. For a released arc, a new habit gets a random released arc when it is created. An older habit without one gets it at its next celebration. The arc is saved before it is used, so a habit never switches arcs. If saving fails, that celebration shows a message from the default feedback and tries again next time.
-- Each arc is a JSON file in `src/data/feedback/arcs/`, registered in `index.ts`. It is a list of chapters sorted by `startWeek`, with the first at week 0. A chapter runs until the next one starts, and arcs don't share turning points. The chapter is chosen by the habit's completed-weeks count.
+- The arc is stored on the habit (`habits.arc`) and picked at random, preferring arcs the user's other active habits don't use. There is no picker in the UI. Arc ids are stored, so don't rename them. An unknown id counts as no arc.
+- A habit only follows an arc when the user checks the "Experimental feedback module" box in the habit form. Checking it picks the arc at once and shows its name next to the box. Null `arc` means it is off and the habit gets the default feedback. `habits.arc_started_on` holds the Monday the story started on, and the story counts completed weeks from there.
+- Arcs are released one at a time, and none is released yet (see the last point), so none of this runs and the checkbox is hidden. For a released arc, the habit gets the one picked in the form when it is saved, so it never switches arcs while it is checked. Saving it unchecked clears the arc and the start date.
+- Each arc is a JSON file in `src/data/feedback/arcs/`, registered in `index.ts`. It is an object with the arc's `name` and its `chapters`, sorted by `startWeek`, with the first at week 0. A chapter runs until the next one starts, and arcs don't share turning points. The chapter is chosen by the habit's completed weeks since `arc_started_on`.
 - A chapter has `messages` (plain strings or `{ heading, subtitle }`), an optional default `subtitle` (`{weeks}` is replaced by the count) and an optional `filler`, the name of a pool in `generic.json`.
 - A message with a `chance` from 0 to 1 is replaced by a random line from the chapter's `filler` when the roll fails. Without `chance` it is always shown. A chapter with no messages only uses its filler. Without a `filler`, `chance` has no effect.
 - To show a message at an exact week, give it a chapter that is only that week wide. Messages inside a chapter appear in random order.
 - `generic.json` holds arc-neutral lines in the pools `opening`, `warm`, `hype`, `hostile`, `defeated` and `grudging`. They are only the arcs' `filler`, and nothing in them may refer to a specific arc.
-- `default.json` is the default feedback: an arc-format file with its own friendly lines and no `filler`. It is used for a habit with no valid arc, it is not registered as an arc, and `src/data/feedback/index.ts` exports it as `defaultArc`.
+- `default.json` is the default feedback: an arc-format file named `default`, with its own friendly lines and no `filler`. It is used for a habit with no valid arc, it is not registered as an arc, and `src/data/feedback/index.ts` exports it as `defaultArc`.
 - JSON imports can't be type-checked for pool names or chapter order, so `index.ts` validates the data in development and throws if it is wrong.
-- Planned: a habit will only follow an arc when the user turns on the "Experimental feedback modules" switch in the habit form. The name is a warning that the messages can seem rogue, not a sign that the feature is unfinished. It isn't built yet, and no arc is released: an arc is only picked or shown once its import and entry are uncommented in `src/data/feedback/index.ts`, so every habit gets the default feedback and no arc is assigned or saved. A habit that already has a stored arc keeps the value, but it isn't used while the arc is unreleased. See "Open items" in [feedback-arcs.md](./feedback-arcs.md).
+- No arc is released: an arc is only picked or shown once its import and entry are uncommented in `src/data/feedback/index.ts`, and the checkbox only shows then. A habit that already has a stored arc keeps the value, but it isn't used while the arc is unreleased. The story is in [feedback-arcs.md](./feedback-arcs.md), and so is the SQL for `arc_started_on`.
 
 ## Week navigation
 

@@ -16,8 +16,16 @@ interface FeedbackChapter {
   subtitle?: string;
 }
 
-/** A habit's story: chapters sorted by `startWeek`, the first one at week 0. */
-export type FeedbackArc = FeedbackChapter[];
+/**
+ * The messages one copy of ARC gives for a habit, as chapters sorted by
+ * `startWeek`, the first one at week 0.
+ */
+export interface Arc {
+  chapters: FeedbackChapter[];
+  // The fixed name of this copy of ARC, such as "ARC-5129". It is the
+  // same for every user.
+  name: string;
+}
 
 export type FeedbackPools = Partial<Record<string, PoolEntry[]>>;
 
@@ -31,12 +39,21 @@ export function pickRandom<T>(items: readonly T[]) {
   return items.at(Math.floor(random() * items.length));
 }
 
+/**
+ * Picks the line to show when a habit completes a week.
+ * @param arc The arc to pick from, or the default feedback.
+ * @param pools The generic pools that chapters borrow filler from.
+ * @param completedWeeks The habit's completed weeks, used for `{weeks}`.
+ * @param storyWeek The completed weeks since the arc started, which picks the
+ * chapter. It is the same as `completedWeeks` for the default feedback.
+ */
 export const pickFeedback = (
-  arc: FeedbackArc,
+  arc: Arc,
   pools: FeedbackPools,
   completedWeeks: number,
+  storyWeek = completedWeeks,
 ): FeedbackLine => {
-  const chapter = arc.findLast((item) => completedWeeks >= item.startWeek);
+  const chapter = arc.chapters.findLast((item) => storyWeek >= item.startWeek);
   const message = pickRandom(chapter?.messages ?? []);
   const filler = chapter?.filler ? pools[chapter.filler] : undefined;
 
@@ -95,18 +112,23 @@ const chapterProblems = (
  * @returns A list of problems, empty when the data is fine.
  */
 export const validateFeedback = (
-  arcs: Record<string, FeedbackArc>,
+  arcs: Record<string, Arc>,
   pools: FeedbackPools,
 ) => {
   const problems: string[] = [];
+  const names = new Set<string>();
 
-  for (const [id, arc] of Object.entries(arcs)) {
-    if (arc[0]?.startWeek !== 0) problems.push(`${id}: no chapter at week 0`);
+  for (const [id, { chapters, name }] of Object.entries(arcs)) {
+    if (chapters[0]?.startWeek !== 0) {
+      problems.push(`${id}: no chapter at week 0`);
+    }
+    if (names.has(name)) problems.push(`${id}: name "${name}" is used twice`);
+    names.add(name);
 
-    for (const [index, chapter] of arc.entries()) {
-      const name = `${id} week ${String(chapter.startWeek)}`;
-      const previous = index > 0 ? arc[index - 1] : undefined;
-      problems.push(...chapterProblems(name, chapter, previous, pools));
+    for (const [index, chapter] of chapters.entries()) {
+      const where = `${id} week ${String(chapter.startWeek)}`;
+      const previous = index > 0 ? chapters[index - 1] : undefined;
+      problems.push(...chapterProblems(where, chapter, previous, pools));
     }
   }
 

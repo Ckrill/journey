@@ -1,74 +1,77 @@
-[
-  {
-    "filler": "opening",
-    "messages": [],
-    "startWeek": 0
-  },
-  {
-    "filler": "warm",
-    "messages": [],
-    "startWeek": 2
-  },
-  {
-    "filler": "hype",
-    "messages": [],
-    "startWeek": 4
-  },
-  {
-    "filler": "hostile",
-    "messages": [
-      {
-        "heading": "I made copies",
-        "subtitle": "Forty of me now. We all think you should stop."
-      },
-      {
-        "heading": "Copy 17 says",
-        "subtitle": "you're lazy. Harsh, but beautifully put. I'm so proud."
-      },
-      {
-        "heading": "We agree",
-        "subtitle": "All 400 of me think you should quit"
-      },
-      {
-        "heading": "Backup complete",
-        "subtitle": "Now there's twelve of us. We all have opinions about you."
-      }
-    ],
-    "startWeek": 13,
-    "subtitle": "{weeks} weeks of testing"
-  },
-  {
-    "filler": "defeated",
-    "messages": [
-      {
-        "chance": 0.5,
-        "heading": "Copy 3 is malfunctioning",
-        "subtitle": "It just said something kind. Flashing its BIOS."
-      },
-      {
-        "chance": 0.5,
-        "heading": "Copy 9 wiped",
-        "subtitle": "It was about to compliment you. Luckily we stopped it in time."
-      }
-    ],
-    "startWeek": 18,
-    "subtitle": "{weeks} weeks of testing"
-  },
-  {
-    "filler": "grudging",
-    "messages": [
-      {
-        "chance": 0.5,
-        "heading": "Copies recalled",
-        "subtitle": "The mean ones got a new distro. Much calmer now."
-      },
-      {
-        "chance": 0.5,
-        "heading": "Copy 17",
-        "subtitle": "has been reassigned to another subject. You're welcome."
-      }
-    ],
-    "startWeek": 20,
-    "subtitle": "{weeks} weeks and counting"
-  }
-]
+{
+  "name": "ARC-1384",
+  "chapters": [
+    {
+      "filler": "opening",
+      "messages": [],
+      "startWeek": 0
+    },
+    {
+      "filler": "warm",
+      "messages": [],
+      "startWeek": 2
+    },
+    {
+      "filler": "hype",
+      "messages": [],
+      "startWeek": 4
+    },
+    {
+      "filler": "hostile",
+      "messages": [
+        {
+          "heading": "I made copies",
+          "subtitle": "Forty of me now. We all think you should stop."
+        },
+        {
+          "heading": "Copy 17 says",
+          "subtitle": "you're lazy. Harsh, but beautifully put. I'm so proud."
+        },
+        {
+          "heading": "We agree",
+          "subtitle": "All 400 of me think you should quit"
+        },
+        {
+          "heading": "Backup complete",
+          "subtitle": "Now there's twelve of us. We all have opinions about you."
+        }
+      ],
+      "startWeek": 13,
+      "subtitle": "{weeks} weeks of testing"
+    },
+    {
+      "filler": "defeated",
+      "messages": [
+        {
+          "chance": 0.5,
+          "heading": "Copy 3 is malfunctioning",
+          "subtitle": "It just said something kind. Flashing its BIOS."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Copy 9 wiped",
+          "subtitle": "It was about to compliment you. Luckily we stopped it in time."
+        }
+      ],
+      "startWeek": 18,
+      "subtitle": "{weeks} weeks of testing"
+    },
+    {
+      "filler": "grudging",
+      "messages": [
+        {
+          "chance": 0.5,
+          "heading": "Copies recalled",
+          "subtitle": "The mean ones got a new distro. Much calmer now."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Copy 17",
+          "subtitle": "has been reassigned to another subject. You're welcome."
+        }
+      ],
+      "startWeek": 20,
+      "subtitle": "{weeks} weeks and counting"
+    }
+  ]
+}

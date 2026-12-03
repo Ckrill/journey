@@ -10,16 +10,10 @@ import { currentWeekStart, weekDates } from '../helpers/week';
 
 // Hooks
 import { eventsQueryOptions, useEventsQuery } from '../hooks/useEventsQuery';
-import { useHabitMutations } from '../hooks/useHabitMutations';
 import { habitsQueryOptions, useHabitsQuery } from '../hooks/useHabitsQuery';
 
 // Data
-import {
-  defaultArc,
-  feedbackArcIds,
-  feedbackPools,
-  getFeedbackArc,
-} from '../data/feedback';
+import { defaultArc, feedbackPools, getArc } from '../data/feedback';
 
 // Miscellaneous
 import Button from '../components/Button/Button';
@@ -42,7 +36,6 @@ const Habits = () => {
   const navigate = useNavigate();
   const { data: habits } = useHabitsQuery();
   const { data: events } = useEventsQuery();
-  const assignArc = useHabitMutations().assignArc.mutateAsync;
 
   const [editing, setEditing] = useState<Habit | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
@@ -84,33 +77,30 @@ const Habits = () => {
         if (!was && now) {
           const weeks = countCompletedWeeks(habit, events);
 
-          void (async () => {
-            let arc = getFeedbackArc(habit.feedbackArc);
-            // With no released arcs, nothing is assigned or saved and the
-            // habit gets the default feedback.
-            if (!arc && feedbackArcIds.length > 0) {
-              // An older habit gets its arc now. If saving fails, show a generic
-              // message and try again next time, so it never switches arcs.
-              try {
-                const saved = await assignArc(habit);
-                arc = getFeedbackArc(saved.feedbackArc);
-              } catch {
-                arc = undefined;
-              }
-            }
+          // A habit with the experimental module off, or with an arc that
+          // isn't released, gets the default feedback. An arc's chapter is
+          // chosen by the weeks completed since its story started.
+          const arc = getArc(habit.arc);
+          const startedOn = habit.arcStartedOn;
 
-            setCelebrateWeeks(weeks);
-            setCelebrateMessage(
-              pickFeedback(arc ?? defaultArc, feedbackPools, weeks),
-            );
-            setShowFeedback(true);
-          })();
+          setCelebrateWeeks(weeks);
+          setCelebrateMessage(
+            arc && startedOn
+              ? pickFeedback(
+                  arc,
+                  feedbackPools,
+                  weeks,
+                  countCompletedWeeks(habit, events, startedOn),
+                )
+              : pickFeedback(defaultArc, feedbackPools, weeks),
+          );
+          setShowFeedback(true);
           break;
         }
       }
     }
     prevMetRef.current = met;
-  }, [assignArc, habits, events]);
+  }, [habits, events]);
 
   const openCreate = () => {
     setEditing(null);

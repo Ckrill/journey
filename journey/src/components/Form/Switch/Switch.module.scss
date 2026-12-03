@@ -1,0 +1,88 @@
+.container {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  inline-size: 100%;
+}
+
+.field {
+  --switch-size: calc(var(--size-touch-min) * 0.75);
+  --switch-inset: calc(var(--border-width) * 2);
+  --thumb-size: calc(var(--switch-size) - var(--border-width) * 6);
+
+  position: relative;
+  display: flex;
+  gap: var(--space-m);
+  align-items: center;
+  justify-content: space-between;
+  min-block-size: var(--size-touch-min);
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+
+  &:has(.input:disabled) {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+
+.input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+  opacity: 0;
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.track {
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  inline-size: calc(var(--switch-size) * 1.75);
+  block-size: var(--switch-size);
+  padding-inline: var(--switch-inset);
+  background-color: var(--color-field);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--switch-size);
+  scale: 1;
+  transition:
+    background-color var(--duration-fast),
+    border-color var(--duration-fast),
+    scale var(--duration-rapid);
+
+  .input:checked + & {
+    background-color: var(--color-brand-secondary);
+    border-color: var(--color-brand-secondary);
+  }
+
+  .input:focus-visible + & {
+    border-color: var(--color-brand-secondary);
+    scale: var(--scale-focus-strong);
+  }
+
+  .input:enabled:active + & {
+    scale: var(--scale-press-strong);
+  }
+}
+
+.thumb {
+  flex-shrink: 0;
+  inline-size: var(--thumb-size);
+  block-size: var(--thumb-size);
+  background-color: var(--color-border-strong);
+  border-radius: 50%;
+  transition:
+    background-color var(--duration-fast),
+    translate var(--duration-fast);
+
+  .input:checked + .track & {
+    background-color: var(--color-on-ui);
+    translate: calc(var(--switch-size) * 0.75) 0;
+  }
+}

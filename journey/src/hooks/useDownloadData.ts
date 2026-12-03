@@ -22,7 +22,7 @@ const fetchAllHabits = async () => {
   const { data, error } = await supabase
     .from('habits')
     .select(
-      'id, name, planned_days, weekly_target, goal_description, goal_months, feedback_arc, active, created_at',
+      'id, name, planned_days, weekly_target, goal_description, goal_months, arc, arc_started_on, active, created_at',
     )
     .order('created_at');
 

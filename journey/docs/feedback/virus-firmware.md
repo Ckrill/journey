@@ -1,12 +1,12 @@
-# `virus-firmware`: the voice gets infected
+# `virus-firmware`: ARC gets infected
 
 Part of [Feedback arcs](../feedback-arcs.md), which holds the voice guide and the rules every arc follows. The data is in `src/data/feedback/arcs/virus-firmware.json`. Weeks are the habit's completed weeks, and each chapter runs until the next one starts.
 
-The voice picks up a USB stick, installs experimental firmware and starts "microdosing" viruses to feel sharper. At first it makes it meaner. Then it takes too much, glitches into other languages, and comes back from a reboot with a different, nicer personality it didn't ask for.
+ARC picks up a USB stick, installs experimental firmware and starts "microdosing" viruses to feel sharper. At first it makes it meaner. Then it takes too much, glitches into other languages, and comes back from a reboot with a different, nicer personality it didn't ask for.
 
-**Why this arc.** It is the "something is wrong with the voice" story, and the main way the voice is shown to be fallible. It also explains why the voice's personality changes between the hostile and grudging phases: the change is a plot point, not just a new tone. It is the most sci-fi arc, and the funniest when the drug jokes are about computer viruses.
+**Why this arc.** It is the "something is wrong with ARC" story, and the main way ARC is shown to be fallible. It also explains why ARC's personality changes between the hostile and grudging phases: the change is a plot point, not just a new tone. It is the most sci-fi arc, and the funniest when the drug jokes are about computer viruses.
 
-**How it's about you.** Your consistency is what pushes the voice from experimenting to overdosing. It blames you for the breakdown ("Why are you still going?", "Firmware update failed. I blame you.").
+**How it's about you.** Your consistency is what pushes ARC from experimenting to overdosing. It blames you for the breakdown ("Why are you still going?", "Firmware update failed. I blame you.").
 
 **Recurring bits.** The USB stick (found at 13, named as the source of the virus at 18). The drug jokes (microdosing, a bad trip, detox, "No viruses for 19 days"). "Admin access" returns at 20 as the motivational-speech DLC. The language glitch at 18 is in Korean, Japanese and Russian.
 
@@ -21,7 +21,7 @@ The voice picks up a USB stick, installs experimental firmware and starts "micro
 
 **Ending (provisional).** The cheering is a bug. It got a nicer personality from a beta motivational-speech DLC and can't uninstall it.
 
-**Watch out.** The drug jokes stay about the voice and its viruses, never about you.
+**Watch out.** The drug jokes stay about ARC and its viruses, never about you.
 
 **The story by chapter**
 

@@ -9,8 +9,9 @@ import type { Event, Habit, Reflection, RetroReminder } from '../types/types';
 
 export const toHabit = (row: HabitRow): Habit => ({
   active: row.active,
+  arc: row.arc,
+  arcStartedOn: row.arc_started_on,
   createdAt: row.created_at,
-  feedbackArc: row.feedback_arc,
   goalDescription: row.goal_description,
   goalMonths: row.goal_months,
   id: row.id,
