@@ -4,11 +4,11 @@ export const getHeadingSize = (sentence: string) => {
   const length = longestWord.length;
   let headingSize;
 
-  if (length < 5 && sentenceLength < 15) {
+  if (length < 4 && sentenceLength < 15) {
     headingSize = 'l';
-  } else if (length < 6 && sentenceLength < 18) {
+  } else if (length < 5 && sentenceLength < 18) {
     headingSize = 'm';
-  } else if (length < 7 && sentenceLength < 21) {
+  } else if (length < 6 && sentenceLength < 21) {
     headingSize = 's';
   } else if (length < 9 && sentenceLength < 27) {
     headingSize = 'xs';

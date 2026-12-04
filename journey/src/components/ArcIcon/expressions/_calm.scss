@@ -1,0 +1,57 @@
+// Calm: slow glances, a long stare and a few unhurried blinks.
+.icon[data-expression='calm'] {
+  .iris {
+    animation: calm-look 21s ease-in-out infinite;
+  }
+
+  .lids {
+    animation: calm-blink 21s ease-in-out infinite;
+  }
+}
+
+@keyframes calm-look {
+  0%,
+  8%,
+  33%,
+  58%,
+  79%,
+  100% {
+    translate: 0 0;
+  }
+
+  11%,
+  20%,
+  61%,
+  68% {
+    translate: -0.9px 0.1px;
+  }
+
+  23%,
+  30%,
+  71%,
+  76% {
+    translate: 0.9px -0.1px;
+  }
+}
+
+@keyframes calm-blink {
+  0%,
+  27%,
+  28.4%,
+  50%,
+  51.4%,
+  90%,
+  91.4%,
+  92.5%,
+  93.9%,
+  100% {
+    --close: 0;
+  }
+
+  27.7%,
+  50.7%,
+  90.7%,
+  93.2% {
+    --close: 1;
+  }
+}

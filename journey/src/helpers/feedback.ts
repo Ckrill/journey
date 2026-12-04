@@ -1,4 +1,4 @@
-export interface FeedbackLine {
+interface FeedbackLine {
   heading: string;
   subtitle?: string;
 }
@@ -7,7 +7,23 @@ type PoolEntry = FeedbackLine | string;
 
 type ChapterEntry = (FeedbackLine & { chance?: number }) | string;
 
+const expressions = [
+  'calm',
+  'glitchy',
+  'menacing',
+  'nervous',
+  'startled',
+] as const;
+
+export type Expression = (typeof expressions)[number];
+
+const isExpression = (value: string | undefined): value is Expression =>
+  expressions.some((expression) => expression === value);
+
 interface FeedbackChapter {
+  // How the ARC icon looks and behaves in this chapter. Defaults to `calm`. A
+  // string rather than `Expression`, since JSON imports can't be narrowed.
+  expression?: string;
   // Generic pool used when a message's `chance` roll fails or there are no messages.
   filler?: string;
   messages: ChapterEntry[];
@@ -39,6 +55,10 @@ export function pickRandom<T>(items: readonly T[]) {
   return items.at(Math.floor(random() * items.length));
 }
 
+export interface PickedFeedback extends FeedbackLine {
+  expression?: Expression;
+}
+
 /**
  * Picks the line to show when a habit completes a week.
  * @param arc The arc to pick from, or the default feedback.
@@ -52,7 +72,7 @@ export const pickFeedback = (
   pools: FeedbackPools,
   completedWeeks: number,
   storyWeek = completedWeeks,
-): FeedbackLine => {
+): PickedFeedback => {
   const chapter = arc.chapters.findLast((item) => storyWeek >= item.startWeek);
   const message = pickRandom(chapter?.messages ?? []);
   const filler = chapter?.filler ? pools[chapter.filler] : undefined;
@@ -69,6 +89,9 @@ export const pickFeedback = (
     typeof entry === 'string' ? { heading: entry } : (entry ?? { heading: '' });
 
   return {
+    expression: isExpression(chapter?.expression)
+      ? chapter.expression
+      : undefined,
     heading: line.heading,
     subtitle:
       line.subtitle ??
@@ -96,6 +119,9 @@ const chapterProblems = (
 
   if (previous && previous.startWeek >= chapter.startWeek) {
     problems.push(`${name}: chapters must be sorted by startWeek`);
+  }
+  if (chapter.expression !== undefined && !isExpression(chapter.expression)) {
+    problems.push(`${name}: unknown expression "${chapter.expression}"`);
   }
   if (chapter.filler && !pools[chapter.filler]) {
     problems.push(`${name}: unknown filler "${chapter.filler}"`);

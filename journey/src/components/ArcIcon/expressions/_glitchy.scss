@@ -1,0 +1,89 @@
+// Glitchy: stuck still, then jumps, smears and flickers with no easing.
+.icon[data-expression='glitchy'] {
+  animation: glitchy-flicker 8s steps(1) infinite;
+
+  .iris {
+    animation: glitchy-look 8s steps(1) infinite;
+  }
+
+  .lids {
+    animation: glitchy-blink 8s steps(1) infinite;
+  }
+}
+
+@keyframes glitchy-flicker {
+  0%,
+  31.8%,
+  58.4%,
+  80.6%,
+  100% {
+    opacity: 1;
+  }
+
+  31.4%,
+  80% {
+    opacity: 0.3;
+  }
+
+  58% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes glitchy-look {
+  0%,
+  12.6%,
+  31.8%,
+  33%,
+  58.5%,
+  100% {
+    scale: 1 1;
+    translate: 0 0;
+  }
+
+  12% {
+    scale: 1 1;
+    translate: -1.2px 0;
+  }
+
+  31% {
+    scale: 1.4 0.6;
+    translate: 1.2px -0.4px;
+  }
+
+  32.4% {
+    scale: 0.7 0.7;
+    translate: -1px 0.4px;
+  }
+
+  58% {
+    scale: 1.6 0.5;
+    translate: 0 0.6px;
+  }
+}
+
+@keyframes glitchy-blink {
+  0%,
+  31.8%,
+  45.4%,
+  58.4%,
+  80.6%,
+  81.3%,
+  100% {
+    --close: 0;
+  }
+
+  31.4% {
+    --close: 0.5;
+  }
+
+  45%,
+  58%,
+  80.9% {
+    --close: 1;
+  }
+
+  80% {
+    --close: 0.3;
+  }
+}

@@ -2,6 +2,7 @@
 import { useDecode } from '../../../hooks/useDecode';
 
 // Miscellaneous
+import ArcIcon from '../../ArcIcon/ArcIcon';
 import Checkbox from '../../Form/Checkbox/Checkbox';
 import FieldLabel from '../../Form/FieldLabel/FieldLabel';
 import FieldMessage from '../../Form/FieldMessage/FieldMessage';
@@ -35,7 +36,10 @@ const FeedbackModuleField = ({
   onChange,
   onOmenEnd,
 }: Props) => {
-  const name = useDecode(arcName ?? '', checked && omen, DECODE_DURATION);
+  const omenPlaying = checked && omen;
+  const name = useDecode(arcName ?? '', omenPlaying, DECODE_DURATION);
+
+  const awake = omenPlaying ? 'waking' : 'calm';
 
   return (
     <div className={styles.container}>
@@ -44,10 +48,7 @@ const FeedbackModuleField = ({
       <div
         className={styles.row}
         data-checked={checked || undefined}
-        data-omen={(checked && omen) || undefined}
-        onAnimationEnd={(event) => {
-          if (event.target === event.currentTarget) onOmenEnd();
-        }}
+        data-omen={omenPlaying || undefined}
       >
         <Checkbox
           checked={checked}
@@ -59,6 +60,15 @@ const FeedbackModuleField = ({
         />
 
         <output className={styles.arc} htmlFor={id}>
+          <ArcIcon
+            className={styles.icon}
+            expression={checked ? awake : 'asleep'}
+            onAnimationEnd={(event) => {
+              // The icon's wake-up is the last part of the omen, and it ends it.
+              if (event.target === event.currentTarget) onOmenEnd();
+            }}
+          />
+
           {checked && arcName ? name : 'Disabled'}
         </output>
       </div>

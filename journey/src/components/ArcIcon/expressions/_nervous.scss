@@ -1,0 +1,89 @@
+// Nervous: quick darting glances and frequent blinks.
+.icon[data-expression='nervous'] {
+  .iris {
+    animation: nervous-look 6s ease-out infinite;
+  }
+
+  .lids {
+    animation: nervous-blink 6s ease-in-out infinite;
+  }
+}
+
+@keyframes nervous-look {
+  0%,
+  2%,
+  93%,
+  100% {
+    translate: 0 0;
+  }
+
+  4%,
+  10% {
+    translate: -1.1px 0.3px;
+  }
+
+  13%,
+  20% {
+    translate: 1px -0.4px;
+  }
+
+  23%,
+  28% {
+    translate: 0.2px 0.5px;
+  }
+
+  30%,
+  38% {
+    translate: -1.2px -0.3px;
+  }
+
+  41%,
+  50% {
+    translate: 1.1px 0.2px;
+  }
+
+  53%,
+  58% {
+    translate: -0.4px -0.5px;
+  }
+
+  61%,
+  70% {
+    translate: 1px 0.4px;
+  }
+
+  73%,
+  80% {
+    translate: -1px 0;
+  }
+
+  83%,
+  90% {
+    translate: 0.6px -0.4px;
+  }
+}
+
+@keyframes nervous-blink {
+  0%,
+  12%,
+  14%,
+  37%,
+  39%,
+  62%,
+  64%,
+  68%,
+  70%,
+  90%,
+  92%,
+  100% {
+    --close: 0;
+  }
+
+  13%,
+  38%,
+  63%,
+  69%,
+  91% {
+    --close: 1;
+  }
+}

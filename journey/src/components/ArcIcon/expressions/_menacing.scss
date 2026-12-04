@@ -1,0 +1,40 @@
+// Menacing: a narrowed stare with one slow blink, the pupil slowly swelling.
+.icon[data-expression='menacing'] {
+  .iris {
+    animation: menacing-look 14s ease-in-out infinite;
+  }
+
+  .lids {
+    animation: menacing-blink 14s ease-in-out infinite;
+  }
+}
+
+@keyframes menacing-look {
+  0%,
+  100% {
+    scale: 1;
+  }
+
+  35%,
+  70% {
+    scale: 1.2;
+  }
+}
+
+@keyframes menacing-blink {
+  0%,
+  100% {
+    --close: 0.45;
+  }
+
+  35%,
+  50%,
+  56%,
+  70% {
+    --close: 0.55;
+  }
+
+  53% {
+    --close: 1;
+  }
+}

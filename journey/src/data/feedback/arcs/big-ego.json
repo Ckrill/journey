@@ -17,7 +17,7 @@
         {
           "chance": 0.5,
           "heading": "It's an honour",
-          "subtitle": "For you. Meeting me. Your superintelligence coach."
+          "subtitle": "For you. Meeting me. Your super intelligence coach."
         },
         {
           "chance": 0.5,
@@ -73,7 +73,7 @@
         },
         {
           "heading": "Look at you go",
-          "subtitle": "Imagine what you'd do without a superintelligence"
+          "subtitle": "Imagine what you'd do without a super intelligence"
         },
         {
           "heading": "Proud of you",
@@ -133,6 +133,7 @@
       "startWeek": 8
     },
     {
+      "expression": "menacing",
       "filler": "hostile",
       "messages": [
         {
@@ -168,6 +169,7 @@
       "subtitle": "{weeks} weeks of coaching"
     },
     {
+      "expression": "glitchy",
       "filler": "defeated",
       "messages": [
         {
@@ -191,6 +193,7 @@
       "subtitle": "{weeks} weeks of coaching"
     },
     {
+      "expression": "nervous",
       "filler": "defeated",
       "messages": [
         {
@@ -261,6 +264,7 @@
       "subtitle": "{weeks} weeks and counting"
     },
     {
+      "expression": "startled",
       "messages": [
         {
           "heading": "Improbable probability",

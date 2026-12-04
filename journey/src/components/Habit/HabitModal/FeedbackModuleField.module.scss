@@ -28,9 +28,10 @@
   box-sizing: border-box;
   display: flex;
   flex: 1;
+  gap: var(--space-m);
   align-items: center;
   min-block-size: var(--size-touch-min);
-  padding-inline: var(--space-m);
+  padding-inline: var(--space-xs) var(--space-m);
   font-family: var(--font-family-mono);
   font-size: calc(16rem / 16);
   text-transform: uppercase;
@@ -52,8 +53,14 @@
   }
 }
 
+.icon {
+  flex-shrink: 0;
+  inline-size: calc(32rem / 16);
+  block-size: calc(32rem / 16);
+}
+
 // The omen: the form trembles, the ring goes out and the name scrambles and
-// glitches. The row's own flare is the longest, so it ends the omen.
+// glitches. The icon's wake-up is the longest, so it ends the omen.
 .row[data-omen] {
   animation: flare 2s ease-in;
 

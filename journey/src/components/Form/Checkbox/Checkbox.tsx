@@ -14,9 +14,11 @@ type Props = InputHTMLAttributes<HTMLInputElement> & {
 const Checkbox = ({ id, label, ...props }: Props) => (
   <label className={styles.container}>
     <input {...props} className={styles.input} id={id} type="checkbox" />
+
     <span className={styles.box}>
       <BsCheck aria-hidden className={styles.icon} />
     </span>
+
     {label && <span className={styles.label}>{label}</span>}
   </label>
 );

@@ -1,0 +1,67 @@
+// Startled: wide open, the pupil snaps small and the icon jolts.
+.icon[data-expression='startled'] {
+  animation: startled-jolt 12s ease-in-out infinite;
+
+  .iris {
+    animation: startled-look 12s ease-in-out infinite;
+  }
+
+  .lids {
+    animation: startled-blink 12s ease-in-out infinite;
+  }
+}
+
+@keyframes startled-jolt {
+  0%,
+  14%,
+  24%,
+  78%,
+  85%,
+  100% {
+    scale: 1;
+  }
+
+  16% {
+    scale: 1.12;
+  }
+
+  79% {
+    scale: 1.07;
+  }
+}
+
+@keyframes startled-look {
+  0%,
+  14%,
+  55%,
+  78%,
+  92%,
+  100% {
+    scale: 1;
+  }
+
+  16%,
+  38% {
+    scale: 0.5;
+  }
+
+  79%,
+  85% {
+    scale: 0.65;
+  }
+}
+
+@keyframes startled-blink {
+  0%,
+  60%,
+  61.6%,
+  63.2%,
+  100% {
+    --close: 0;
+  }
+
+  60.8%,
+  62.4% {
+    --close: 1;
+  }
+}

@@ -43,3 +43,5 @@ ARC boasts about itself the whole way through, and every boast is built to cheer
 - **30:** the reveal. ARC stopped recalculating your probability of success, because you keep surprising it.
 - **31+:** settled and still taking credit, in the grudging tail.
 - **52:** the plaque update, then the tail again from 53.
+
+**The expression** (see "The shared shape" in `feedback-arcs.md`). It is `calm` unless a chapter says otherwise: `menacing` at 13, `glitchy` at 17 (the ego cracks), `nervous` at 19 (it concedes) and `startled` at 30 (the reveal).

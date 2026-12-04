@@ -1,0 +1,9 @@
+// Asleep: the eye is shut and the icon dim, until the module is switched on.
+.icon[data-expression='asleep'] {
+  opacity: 0.5;
+  transition: opacity var(--duration-slow);
+
+  .lids {
+    --close: 1;
+  }
+}

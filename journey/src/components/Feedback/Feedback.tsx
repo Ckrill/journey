@@ -3,6 +3,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 
 // Utilities
 import { pickRandom } from '../../helpers/feedback';
+import type { Expression } from '../../helpers/feedback';
 
 // Contexts
 import { useSettings } from '../../contexts/settingsContext';
@@ -10,6 +11,8 @@ import { useSettings } from '../../contexts/settingsContext';
 // Assets
 import thump from '../../assets/sounds/thump.mp3';
 
+// Miscellaneous
+import ArcIcon from '../ArcIcon/ArcIcon';
 import { getHeadingSize } from './headingSize';
 
 // Styles
@@ -28,6 +31,8 @@ const fallbackSubtitles: [FallbackSubtitle, ...FallbackSubtitle[]] = [
 
 interface Props {
   completedWeeks: number;
+  expression?: Expression;
+  fromArc?: boolean;
   heading: string;
   setShow: (show: boolean) => void;
   show: boolean;
@@ -36,6 +41,8 @@ interface Props {
 
 const Feedback = ({
   completedWeeks,
+  expression,
+  fromArc = false,
   heading,
   setShow,
   show,
@@ -112,17 +119,25 @@ const Feedback = ({
       </audio>
 
       <div className={styles.container}>
-        <h1 className={styles.heading} data-size={headingSize} id={headingId}>
-          {heading}
-        </h1>
+        <div className={styles.message}>
+          <h1 className={styles.heading} data-size={headingSize} id={headingId}>
+            {heading}
+          </h1>
 
-        <p className={styles.paragraph}>
-          {subtitle ??
-            fallbackSubtitle(
-              completedWeeks,
-              completedWeeks === 1 ? 'week' : 'weeks',
-            )}
-        </p>
+          <p className={styles.paragraph}>
+            {subtitle ??
+              fallbackSubtitle(
+                completedWeeks,
+                completedWeeks === 1 ? 'week' : 'weeks',
+              )}
+          </p>
+        </div>
+
+        {fromArc && (
+          <div className={styles.arc}>
+            <ArcIcon className={styles.icon} expression={expression} />
+          </div>
+        )}
       </div>
     </dialog>
   );

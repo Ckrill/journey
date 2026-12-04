@@ -164,6 +164,18 @@ Arcs don't share a timeline or the same steps. Each arc picks its own moods, its
 
 An arc may skip a mood, repeat one or reorder them. The pacing of each arc lives in its own story by chapter below.
 
+**The expression.** Arc feedback shows the ARC icon, a chip with an eye. A chapter can set `expression` to choose how the eye looks and behaves while the dialog is open. Without it the expression is `calm`.
+
+| `expression` | What the eye does                                                           |
+| ------------ | --------------------------------------------------------------------------- |
+| `calm`       | Slow glances, a long stare and unhurried blinks. The default.               |
+| `nervous`    | Quick darting glances and frequent blinks.                                  |
+| `glitchy`    | Frozen, then jumps, smears and flickers with no easing. For a breakdown.    |
+| `menacing`   | A narrowed stare with one slow blink, the pupil slowly swelling.            |
+| `startled`   | Wide open, the pupil snaps small and the icon jolts. For a sudden surprise. |
+
+The icon also has two states of its own for the habit form, which chapters can't use. It is `asleep` (eye shut, dimmed) while the feedback module is off, and `waking` plays once during the omen when the module is switched on: the icon brightens, the eye stutters open, the pupil shrinks into focus, and it settles into `calm`.
+
 **What is shared.**
 
 - The end of the story: ARC realises you will keep going, gives up and cheers you on in its own deadpan way.
@@ -287,6 +299,7 @@ alter table habits rename column feedback_arc_started_on to arc_started_on;
 - `src/helpers/feedback.ts`: `pickFeedback` (chapter, `chance` roll, filler, subtitle), `pickArc` (random arc, preferring unused ones) and `validateFeedback`.
 - `src/routes/index.tsx`: the celebration effect. It looks up the habit's arc and calls `pickFeedback` with the weeks since the habit's story started, or with the default feedback when the habit has no released arc.
 - `src/hooks/useHabitMutations.ts`: `create` and `update` save the arc chosen in the form. `update` sets the start date when the arc changes and clears it when the arc is cleared.
+- `src/components/ArcIcon/`: the ARC icon, shown in the dialog and in the habit form's module field. Its `expression` prop picks one of the eye animations, each a Sass partial in `expressions/` (selector and keyframes together), pulled in by `ArcIcon.module.scss`, which also holds the lid and iris basics. The names live in `expressions` in `src/helpers/feedback.ts`, so a new animation needs an entry there, a new partial and a `@use` line in the stylesheet.
 - `src/components/Feedback/`: the dialog. `Feedback.tsx` holds the fallback subtitles and picks one at random each time the dialog opens, when a message has no subtitle. `headingSize.ts` picks a font size from the heading length.
 - `src/components/Habit/HabitModal/FeedbackModuleField.tsx`: the checkbox and the box that shows the arc's name, with the name's decode and glitch. `src/components/Form/Switch/` is an unused switch control, kept for later.
 - `src/hooks/useOmen.ts` and `src/components/Omen/`: the rest of the omen. The hook holds its state, the start point and the vibration. `Omen` is the ring, and `omenShudder` is the class that makes the form tremble.
@@ -324,7 +337,7 @@ A habit that already has an arc id keeps it, and the arc is used only while it i
 
 ## Checking changes
 
-The repo has no test runner. `yarn validate` checks types, lint and formatting, but not the arc data. The data is checked when `index.ts` loads in development: it throws on an unknown `filler`, chapters out of order, a missing week-0 chapter, or a chapter with neither messages nor a filler. Start the dev app after editing arc files.
+The repo has no test runner. `yarn validate` checks types, lint and formatting, but not the arc data. The data is checked when `index.ts` loads in development: it throws on an unknown `filler` or `expression`, chapters out of order, a missing week-0 chapter, or a chapter with neither messages nor a filler. Start the dev app after editing arc files.
 
 To try the picker without the UI, load `src/data/feedback/index.ts` and `src/helpers/feedback.ts` through Vite's `ssrLoadModule` and call `pickFeedback` for each arc and week. The check must live inside the project, because the packages are resolved by Yarn PnP.
 

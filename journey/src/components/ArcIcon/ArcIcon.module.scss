@@ -1,0 +1,32 @@
+// Each expression has its own partial, with its selector and its keyframes.
+@use 'expressions/asleep';
+@use 'expressions/calm';
+@use 'expressions/glitchy';
+@use 'expressions/menacing';
+@use 'expressions/nervous';
+@use 'expressions/startled';
+@use 'expressions/waking';
+
+// How far the lids are closed: 0 is open, 1 is shut.
+@property --close {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0;
+}
+
+.iris {
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+.lids {
+  --lid-travel: 3.4px;
+}
+
+.lidTop {
+  translate: 0 calc(var(--close) * var(--lid-travel) - var(--lid-travel));
+}
+
+.lidBottom {
+  translate: 0 calc(var(--lid-travel) - var(--close) * var(--lid-travel));
+}

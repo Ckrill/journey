@@ -1,0 +1,63 @@
+// Waking: plays once and ends where calm starts. It waits out the omen's
+// rumble, which lasts 1.3s, looking asleep until then. The icon brightens, the
+// eye stutters open, and the pupil focuses from large and settles.
+.icon[data-expression='waking'] {
+  --wake-delay: 1.3s;
+
+  animation: waking-power 2s ease-in-out var(--wake-delay) both;
+
+  .iris {
+    animation: waking-look 2s ease-in-out var(--wake-delay) both;
+  }
+
+  .lids {
+    animation: waking-blink 2s ease-in-out var(--wake-delay) both;
+  }
+}
+
+@keyframes waking-power {
+  0%,
+  14% {
+    opacity: 0.5;
+  }
+
+  60%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes waking-look {
+  0%,
+  36% {
+    scale: 1.6;
+  }
+
+  75%,
+  100% {
+    scale: 1;
+  }
+}
+
+@keyframes waking-blink {
+  0%,
+  12%,
+  17%,
+  25%,
+  36% {
+    --close: 1;
+  }
+
+  14% {
+    --close: 0.55;
+  }
+
+  22% {
+    --close: 0.35;
+  }
+
+  52%,
+  100% {
+    --close: 0;
+  }
+}

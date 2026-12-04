@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 // Utilities
 import { countCompletedWeeks } from '../helpers/completedWeeks';
 import { pickFeedback } from '../helpers/feedback';
-import type { FeedbackLine } from '../helpers/feedback';
+import type { PickedFeedback } from '../helpers/feedback';
 import { currentWeekStart, weekDates } from '../helpers/week';
 
 // Hooks
@@ -41,7 +41,8 @@ const Habits = () => {
   const [modalOpen, setModalOpen] = useState(false);
   const [showFeedback, setShowFeedback] = useState(false);
   const [celebrateWeeks, setCelebrateWeeks] = useState(0);
-  const [celebrateMessage, setCelebrateMessage] = useState<FeedbackLine>({
+  const [celebrateFromArc, setCelebrateFromArc] = useState(false);
+  const [celebrateMessage, setCelebrateMessage] = useState<PickedFeedback>({
     heading: '',
   });
 
@@ -84,6 +85,7 @@ const Habits = () => {
           const startedOn = habit.arcStartedOn;
 
           setCelebrateWeeks(weeks);
+          setCelebrateFromArc(Boolean(arc && startedOn));
           setCelebrateMessage(
             arc && startedOn
               ? pickFeedback(
@@ -163,6 +165,8 @@ const Habits = () => {
 
       <Feedback
         completedWeeks={celebrateWeeks}
+        expression={celebrateMessage.expression}
+        fromArc={celebrateFromArc}
         heading={celebrateMessage.heading}
         setShow={setShowFeedback}
         show={showFeedback}
