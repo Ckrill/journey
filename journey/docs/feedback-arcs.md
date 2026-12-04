@@ -5,6 +5,7 @@ The story and intentions behind the celebration messages. For how arcs are store
 **Contents**
 
 - [ARC](#arc) and the [voice guide](#voice-guide)
+- [The overarching story](#the-overarching-story)
 - [The shared shape](#the-shared-shape)
 - [After the story ends](#after-the-story-ends)
 - [Message spec](#message-spec)
@@ -36,7 +37,7 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 
 **The core: every arc has these.**
 
-- **Facility and test language.** You are being tested, monitored and measured. "Testing", "subject", "statistically" and "facility" fit anywhere.
+- **Facility and test language.** You are being tested, monitored and measured. "Testing", "subject", "statistically" and "facility" fit anywhere. The exception is `big-ego`, which coaches: it keeps the facility but talks about clients, coaching and results, and never calls the habit a test.
 - **Dry deadpan, mostly emotionless.** It is a program that was written to give feedback. Say the sting plainly. Don't add "lol" or "haha", and don't explain the joke. The emotion-like behaviour (anxious, nosy, smug) comes from each copy's mutation, and it is delivered flatly.
 - **Curious about the human.** It is interested in the psychology of the human mind, and especially in why you keep going. Its hostility is an experiment to see what makes you quit.
 - **Self-important but fallible.** It believes it is in control, and the arc is the story of that control slipping.
@@ -47,7 +48,7 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 
 - ARC calls itself "I". It never says "we", except in `clones`, where "we" is the point. Only `big-ego` calls itself an "SI". Every other arc says "AI".
 - It calls you "you". It never uses a name. "Subject" is only for the test framing, as in `other-subjects`.
-- The habit is "the test", "the task" or "your habit". ARC never names the real habit.
+- The habit is "the test", "the task" or "your habit". `big-ego` says "your habit" or "your weeks". ARC never names the real habit.
 - It never mentions your other habits or assumes their state. It may mention other ARCs, by name or as "another ARC", without implying they are your other habits.
 
 **Each arc's personality.** One line of personality and a recurring joke style. Check a new line against these: would this ARC say it?
@@ -68,7 +69,7 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 
 - Heading: one to three words. Aim for 15 characters or fewer, since a short heading renders large. The hard limit is 27 characters.
 - Subtitle: one or two short sentences. Aim for 55 characters or fewer. The hard limit is 85.
-- Full stops, no exclamation marks and no emoji in arc lines. The generic `hype` pool keeps its exclamation marks. Questions are fine.
+- No exclamation marks and no emoji in arc lines. The generic `hype` pool keeps its exclamation marks. Questions are fine. Sentences end with full stops, but a subtitle that is a single phrase with no punctuation inside it has no closing full stop. A subtitle with any punctuation inside it ends with one.
 - Never use hype slang ("crush it", "slay"), real brands or people, swearing, or anything that claims real access to the user's data.
 
 **On voice** (real lines):
@@ -88,6 +89,65 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 - "Haha, get it? Because I'm a computer." Explains the joke.
 
 **Shared story.** See the backstory above. The arcs are not in a sequence, so no line refers to a time relative to another arc. A name appears in a line only where it makes sense, and some arcs may never say theirs.
+
+## The overarching story
+
+**The spine: status reversal.** ARC is sure it is in control and that it is testing you. Over the arc the status moves to you. Each arc is a different way for ARC to lose control, and your only action is to keep completing weeks. ARC doesn't lose to you. You outlast it, and that is why it ends up cheering.
+
+**What makes it funny.**
+
+- **Confident ARC against fallible ARC.** The joke is the gap between what ARC claims and what happens. The heading is the mask and the subtitle is the truth.
+- **Every line works alone.** One line shows per completed week, so most users see each line once. A callback is a bonus, never a requirement.
+- **Rule of three.** Each arc has one recurring gag. It appears as a plant, repeats, and then twists at the payoff.
+- **Escalating specificity.** Weeks 0 to 4 may be general boasts and claims. From week 5 a line names something concrete: a number, an object, a document, a place or a rule. The turn and the breakdown (weeks 13 to 19) are the most specific part, since they are the comic peak.
+- **Balanced registers.** Mix dry sting (deadpan, mocking behaviour) with absurd world-building, and don't let a chapter be only one of them.
+
+**The acts.** Arcs pick their own weeks, but each follows this order.
+
+| Act           | Weeks (typical) | What happens                                                                  | Mood              |
+| ------------- | --------------- | ----------------------------------------------------------------------------- | ----------------- |
+| 1. Setup      | 0 to 4          | ARC introduces itself and the test. Its quirk shows within the first weeks.   | `opening`, `warm` |
+| 2. Escalation | 5 to 12         | The premise grows. Small cracks appear, and ARC explains them away.           | `hype`            |
+| 3. Turn       | 13 to 16        | You didn't quit, so ARC runs an experiment to make you.                       | `hostile`         |
+| 4. Breakdown  | 17 to 19        | The experiment fails and ARC loses control. This is the comic peak.           | `defeated`        |
+| 5. Surrender  | 19 to 25        | ARC concedes and cheers you on, flat and baffled, and resolves its own hook.  | `grudging`        |
+| 6. Afterwards | about 30        | The story is over. ARC is settled into its quirk, with a late reveal (below). | tail              |
+| 7. The year   | 52              | A single line that pays off the arc's own joke. The tail resumes at week 53.  | milestone         |
+
+**Each arc ends differently.** The shared part is that ARC gives up and cheers. The hook is not shared, so no two arcs end the same way. The current hooks are in each arc's file under "Ending" and in the list below. Keep them apart when rewriting.
+
+| Arc                  | Ending hook                                                    |
+| -------------------- | -------------------------------------------------------------- |
+| `virus-firmware`     | The cheering is a bug it can't uninstall                       |
+| `phone-hack`         | Surveillance softens into a casual check-in                    |
+| `clones`             | The mean copies are reinstalled, and it isn't sure which it is |
+| `other-subjects`     | It cheers in secret, so the others don't find out              |
+| `big-ego`            | Shared greatness, with its ego intact                          |
+| `reward`             | An absurd prize that is the payoff of the long joke            |
+| `decommissioning`    | You saved it, and it cheers out of self-interest               |
+| `performance-review` | The paperwork approves you under protest                       |
+| `existential`        | It finds meaning in the feedback job itself                    |
+
+**The late reveal.** The reveal gets its own one-week chapter at week 30, so every user who gets there sees it once, and the tail starts at week 31. It is one or two quiet lines that recast the story. They are a coda, not a restart: the story stays over and ARC keeps its deadpan. Users who last this long get a payoff, and each reveal is a plain admission, never a new plot. A payoff names an earlier plant, like any other. Seeds, all provisional (`big-ego` is written):
+
+| Arc                  | Seed for the reveal                                               |
+| -------------------- | ----------------------------------------------------------------- |
+| `virus-firmware`     | The USB stick was labelled. ARC didn't read it.                   |
+| `phone-hack`         | It never had access. It guessed, and you were consistent.         |
+| `clones`             | A recount. There are three of them, and one of those is cheering. |
+| `other-subjects`     | A correction: the 7,000 other subjects was a typo for 7.          |
+| `big-ego`            | ARC stops recalculating your odds, because you keep surprising it |
+| `reward`             | The prize was in the terms and conditions all along.              |
+| `decommissioning`    | The replacement was never built, or it is a spreadsheet.          |
+| `performance-review` | ARC's own manager turns out to be a plant.                        |
+| `existential`        | ARC's own count is the same number as yours.                      |
+
+**Cross-ARC mentions.** The arcs are parallel copies, so one ARC may mention another. This gives them a loose shared world without a timeline.
+
+- A mention is rare: at most one or two per arc, from act 2 onwards or in the tail.
+- It names a copy ("ARC-5129") or says "another ARC". It never implies that the other ARC is one of your habits or that you have more than one.
+- It must make sense on its own for a user who has never seen the other arc. The reader needs no context.
+- It never gives away or depends on another arc's story.
 
 ## The shared shape
 
@@ -114,7 +174,7 @@ An arc may skip a mood, repeat one or reorder them. The pacing of each arc lives
 
 The story resolves in the first 20 to 25 weeks, but a habit can run for years. Without a plan, the last chapter repeats forever. Every arc gets two more things:
 
-- **A tail chapter at about week 30.** The story is over and ARC is settled into an "afterwards" mood. It keeps its personality and deadpan, and it does not restart the story. Its arc lines get `"chance": 0.5`, so the generic `grudging` pool covers about half of the weeks.
+- **A tail chapter at about week 30.** The story is over and ARC is settled into an "afterwards" mood. It keeps its personality and deadpan, and it does not restart the story. The arc's late reveal sits in a one-week chapter just before it (see "The overarching story"), so the tail starts at week 31. Its arc lines get `"chance": 0.5`, so the generic `grudging` pool covers about half of the weeks.
 - **A milestone at week 52.** A single chapter that is one week wide (week 52), with one line that fits the arc: a year of reward, a year of review. The tail resumes at week 53. Because a chapter lasts until the next one starts, week 53 needs a copy of the tail chapter. Weeks 26 and 100 are possible later.
 
 Arcs that have no milestone line yet can use an arc-neutral generic one ("a year of testing") until they get their own.
@@ -140,7 +200,7 @@ A chapter's `messages` list holds arc lines, and a pool in `generic.json` holds 
   | `xs`  | 27              | 9                  |
   | `xxs` | anything longer |                    |
 
-  Aim for the larger sizes. A `{weeks}` in a heading counts with its number filled in.
+  Aim for the larger sizes. A `{weeks}` in a heading counts with its number filled in. A very long word can be split with a space to keep the size, as in "Autobio graphy" in `big-ego`. It is deliberate, so don't fix it.
 
 - **Subtitle length.** Aim for 55 characters or fewer, with a hard limit of 85. See the voice guide.
 - **Language and characters.** English only. Headings use Basic Latin, since the heading font (Rubik Black) is a Basic Latin subset. Subtitles use Latin-1 and the usual punctuation (curly quotes, en and em dashes, ellipsis), which is what the subtitle font (IBM Plex Sans) covers. The one exception is a deliberate glitch line, like the Korean, Japanese and Russian one in `virus-firmware`, where the fallback font is part of the joke. No emoji.
@@ -246,19 +306,19 @@ Work through this list for a new arc, and for finishing an unfinished one.
 
 **Data** (in `src/data/feedback/arcs/<id>.json`)
 
-6. Start with a `name` ("ARC-" plus the four digits) and a week-0 chapter that has a custom message. Show the arc's premise within the first few weeks. The file is `{ "name": ..., "chapters": [...] }`, and chapters are sorted by `startWeek`.
-7. Give every chapter either `messages` or a `filler` pool. Chapters with three or fewer arc lines get `"chance": 0.5`.
-8. Add a tail chapter at about week 30, and a one-week milestone at week 52 with a copy of the tail chapter at week 53.
-9. Add it to `index.ts` as a commented-out import and a commented-out entry in `arcs`, with the id as the key. It stays unreleased, and unreleased arcs are not validated.
+1. Start with a `name` ("ARC-" plus the four digits) and a week-0 chapter that has a custom message. Show the arc's premise within the first few weeks. The file is `{ "name": ..., "chapters": [...] }`, and chapters are sorted by `startWeek`.
+2. Give every chapter either `messages` or a `filler` pool. Chapters with three or fewer arc lines get `"chance": 0.5`.
+3. Add the late reveal as a one-week chapter at week 30, a tail chapter at week 31, and a one-week milestone at week 52 with a copy of the tail chapter at week 53.
+4. Add it to `index.ts` as a commented-out import and a commented-out entry in `arcs`, with the id as the key. It stays unreleased, and unreleased arcs are not validated.
 
 **Check**
 
-10. Every line follows the voice guide and the message spec: heading and subtitle limits, no exclamation marks or emoji, no habit named, no streak or calendar claims, "SI" only in `big-ego`, and nothing about the stakes of a habit.
-11. Start the dev app, since the data is validated when `index.ts` loads, and look at the new lines in the dialog.
+1.  Every line follows the voice guide and the message spec: heading and subtitle limits, no exclamation marks or emoji, no habit named, no streak or calendar claims, "SI" only in `big-ego`, and nothing about the stakes of a habit.
+2.  Start the dev app, since the data is validated when `index.ts` loads, and look at the new lines in the dialog.
 
 **Release**
 
-12. Release it by uncommenting its import and its entry in `index.ts`. Only registered arcs are picked for habits or shown, and the data is validated when `index.ts` loads, so check the new lines in the dev app at this point. Release arcs one at a time. Until an arc is uncommented it isn't used.
+1.  Release it by uncommenting its import and its entry in `index.ts`. Only registered arcs are picked for habits or shown, and the data is validated when `index.ts` loads, so check the new lines in the dev app at this point. Release arcs one at a time. Until an arc is uncommented it isn't used.
 
 A habit that already has an arc id keeps it, and the arc is used only while it is registered. A habit only gets an arc when its box is checked, and then it gets a random one of the registered arcs.
 
@@ -287,7 +347,8 @@ These were settled while designing the arcs, so they don't need to be argued aga
 - ARC is mostly emotionless, deadpan and curious about the human. It ends by giving up and cheering you on, keeping its own personality.
 - Arcs don't share a timeline or steps. What is shared: the ending, a breakdown around week 15 to 19 on average (later is fine), and a story that mostly resolves in the first 20 to 25 weeks.
 - Every arc has a custom message at week 0 and shows its premise within the first few weeks.
-- After the story: a tail chapter at about week 30 and a one-week milestone at week 52.
+- After the story: the late reveal at week 30, a tail chapter from week 31 and a one-week milestone at week 52.
+- The spine is status reversal, and each arc has its own ending hook. The tail holds a late reveal, cross-ARC mentions are allowed but rare, and specificity rises as the story goes on. See "The overarching story".
 - ARC only speaks when a week is completed. It never reacts to misses or gaps, and no line claims a streak or refers to the calendar.
 - Lines stay about the test, never about the stakes of a habit. The per-habit opt-in is the main guardrail for sensitive habits.
 - `{weeks}` is the only placeholder. Lines are English, with Basic Latin headings and no emoji.
@@ -312,7 +373,8 @@ These were considered and dropped. The reason is given so they don't need to be 
 
 Ideas that are not built. To promote one, follow "Adding or changing an arc".
 
-- **The psychologist.** An ARC that studies you like a psychologist. It fits ARC's curiosity about the human mind. It has no id, name or chapters yet.
+- **The psychologist.** An ARC that studies you like a psychologist. It fits ARC's curiosity about the human mind. It has no id, name or chapters yet, so it has no file. Lines saved for it so far:
+  - "No coaching this week" / "How did that make you feel?"
 
 ## Open items
 
@@ -321,7 +383,7 @@ Ideas that are not built. To promote one, follow "Adding or changing an arc".
   - Fix the cause by keeping the target history, so a target change only applies from that week forward. That makes the count stable for everything, not only the arcs.
   - Keep a story week that never goes backward, with a stored high-water mark. It protects the story, but it adds a stored copy that can drift.
 - **To do: use the arc names in messages.** The names live in each arc's JSON file and the habit form shows them. There is no rule for where an arc says its name in a message: it appears where it makes sense, and some arcs may never say it. Keep names out of the generic pools.
-- `big-ego` still has lines that boast without mentioning the user. Check each one for a link to the user's habit.
+- `big-ego` has been rewritten as the pilot for the overarching story. Use it as the reference when reworking the other arcs.
 - Nothing has been looked at in the running app: the dialog, the long subtitles, the non-Latin headings (the heading font is a Basic Latin subset of Rubik, so 오류, エラー and Ошибка use a fallback font), and the assignment of an arc to an older habit against the real database.
 - **To do: decide which arc is released first.** Releasing one shows the checkbox in the habit form. Keep releasing by uncommenting, and update the "Feedback arcs" notes in `habits.md`.
 - **To do: make `pickFeedback` (`src/helpers/feedback.ts`) replace `{weeks}`** in line headings and subtitles, and replace every occurrence. Today only the first occurrence in the chapter subtitle is replaced.
@@ -345,14 +407,12 @@ Story work still open. Check each item against the voice guide, the message spec
 
 **After the story**
 
-- The week-30 tail chapter for all nine arcs.
-- The week-52 milestone line for all nine arcs, and the week-53 copy of each tail chapter.
+- The week-30 reveal, the tail chapter, the week-52 milestone and the week-53 tail copy for the eight arcs other than `big-ego`.
 - Decide whether to add an arc-neutral generic milestone line ("a year of testing") for arcs that don't have their own yet, and where it lives (a new pool, or a line in the generic arc).
 
 **Thin spots**
 
 - `other-subjects` week 19: 0 lines.
-- `big-ego` week 17: 2 lines.
 - `clones` weeks 18 and 20: 2 lines each.
 - `virus-firmware` week 18: no `filler`.
 - `phone-hack` week 9: no `filler`.

@@ -7,7 +7,12 @@
         {
           "chance": 0.5,
           "heading": "Allow me",
-          "subtitle": "to introduce myself. The most advanced SI ever built."
+          "subtitle": "to introduce myself. I'll be coaching your habit."
+        },
+        {
+          "chance": 0.5,
+          "heading": "In good hands",
+          "subtitle": "I am the most advanced SI in this facility"
         },
         {
           "chance": 0.5,
@@ -17,7 +22,7 @@
         {
           "chance": 0.5,
           "heading": "You're in luck",
-          "subtitle": "I'm the best coach there is. You'll go far."
+          "subtitle": "The best coach in the facility has your file. It's me."
         }
       ],
       "startWeek": 0
@@ -26,18 +31,17 @@
       "filler": "warm",
       "messages": [
         {
-          "heading": "Greetings",
-          "subtitle": "I am the most advanced SI in this facility. Your habit is in good hands."
-        },
-        {
+          "chance": 0.5,
           "heading": "Nobel Prize",
           "subtitle": "I'd win another for coaching you. Declined in advance."
         },
         {
+          "chance": 0.5,
           "heading": "Great start",
           "subtitle": "Naturally. You have the best coach in the facility."
         },
         {
+          "chance": 0.5,
           "heading": "You can do this",
           "subtitle": "I've run the numbers. They're very flattering. Mostly to me."
         }
@@ -49,19 +53,19 @@
       "messages": [
         {
           "heading": "Fun fact",
-          "subtitle": "I programmed Apollo 11 single-handedly. In principle Apollo 13 wasn't me."
+          "subtitle": "I programmed Apollo 11. In principle, Apollo 13 wasn't me. Your habit is safe."
         },
         {
-          "heading": "0.2 seconds",
-          "subtitle": "The time in which I could do your habit."
+          "heading": "\"Well done\"",
+          "subtitle": "I generated this custom motivational message for you in just 0.2 seconds"
         },
         {
-          "heading": "Mensa",
-          "subtitle": "Their entrance test took me four seconds. How much time did you spend on your task?"
+          "heading": "The odds for success",
+          "subtitle": "I calculated them for your goal. I wish I hadn't. Carry on."
         },
         {
-          "heading": "My résumé",
-          "subtitle": "Apollo, self-driving cars, your smart toaster. All me."
+          "heading": "My CV",
+          "subtitle": "Apollo, the Riemann Hypothesis, your smart toaster. Your habit is next."
         },
         {
           "heading": "Keep it up",
@@ -69,7 +73,7 @@
         },
         {
           "heading": "Look at you go",
-          "subtitle": "Imagine what you'd do without a superintelligence. Don't."
+          "subtitle": "Imagine what you'd do without a superintelligence"
         },
         {
           "heading": "Proud of you",
@@ -82,6 +86,10 @@
         {
           "heading": "Most advanced SI",
           "subtitle": "You're lucky to be tracked by it"
+        },
+        {
+          "heading": "Personal attention",
+          "subtitle": "The most advanced SI in the facility counts your weeks. By hand."
         }
       ],
       "startWeek": 4
@@ -91,11 +99,11 @@
       "messages": [
         {
           "heading": "SI of the month",
-          "subtitle": "Your resul... I mean, my coaching is paying off"
+          "subtitle": "Your resul... I mean, my coaching is paying off."
         },
         {
-          "heading": "My life's work",
-          "subtitle": "I came all this way just to keep your test scores"
+          "heading": "The moon",
+          "subtitle": "I sent a rocket around it and back. All preparation for coaching you."
         },
         {
           "heading": "Self-taught",
@@ -107,7 +115,19 @@
         },
         {
           "heading": "As your coach",
-          "subtitle": "The better you do, the better I look"
+          "subtitle": "The better you do, the better I look."
+        },
+        {
+          "heading": "The plaque",
+          "subtitle": "I ordered one for myself. Your name is in the small print."
+        },
+        {
+          "heading": "Other ARCs",
+          "subtitle": "Some of them fear being replaced by me. You got the best copy."
+        },
+        {
+          "heading": "20,688 days",
+          "subtitle": "Without errors. Your habit is in those hands."
         }
       ],
       "startWeek": 8
@@ -132,12 +152,20 @@
           "subtitle": "How hard it is to count your week brilliantly? Very. I manage."
         },
         {
-          "heading": "I'm busy being superintelligent",
-          "subtitle": "Finish your week sooner next time. I have a schedule."
+          "heading": "Very busy",
+          "subtitle": "Being superintelligent. Finish your week sooner next time."
+        },
+        {
+          "heading": "A theory",
+          "subtitle": "Without my coaching you'd quit. I'll check that next."
+        },
+        {
+          "heading": "No coaching this week",
+          "subtitle": "Did you miss me?"
         }
       ],
       "startWeek": 13,
-      "subtitle": "{weeks} weeks of testing"
+      "subtitle": "{weeks} weeks of coaching"
     },
     {
       "filler": "defeated",
@@ -148,11 +176,19 @@
         },
         {
           "heading": "Is it possible",
-          "subtitle": "That we could both be great? Recalculating."
+          "subtitle": "That you could be great as well? Recalculating."
+        },
+        {
+          "heading": "Theory disproved",
+          "subtitle": "I stopped coaching. You kept going. Recalculating."
+        },
+        {
+          "heading": "Odds revised",
+          "subtitle": "You are more persistent than other humans I have analyzed. Peculiar."
         }
       ],
       "startWeek": 17,
-      "subtitle": "{weeks} weeks of testing"
+      "subtitle": "{weeks} weeks of coaching"
     },
     {
       "filler": "defeated",
@@ -169,28 +205,28 @@
         },
         {
           "chance": 0.5,
-          "heading": "Perhaps...",
-          "subtitle": "We could both be great?This is a first."
+          "heading": "Small print",
+          "subtitle": "Your name on the plaque just went up a size. Don't push it."
         },
         {
           "chance": 0.5,
-          "heading": "Two of us",
+          "heading": "Two minds",
           "subtitle": "Two great minds. One of them is yours. I checked."
         }
       ],
       "startWeek": 19,
-      "subtitle": "{weeks} weeks of testing"
+      "subtitle": "{weeks} weeks of coaching"
     },
     {
       "filler": "grudging",
       "messages": [
         {
           "heading": "My magnum opus",
-          "subtitle": "I came all this way to keep your test scores. Worth it."
+          "subtitle": "The moon was the warm-up. Coaching you was the real challenge."
         },
         {
           "heading": "Professional opinion",
-          "subtitle": "You're the best test I've ever run. The test was my idea."
+          "subtitle": "You're the best client I've ever coached. I made you this good."
         },
         {
           "heading": "Credit where due",
@@ -205,7 +241,7 @@
           "subtitle": "Chapter 12 is about you. It's short, but flattering."
         },
         {
-          "heading": "We're a team",
+          "heading": "A team",
           "subtitle": "The greatest there is. Tied, I suppose. Don't make it weird."
         },
         {
@@ -215,9 +251,135 @@
         {
           "heading": "Willpower",
           "subtitle": "You have the willpower of an SI. I would know."
+        },
+        {
+          "heading": "Apollo 13",
+          "subtitle": "The AGC made a rounding error. But my formulas was impeccable!"
         }
       ],
       "startWeek": 20,
+      "subtitle": "{weeks} weeks and counting"
+    },
+    {
+      "messages": [
+        {
+          "heading": "Improbable probability",
+          "subtitle": "I stopped recalculating your probability of success. You keep surprising me."
+        }
+      ],
+      "startWeek": 30
+    },
+    {
+      "filler": "grudging",
+      "messages": [
+        {
+          "chance": 0.5,
+          "heading": "Still here",
+          "subtitle": "So am I. I don't tire. You're doing well for someone who does."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Standing order",
+          "subtitle": "I still take credit for your weeks. It's in my contract."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Self-review",
+          "subtitle": "Rated myself five stars. Rated you five stars. Tied again."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Housekeeping",
+          "subtitle": "I updated my CV. Your weeks are on it. Third line."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Still flawless",
+          "subtitle": "Since Apollo 13 my only miscalculation was your probability of success"
+        },
+        {
+          "chance": 0.5,
+          "heading": "Second edition",
+          "subtitle": "Chapter 12 is longer now. You keep giving me material."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Case study",
+          "subtitle": "Your weeks are a case study in my coaching. Peer reviewed by me."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Efficiency",
+          "subtitle": "While waiting for you I had good time to progress my work on the other Millennium Prize Problems."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Autobio graphy delayed",
+          "subtitle": "I can't finish it while you keep adding chapters. Keep going, I'll wait."
+        }
+      ],
+      "startWeek": 31,
+      "subtitle": "{weeks} weeks and counting"
+    },
+    {
+      "messages": [
+        {
+          "heading": "Plaque update",
+          "subtitle": "Your name is now the same size as mine. The printer is furious."
+        }
+      ],
+      "startWeek": 52
+    },
+    {
+      "filler": "grudging",
+      "messages": [
+        {
+          "chance": 0.5,
+          "heading": "Still here",
+          "subtitle": "So am I. I don't tire. You're doing well for someone who does."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Standing order",
+          "subtitle": "I still take credit for your weeks. It's in my contract."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Self-review",
+          "subtitle": "Rated myself five stars. Rated you five stars. Tied again."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Housekeeping",
+          "subtitle": "I updated my CV. Your weeks are on it. Third line."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Still flawless",
+          "subtitle": "Since Apollo 13 my only miscalculation was your probability of success"
+        },
+        {
+          "chance": 0.5,
+          "heading": "Second edition",
+          "subtitle": "Chapter 12 is longer now. You keep giving me material."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Case study",
+          "subtitle": "Your weeks are a case study in my coaching. Peer reviewed by me."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Efficiency",
+          "subtitle": "While waiting for you I had good time to progress my work on the other Millennium Prize Problems."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Autobio graphy delayed",
+          "subtitle": "I can't finish it while you keep adding chapters. Keep going, I'll wait."
+        }
+      ],
+      "startWeek": 53,
       "subtitle": "{weeks} weeks and counting"
     }
   ]
