@@ -201,7 +201,7 @@ A chapter's `messages` list holds arc lines, and a pool in `generic.json` holds 
 | `subtitle` | No                 | The sting or the explanation. Without one, the chapter's `subtitle`, then a dialog fallback. |
 | `chance`   | No, arc lines only | A number from 0 to 1. A failed roll swaps the line for a `filler` line. See the rule below.  |
 
-- **Placeholder.** `{weeks}` is the only one. It becomes the habit's completed weeks. It works in a chapter's `subtitle`, and in a line's heading and subtitle once the planned code change in the checklist is made (today only the chapter subtitle works). There is no `{habit}`: ARC never names the real habit, so "about you" means your weeks and your persistence.
+- **Placeholder.** `{weeks}` is the only one. It becomes the habit's completed weeks. It works in a chapter's `subtitle` and in a line's heading and subtitle, and every occurrence is replaced. It is always the habit's real completed weeks, never the story week. There is no `{habit}`: ARC never names the real habit, so "about you" means your weeks and your persistence.
 - **Heading size.** The font size is continuous, not stepped. `getHeadingMetrics` passes the heading's longest word and the square root of its length to CSS, and the CSS takes the smaller of two limits: the longest word fits on one line, and the whole text fits the message box when it wraps. The size is clamped between 30px and 150px. The message box is capped at `--size-content-max` wide, so desktop wraps like a phone. A short heading renders large, a long word or a long sentence shrinks it.
 
   Aim for short headings and short words. A `{weeks}` in a heading counts with its number filled in. A very long word can be split with a space to keep the size, as in "Autobio graphy" in `big-ego`. It is deliberate, so don't fix it.
@@ -391,7 +391,6 @@ Ideas that are not built. To promote one, follow "Adding or changing an arc".
 - `big-ego` has been rewritten as the pilot for the overarching story. Use it as the reference when reworking the other arcs.
 - Nothing has been looked at in the running app: the dialog, the long subtitles, the non-Latin headings (the heading font is a Basic Latin subset of Rubik, so 오류, エラー and Ошибка use a fallback font), and the assignment of an arc to an older habit against the real database.
 - **To do: decide which arc is released first.** Releasing one shows the checkbox in the habit form. Keep releasing by uncommenting, and update the "Feedback arcs" notes in `habits.md`.
-- **To do: make `pickFeedback` (`src/helpers/feedback.ts`) replace `{weeks}`** in line headings and subtitles, and replace every occurrence. Today only the first occurrence in the chapter subtitle is replaced.
 - **To do: add a data check** that warns when an arc has no chapter after week 30.
 
 ### Writing tasks

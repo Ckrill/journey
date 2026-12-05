@@ -63,7 +63,8 @@ export interface PickedFeedback extends FeedbackLine {
  * Picks the line to show when a habit completes a week.
  * @param arc The arc to pick from, or the default feedback.
  * @param pools The generic pools that chapters borrow filler from.
- * @param completedWeeks The habit's completed weeks, used for `{weeks}`.
+ * @param completedWeeks The habit's completed weeks. Every `{weeks}` in a
+ * heading or subtitle becomes this count, never the story week.
  * @param storyWeek The completed weeks since the arc started, which picks the
  * chapter. It is the same as `completedWeeks` for the default feedback.
  */
@@ -87,15 +88,16 @@ export const pickFeedback = (
 
   const line: FeedbackLine =
     typeof entry === 'string' ? { heading: entry } : (entry ?? { heading: '' });
+  const fillWeeks = (text: string) =>
+    text.replaceAll('{weeks}', String(completedWeeks));
+  const subtitle = line.subtitle ?? chapter?.subtitle;
 
   return {
     expression: isExpression(chapter?.expression)
       ? chapter.expression
       : undefined,
-    heading: line.heading,
-    subtitle:
-      line.subtitle ??
-      chapter?.subtitle?.replace('{weeks}', String(completedWeeks)),
+    heading: fillWeeks(line.heading),
+    subtitle: subtitle === undefined ? undefined : fillWeeks(subtitle),
   };
 };
 

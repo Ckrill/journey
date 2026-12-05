@@ -126,7 +126,7 @@ const Feedback = ({
             {heading}
           </h1>
 
-          <p className={styles.paragraph}>
+          <p className={styles.subtitle}>
             {subtitle ??
               fallbackSubtitle(
                 completedWeeks,
