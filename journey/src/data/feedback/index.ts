@@ -4,7 +4,7 @@ import { validateFeedback } from '../../helpers/feedback';
 import type { Arc, FeedbackPools } from '../../helpers/feedback';
 
 // Data
-// import bigEgo from './arcs/big-ego.json';
+import bigEgo from './arcs/big-ego.json';
 import defaultFeedback from './default.json';
 import generic from './generic.json';
 // import clones from './arcs/clones.json';
@@ -20,7 +20,7 @@ export const feedbackPools: FeedbackPools = generic;
 
 // The ids are stored on habits (habits.arc), so don't rename them.
 const arcs: Record<string, Arc> = {
-  // 'big-ego': bigEgo,
+  'big-ego': bigEgo,
   // clones,
   // decommissioning,
   // existential,

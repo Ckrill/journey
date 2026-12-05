@@ -2,27 +2,22 @@
   "name": "ARC-9021",
   "chapters": [
     {
-      "filler": "opening",
       "messages": [
         {
-          "chance": 0.5,
           "heading": "Allow me",
-          "subtitle": "to introduce myself. I'll be coaching your habit."
+          "subtitle": "to introduce myself. I'll be coaching you."
         },
         {
-          "chance": 0.5,
           "heading": "In good hands",
           "subtitle": "I am the most advanced SI in this facility"
         },
         {
-          "chance": 0.5,
           "heading": "It's an honour",
           "subtitle": "For you. Meeting me. Your super intelligence coach."
         },
         {
-          "chance": 0.5,
-          "heading": "You're in luck",
-          "subtitle": "The best coach in the facility has your file. It's me."
+          "heading": "The best coach",
+          "subtitle": "in the facility has been assigned to your file. It's me."
         }
       ],
       "startWeek": 0

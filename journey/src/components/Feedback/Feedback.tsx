@@ -13,7 +13,7 @@ import thump from '../../assets/sounds/thump.mp3';
 
 // Miscellaneous
 import ArcIcon from '../ArcIcon/ArcIcon';
-import { getHeadingSize } from './headingSize';
+import { getHeadingMetrics } from './headingMetrics';
 
 // Styles
 import styles from './Feedback.module.scss';
@@ -49,8 +49,6 @@ const Feedback = ({
   subtitle,
 }: Props) => {
   const settings = useSettings();
-
-  const headingSize = heading ? getHeadingSize(heading) : 'm';
 
   const audioPlayerRef = useRef<HTMLAudioElement | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -120,7 +118,11 @@ const Feedback = ({
 
       <div className={styles.container}>
         <div className={styles.message}>
-          <h1 className={styles.heading} data-size={headingSize} id={headingId}>
+          <h1
+            className={styles.heading}
+            id={headingId}
+            style={getHeadingMetrics(heading)}
+          >
             {heading}
           </h1>
 

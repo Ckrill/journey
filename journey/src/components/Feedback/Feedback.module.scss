@@ -87,52 +87,44 @@
   align-items: center;
   justify-content: center;
   inline-size: 100%;
+  max-inline-size: 800px;
   block-size: 100%;
+  container-type: size;
 }
 
 .heading {
+  --fill: 1;
+  --glyph-width: 0.75;
+  --text-width: calc(100cqi - 2 * var(--space-l));
+
   inline-size: 100%;
   padding-inline: var(--space-l);
   font-family: var(--font-family-display);
-  font-size: clamp(calc(75rem / 16), 25vw, calc(150rem / 16));
+  font-size: clamp(
+    calc(30rem / 16),
+    min(
+      // The longest word fits on one line.
+      calc(var(--text-width) / (var(--longest-word) * var(--glyph-width))),
+      // The whole text fits the screen when it wraps.
+      calc(min(100cqi, 100cqb) * var(--fill) / var(--chars-root))
+    ),
+    calc(150rem / 16)
+  );
   font-weight: 900;
   line-height: 0.9;
   text-align: center;
   text-transform: uppercase;
+  text-wrap: balance;
   overflow-wrap: break-word;
-  transform: skewY(-20deg) translateX(100%);
+  transform: skewY(-20deg) translateX(100vw);
   transition: transform var(--duration-fast);
-
-  &[data-size='l'] {
-    // ~110rem om mobile
-    font-size: clamp(calc(75rem / 16), 27vw, calc(150rem / 16));
-  }
-
-  &[data-size='m'] {
-    // ~100rem om mobile
-    font-size: clamp(calc(75rem / 16), 23vw, calc(150rem / 16));
-  }
-
-  &[data-size='s'] {
-    // ~90rem om mobile
-    font-size: clamp(calc(70rem / 16), 20vw, calc(150rem / 16));
-  }
-
-  &[data-size='xs'] {
-    // ~70rem om mobile
-    font-size: clamp(calc(50rem / 16), 15vw, calc(150rem / 16));
-  }
-
-  &[data-size='xxs'] {
-    font-size: clamp(calc(30rem / 16), 12vw, calc(150rem / 16));
-  }
 
   .dialog[open] & {
     transform: skewY(-20deg);
     transition: transform var(--duration-fast) var(--duration-slow);
 
     @starting-style {
-      transform: skewY(-20deg) translateX(100%);
+      transform: skewY(-20deg) translateX(100vw);
     }
   }
 }
@@ -146,7 +138,8 @@
   line-height: 0.9;
   text-align: center;
   text-transform: uppercase;
-  transform: skewY(-20deg) translateX(-100%);
+  text-wrap: balance;
+  transform: skewY(-20deg) translateX(-100vw);
   transition: transform var(--duration-fast);
 
   .dialog[open] & {
@@ -154,7 +147,7 @@
     transition: transform var(--duration-fast) var(--duration-slow);
 
     @starting-style {
-      transform: skewY(-20deg) translateX(-100%);
+      transform: skewY(-20deg) translateX(-100vw);
     }
   }
 }

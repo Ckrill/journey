@@ -67,7 +67,7 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 
 **Rhythm.**
 
-- Heading: one to three words. Aim for 15 characters or fewer, since a short heading renders large. The hard limit is 27 characters.
+- Heading: one to three words. Aim for 15 characters or fewer, since a short heading renders large. Past 27 characters the font nears its 30px floor, so treat that as the limit.
 - Subtitle: one or two short sentences. Aim for 55 characters or fewer. The hard limit is 85.
 - No exclamation marks and no emoji in arc lines. The generic `hype` pool keeps its exclamation marks. Questions are fine. Sentences end with full stops, but a subtitle that is a single phrase with no punctuation inside it has no closing full stop. A subtitle with any punctuation inside it ends with one.
 - Never use hype slang ("crush it", "slay"), real brands or people, swearing, or anything that claims real access to the user's data.
@@ -202,17 +202,9 @@ A chapter's `messages` list holds arc lines, and a pool in `generic.json` holds 
 | `chance`   | No, arc lines only | A number from 0 to 1. A failed roll swaps the line for a `filler` line. See the rule below.  |
 
 - **Placeholder.** `{weeks}` is the only one. It becomes the habit's completed weeks. It works in a chapter's `subtitle`, and in a line's heading and subtitle once the planned code change in the checklist is made (today only the chapter subtitle works). There is no `{habit}`: ARC never names the real habit, so "about you" means your weeks and your persistence.
-- **Heading size.** The dialog picks a font size from the heading's length and its longest word, so both count. The size drops at these limits:
+- **Heading size.** The font size is continuous, not stepped. `getHeadingMetrics` passes the heading's longest word and the square root of its length to CSS, and the CSS takes the smaller of two limits: the longest word fits on one line, and the whole text fits the message box when it wraps. The size is clamped between 30px and 150px. The message box is capped at `--size-content-max` wide, so desktop wraps like a phone. A short heading renders large, a long word or a long sentence shrinks it.
 
-  | Size  | Heading under   | Longest word under |
-  | ----- | --------------- | ------------------ |
-  | `l`   | 15              | 5                  |
-  | `m`   | 18              | 6                  |
-  | `s`   | 21              | 7                  |
-  | `xs`  | 27              | 9                  |
-  | `xxs` | anything longer |                    |
-
-  Aim for the larger sizes. A `{weeks}` in a heading counts with its number filled in. A very long word can be split with a space to keep the size, as in "Autobio graphy" in `big-ego`. It is deliberate, so don't fix it.
+  Aim for short headings and short words. A `{weeks}` in a heading counts with its number filled in. A very long word can be split with a space to keep the size, as in "Autobio graphy" in `big-ego`. It is deliberate, so don't fix it.
 
 - **Subtitle length.** Aim for 55 characters or fewer, with a hard limit of 85. See the voice guide.
 - **Language and characters.** English only. Headings use Basic Latin, since the heading font (Rubik Black) is a Basic Latin subset. Subtitles use Latin-1 and the usual punctuation (curly quotes, en and em dashes, ellipsis), which is what the subtitle font (IBM Plex Sans) covers. The one exception is a deliberate glitch line, like the Korean, Japanese and Russian one in `virus-firmware`, where the fallback font is part of the joke. No emoji.
@@ -300,7 +292,7 @@ alter table habits rename column feedback_arc_started_on to arc_started_on;
 - `src/routes/index.tsx`: the celebration effect. It looks up the habit's arc and calls `pickFeedback` with the weeks since the habit's story started, or with the default feedback when the habit has no released arc.
 - `src/hooks/useHabitMutations.ts`: `create` and `update` save the arc chosen in the form. `update` sets the start date when the arc changes and clears it when the arc is cleared.
 - `src/components/ArcIcon/`: the ARC icon, shown in the dialog and in the habit form's module field. Its `expression` prop picks one of the eye animations, each a Sass partial in `expressions/` (selector and keyframes together), pulled in by `ArcIcon.module.scss`, which also holds the lid and iris basics. The names live in `expressions` in `src/helpers/feedback.ts`, so a new animation needs an entry there, a new partial and a `@use` line in the stylesheet.
-- `src/components/Feedback/`: the dialog. `Feedback.tsx` holds the fallback subtitles and picks one at random each time the dialog opens, when a message has no subtitle. `headingSize.ts` picks a font size from the heading length.
+- `src/components/Feedback/`: the dialog. `Feedback.tsx` holds the fallback subtitles and picks one at random each time the dialog opens, when a message has no subtitle. `headingMetrics.ts` passes the longest word and the length of the heading to CSS, which calculates the font size.
 - `src/components/Habit/HabitModal/FeedbackModuleField.tsx`: the checkbox and the box that shows the arc's name, with the name's decode and glitch. `src/components/Form/Switch/` is an unused switch control, kept for later.
 - `src/hooks/useOmen.ts` and `src/components/Omen/`: the rest of the omen. The hook holds its state, the start point and the vibration. `Omen` is the ring, and `omenShudder` is the class that makes the form tremble.
 - `supabase/schema.sql`: the nullable `habits.arc text` column and the `habits.arc_started_on` column.
