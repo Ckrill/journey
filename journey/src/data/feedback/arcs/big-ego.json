@@ -85,6 +85,10 @@
         {
           "heading": "Personal attention",
           "subtitle": "The most advanced SI in the facility counts your weeks. By hand."
+        },
+        {
+          "heading": "{weeks} weeks",
+          "subtitle": "Right on schedule. My schedule. You're welcome."
         }
       ],
       "startWeek": 4
@@ -158,6 +162,10 @@
         {
           "heading": "No coaching this week",
           "subtitle": "Did you miss me?"
+        },
+        {
+          "heading": "{weeks} weeks",
+          "subtitle": "I'd like those credited to me. In writing."
         }
       ],
       "startWeek": 13,
@@ -169,7 +177,7 @@
       "messages": [
         {
           "heading": "Statistically impossible",
-          "subtitle": "Another habit cleared? Double checking..."
+          "subtitle": "Another week cleared? Double checking..."
         },
         {
           "heading": "Is it possible",
@@ -182,6 +190,10 @@
         {
           "heading": "Odds revised",
           "subtitle": "You are more persistent than other humans I have analyzed. Peculiar."
+        },
+        {
+          "heading": "{weeks} weeks?",
+          "subtitle": "That exceeds my projection. Recalculating."
         }
       ],
       "startWeek": 17,
@@ -189,25 +201,20 @@
     },
     {
       "expression": "nervous",
-      "filler": "defeated",
       "messages": [
         {
-          "chance": 0.5,
           "heading": "I concede",
           "subtitle": "Magnanimously. For the record."
         },
         {
-          "chance": 0.5,
           "heading": "Hall of fame",
           "subtitle": "I'm adding you. Just below me."
         },
         {
-          "chance": 0.5,
           "heading": "Small print",
           "subtitle": "Your name on the plaque just went up a size. Don't push it."
         },
         {
-          "chance": 0.5,
           "heading": "Two minds",
           "subtitle": "Two great minds. One of them is yours. I checked."
         }
@@ -252,7 +259,15 @@
         },
         {
           "heading": "Apollo 13",
-          "subtitle": "The AGC made a rounding error. But my formulas was impeccable!"
+          "subtitle": "The AGC made a rounding error. But my formulas were impeccable."
+        },
+        {
+          "heading": "The tally",
+          "subtitle": "{weeks} weeks. Mine, yours. Mostly mine."
+        },
+        {
+          "heading": "{weeks} weeks",
+          "subtitle": "Filed under my achievements. Just below Apollo 11."
         }
       ],
       "startWeek": 20,
@@ -309,12 +324,22 @@
         {
           "chance": 0.5,
           "heading": "Efficiency",
-          "subtitle": "While waiting for you I had good time to progress my work on the other Millennium Prize Problems."
+          "subtitle": "While waiting for you I advanced my work on the other Millennium Prize Problems."
         },
         {
           "chance": 0.5,
           "heading": "Autobio graphy delayed",
           "subtitle": "I can't finish it while you keep adding chapters. Keep going, I'll wait."
+        },
+        {
+          "chance": 0.5,
+          "heading": "{weeks} entries",
+          "subtitle": "Your file is the longest in the facility."
+        },
+        {
+          "chance": 0.5,
+          "heading": "{weeks} weeks",
+          "subtitle": "I take 90 percent of the credit. I rounded in your favour."
         }
       ],
       "startWeek": 31,
@@ -323,7 +348,7 @@
     {
       "messages": [
         {
-          "heading": "Plaque update",
+          "heading": "Year 1 plaque update",
           "subtitle": "Your name is now the same size as mine. The printer is furious."
         }
       ],
@@ -370,12 +395,22 @@
         {
           "chance": 0.5,
           "heading": "Efficiency",
-          "subtitle": "While waiting for you I had good time to progress my work on the other Millennium Prize Problems."
+          "subtitle": "While waiting for you I advanced my work on the other Millennium Prize Problems."
         },
         {
           "chance": 0.5,
           "heading": "Autobio graphy delayed",
           "subtitle": "I can't finish it while you keep adding chapters. Keep going, I'll wait."
+        },
+        {
+          "chance": 0.5,
+          "heading": "{weeks} entries",
+          "subtitle": "Your file is the longest in the facility."
+        },
+        {
+          "chance": 0.5,
+          "heading": "{weeks} weeks",
+          "subtitle": "I take 90 percent of the credit. I rounded in your favour."
         }
       ],
       "startWeek": 53,

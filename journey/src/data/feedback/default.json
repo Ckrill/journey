@@ -53,17 +53,20 @@
     },
     {
       "messages": [
+        "Again and again!",
         "Amazing!",
         "Awesome!",
         "Consistent!",
+        "Doing great!",
         "Don't stop!",
         "Great!",
         "Keep going!",
         "Keep it up!",
         "Mad props!",
+        "Oh snap!",
         "Respect!",
         "Wow!",
-        "Doing great!"
+        "You came back"
       ],
       "startWeek": 4
     },
@@ -101,7 +104,8 @@
         "Never ending!",
         "So consistent!",
         "Unstop pable!",
-        "You got it!"
+        "You got it!",
+        "What's your secret?"
       ],
       "startWeek": 13
     },
