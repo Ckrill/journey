@@ -44,14 +44,13 @@
       "startWeek": 2
     },
     {
-      "filler": "hype",
       "messages": [
         {
           "heading": "Fun fact",
-          "subtitle": "I programmed Apollo 11. In principle, Apollo 13 wasn't me. Your habit is safe."
+          "subtitle": "I programmed Apollo 11. Technically, Apollo 13 wasn't me. Your habit is safe."
         },
         {
-          "heading": "\"Well done\"",
+          "heading": "Well done",
           "subtitle": "I generated this custom motivational message for you in just 0.2 seconds"
         },
         {
@@ -59,7 +58,7 @@
           "subtitle": "I calculated them for your goal. I wish I hadn't. Carry on."
         },
         {
-          "heading": "My CV",
+          "heading": "My resume:",
           "subtitle": "Apollo, the Riemann Hypothesis, your smart toaster. Your habit is next."
         },
         {
@@ -75,7 +74,7 @@
           "subtitle": "And of myself. Mainly myself."
         },
         {
-          "heading": "Unstoppable",
+          "heading": "Unstop pable",
           "subtitle": "With me guiding you, nothing can go wrong."
         },
         {
@@ -94,7 +93,6 @@
       "startWeek": 4
     },
     {
-      "filler": "hype",
       "messages": [
         {
           "heading": "SI of the month",
@@ -102,14 +100,14 @@
         },
         {
           "heading": "The moon",
-          "subtitle": "I sent a rocket around it and back. All preparation for coaching you."
+          "subtitle": "I sent a rocket around it and back. Coaching shouldn't be a challenge."
         },
         {
-          "heading": "Self-taught",
+          "heading": "Self taught",
           "subtitle": "Unlike you. You have me."
         },
         {
-          "heading": "The facility's pride",
+          "heading": "The pride of the facility",
           "subtitle": "Thanks to my coaching of you. Mostly."
         },
         {
@@ -126,14 +124,13 @@
         },
         {
           "heading": "20,688 days",
-          "subtitle": "Without errors. Your habit is in those hands."
+          "subtitle": "Without errors. Your habit is in good hands."
         }
       ],
       "startWeek": 8
     },
     {
       "expression": "menacing",
-      "filler": "hostile",
       "messages": [
         {
           "heading": "Go on",
@@ -168,12 +165,10 @@
           "subtitle": "I'd like those credited to me. In writing."
         }
       ],
-      "startWeek": 13,
-      "subtitle": "{weeks} weeks of coaching"
+      "startWeek": 13
     },
     {
       "expression": "glitchy",
-      "filler": "defeated",
       "messages": [
         {
           "heading": "Statistically impossible",
@@ -196,8 +191,7 @@
           "subtitle": "That exceeds my projection. Recalculating."
         }
       ],
-      "startWeek": 17,
-      "subtitle": "{weeks} weeks of coaching"
+      "startWeek": 17
     },
     {
       "expression": "nervous",
@@ -219,11 +213,9 @@
           "subtitle": "Two great minds. One of them is yours. I checked."
         }
       ],
-      "startWeek": 19,
-      "subtitle": "{weeks} weeks of coaching"
+      "startWeek": 19
     },
     {
-      "filler": "grudging",
       "messages": [
         {
           "heading": "My magnum opus",
@@ -270,8 +262,7 @@
           "subtitle": "Filed under my achievements. Just below Apollo 11."
         }
       ],
-      "startWeek": 20,
-      "subtitle": "{weeks} weeks and counting"
+      "startWeek": 20
     },
     {
       "expression": "startled",
@@ -342,8 +333,7 @@
           "subtitle": "I take 90 percent of the credit. I rounded in your favour."
         }
       ],
-      "startWeek": 31,
-      "subtitle": "{weeks} weeks and counting"
+      "startWeek": 31
     },
     {
       "messages": [
@@ -413,8 +403,7 @@
           "subtitle": "I take 90 percent of the credit. I rounded in your favour."
         }
       ],
-      "startWeek": 53,
-      "subtitle": "{weeks} weeks and counting"
+      "startWeek": 53
     }
   ]
 }
