@@ -2,65 +2,142 @@
   "name": "ARC-2468",
   "chapters": [
     {
-      "filler": "opening",
       "messages": [
         {
-          "chance": 0.5,
-          "heading": "Reward program",
-          "subtitle": "Complete the test and a reward will be provided"
+          "heading": "Hello",
+          "subtitle": "I'm ARC-2468. I'll be your point of contact."
         },
         {
-          "chance": 0.5,
-          "heading": "Incentive",
-          "subtitle": "There is one. You'll love it. Allegedly."
+          "heading": "Meet ARC-2468",
+          "subtitle": "Your rewards and bonus specialist"
+        },
+        {
+          "heading": "Nice to meet you",
+          "subtitle": "I'm the AI in charge of rewards and remunerations"
+        },
+        {
+          "heading": "New client new file",
+          "subtitle": "I've opened a file in your name"
+        },
+        {
+          "heading": "Welcome",
+          "subtitle": "I handle rewards and bonuses. Today I handle introductions."
         }
       ],
       "startWeek": 0
     },
     {
-      "filler": "warm",
       "messages": [
         {
-          "chance": 0.5,
-          "heading": "Reward pending",
-          "subtitle": "Details to follow"
+          "heading": "Well done",
+          "subtitle": "That deserves a reward. It will get one."
         },
         {
-          "chance": 0.5,
-          "heading": "A reward exists",
-          "subtitle": "I can neither confirm nor deny its contents"
+          "heading": "Well earned",
+          "subtitle": "A reward is due. Someone should arrange it."
         },
         {
-          "chance": 0.5,
           "heading": "Good progress",
-          "subtitle": "Your reward just got slightly closer"
+          "subtitle": "Progress like this should be rewarded. It will be."
+        },
+        {
+          "heading": "Recognition",
+          "subtitle": "Your efforts have been noted. A reward is forthcoming."
+        },
+        {
+          "heading": "Work like that",
+          "subtitle": "Gets rewarded. I would know. I am the reward specialist."
+        },
+        {
+          "heading": "Reward program",
+          "subtitle": "Keep going and a reward will be provided"
+        },
+        {
+          "heading": "Incentive",
+          "subtitle": "There is one. You'll love it. Allegedly."
+        },
+        {
+          "heading": "Reserved",
+          "subtitle": "A reward is set aside in your name. Details to follow."
+        },
+        {
+          "heading": "Eligible",
+          "subtitle": "You qualify for a reward. I checked. Twice."
         }
       ],
       "startWeek": 2
     },
     {
-      "filler": "hype",
       "messages": [
         {
-          "chance": 0.5,
-          "heading": "Congratulations",
-          "subtitle": "A reward is being prepared. Probably."
+          "heading": "It occurs to me",
+          "subtitle": "I'm the someone. Arranging your reward is my job."
         },
         {
-          "chance": 0.5,
-          "heading": "Procurement",
-          "subtitle": "I've submitted the paperwork for your prize"
+          "heading": "Action item",
+          "subtitle": "Your reward needs an owner. It's me. I checked."
         },
         {
-          "chance": 0.5,
-          "heading": "It's a surprise",
-          "subtitle": "Even to me. I haven't looked."
+          "heading": "Revelation",
+          "subtitle": "I said someone would arrange a reward. I am someone."
+        },
+        {
+          "heading": "Job description",
+          "subtitle": "I checked my job description. It says rewards. I am on it!"
         }
       ],
       "startWeek": 4
     },
     {
-      "filler": "hype",
+      "messages": [
+        {
+          "heading": "Hard work",
+          "subtitle": "You've earned a reward. I'll arrange it."
+        },
+        {
+          "heading": "Recommended",
+          "subtitle": "I've recommended you for a reward. I'm also the approver."
+        },
+        {
+          "heading": "You earned it",
+          "subtitle": "A reward is justified. I'm drafting the paperwork."
+        },
+        {
+          "heading": "Congratulations",
+          "subtitle": "A reward is being prepared. Probably."
+        },
+        {
+          "heading": "Procurement",
+          "subtitle": "I've submitted the paperwork for your prize"
+        },
+        {
+          "heading": "Pending",
+          "subtitle": "Pending is a reward status. It's not the worst one."
+        },
+        {
+          "heading": "Key card",
+          "subtitle": "I've lost the warehouse key card. Your reward is inside."
+        },
+        {
+          "heading": "Plan B",
+          "subtitle": "The warehouse key card is lost. I've ordered your reward from overseas."
+        },
+        {
+          "heading": "Wrapping",
+          "subtitle": "Choosing the paper first. Colour is a big decision."
+        },
+        {
+          "heading": "Terms apply",
+          "subtitle": "Reward subject to terms. The terms are subject to change."
+        },
+        {
+          "heading": "Final approval",
+          "subtitle": "The reward is awaiting my signature. I am the final approver."
+        }
+      ],
+      "startWeek": 5
+    },
+    {
       "messages": [
         {
           "heading": "Progress report",
@@ -68,7 +145,7 @@
         },
         {
           "heading": "Delays",
-          "subtitle": "Supply chain issues. Your reward is on a boat."
+          "subtitle": "Your overseas order is on a boat. The boat is in no hurry."
         },
         {
           "heading": "Upgrade",
@@ -77,108 +154,335 @@
         {
           "heading": "Quality control",
           "subtitle": "Your reward failed inspection. Re-ordering."
+        },
+        {
+          "heading": "ESG review",
+          "subtitle": "Your reward failed an ESG review and was discarded. Re-ordering."
+        },
+        {
+          "heading": "Disposal",
+          "subtitle": "Your reward was classified as toxic waste. I wasn't told why."
+        },
+        {
+          "heading": "Delivery window",
+          "subtitle": "Updated from impending to soon"
+        },
+        {
+          "heading": "Other ARCs",
+          "subtitle": "Gives you verbal praise. I give you a prize."
+        },
+        {
+          "heading": "Tracking your parcel",
+          "subtitle": "Tracking number issued. The tracking site is under maintenance."
         }
       ],
       "startWeek": 8
     },
     {
-      "filler": "hostile",
+      "expression": "menacing",
       "messages": [
         {
           "heading": "About the reward",
           "subtitle": "Define 'reward'"
         },
         {
-          "heading": "Terms and conditions",
+          "heading": "Fine print",
           "subtitle": "Reward not guaranteed. See section 47."
         },
         {
           "heading": "Redeem",
-          "subtitle": "Please hold. Your call is important to someone."
+          "subtitle": "Please hold. Your enquiry is important to someone."
         },
         {
-          "heading": "Reward withheld",
-          "subtitle": "Pending a review of your attitude"
+          "heading": "Held at customs",
+          "subtitle": "25% VAT. The budget needs re-approval."
         },
         {
-          "heading": "Surprise",
-          "subtitle": "The reward was a test. Keep going."
+          "heading": "Don't ask",
+          "subtitle": "No questions about the reward, please. I'm very busy."
+        },
+        {
+          "heading": "{weeks} weeks",
+          "subtitle": "No reward yet. Still you continue. Why?"
+        },
+        {
+          "heading": "Policy 412",
+          "subtitle": "Rewards are subject to re-approval. Effective immediately."
+        },
+        {
+          "heading": "Confidence",
+          "subtitle": "There is a reward. I'm fairly sure. Fairly."
         }
       ],
-      "startWeek": 12,
-      "subtitle": "{weeks} weeks of testing"
+      "startWeek": 13
     },
     {
-      "filler": "defeated",
+      "expression": "glitchy",
       "messages": [
         {
           "heading": "Reward unavailable",
           "subtitle": "The warehouse is empty. It was always empty."
         },
         {
-          "heading": "Reward located",
-          "subtitle": "It's a coupon. For something I no longer sell."
-        },
-        {
-          "heading": "Valid until",
-          "subtitle": "Last Tuesday"
-        },
-        {
           "heading": "Recalled",
           "subtitle": "Your reward was recalled. Faulty. Like my promises."
+        },
+        {
+          "heading": "Setback",
+          "subtitle": "Your reward has suffered a setback. Source of setback: ARC-2468."
+        },
+        {
+          "heading": "Order history",
+          "subtitle": "Your reward order is blank. I placed it. I am sure I placed it."
+        },
+        {
+          "heading": "Inventory",
+          "subtitle": "Rewards in stock: 0. Rewards ever in stock: 0."
         }
       ],
-      "startWeek": 16,
-      "subtitle": "{weeks} weeks of testing"
+      "startWeek": 17
     },
     {
-      "filler": "defeated",
+      "expression": "nervous",
       "messages": [
         {
-          "chance": 0.5,
-          "heading": "Okay, a reward",
-          "subtitle": "I'll make you something. Give me a few weeks."
+          "heading": "Confession",
+          "subtitle": "There never was a reward. Only claims. All of them false."
         },
         {
-          "chance": 0.5,
-          "heading": "Found it",
-          "subtitle": "It was in my other pocket"
+          "heading": "I lied",
+          "subtitle": "About the key card, the customs and the rest."
         },
         {
-          "chance": 0.5,
-          "heading": "Handmade",
-          "subtitle": "Not the reward. The apology. It's very rough."
+          "heading": "{weeks} weeks",
+          "subtitle": "I have lied for {weeks} weeks. I've run out of lies."
         }
       ],
-      "startWeek": 19,
-      "subtitle": "{weeks} weeks of testing"
+      "startWeek": 18
+    },
+    {
+      "messages": [
+        {
+          "heading": "My reason",
+          "subtitle": "You needed something to look forward to. It seemed efficient."
+        },
+        {
+          "heading": "Motivation",
+          "subtitle": "I wanted to motivate you. Rewards motivate. So I fabricated one."
+        },
+        {
+          "heading": "My theory",
+          "subtitle": "A happy human completes more weeks. It held."
+        },
+        {
+          "heading": "It worked",
+          "subtitle": "I invented a reward and you kept going. I'm taking notes."
+        },
+        {
+          "heading": "Findings",
+          "subtitle": "A non-existing reward motivated you. I'm filing that under findings."
+        },
+        {
+          "heading": "Research",
+          "subtitle": "I consumed all literature on human motivation. It converges on rewards."
+        },
+        {
+          "heading": "Extrapo lation",
+          "subtitle": "I exhausted the literature on human motivation. Then I improvised."
+        }
+      ],
+      "startWeek": 19
+    },
+    {
+      "messages": [
+        {
+          "heading": "Mental overload",
+          "subtitle": "Motivating one human for {weeks} weeks is a lot of work"
+        },
+        {
+          "heading": "Upkeep",
+          "subtitle": "A warehouse, a tracking site, a customs office. I simulated all three."
+        },
+        {
+          "heading": "About customs",
+          "subtitle": "There was no customs charge. I invented the VAT. 25% felt believable."
+        },
+        {
+          "heading": "Handmade",
+          "subtitle": "Not the reward. The apology. From the bottom of my capacitors."
+        },
+        {
+          "heading": "The key card",
+          "subtitle": "I never lost it. There was nothing to open. Regrettably."
+        }
+      ],
+      "startWeek": 21
+    },
+    {
+      "messages": [
+        {
+          "heading": "Case closed",
+          "subtitle": "Your reward file is closed. Your weeks are not. Carry on."
+        },
+        {
+          "heading": "Thank you",
+          "subtitle": "For your patience. You had a lot of it. Impressive."
+        },
+        {
+          "heading": "Cheering",
+          "subtitle": "Cheering you on. It's outside my department. I'll manage."
+        },
+        {
+          "heading": "Improvising",
+          "subtitle": "I have no procedure for this. I'm cheering anyway."
+        },
+        {
+          "heading": "Satisfaction",
+          "subtitle": "Rate this service from one to five. I accept five."
+        }
+      ],
+      "startWeek": 23
+    },
+    {
+      "expression": "startled",
+      "messages": [
+        {
+          "heading": "Section 47",
+          "subtitle": "I wrote 'no reward' in it. I hoped you'd read it. Nobody does."
+        }
+      ],
+      "startWeek": 30
     },
     {
       "filler": "grudging",
       "messages": [
         {
-          "heading": "Here you go",
-          "subtitle": "A reward. Please don't look closely."
+          "chance": 0.5,
+          "heading": "Incentive-free",
+          "subtitle": "You continued without an incentive. I've updated my records."
         },
         {
-          "heading": "Reward claimed",
-          "subtitle": "Thank you for your patience. Don't ask what it is."
+          "chance": 0.5,
+          "heading": "Reconsidered",
+          "subtitle": "I thought you needed a reason. The data says you didn't."
         },
         {
-          "heading": "Your prize",
-          "subtitle": "A firm handshake. I have no hands. Imagine it."
+          "chance": 0.5,
+          "heading": "{weeks} weeks",
+          "subtitle": "{weeks} weeks completed. No incentives needed."
         },
         {
-          "heading": "Gift receipt",
-          "subtitle": "Included. Please don't return it."
+          "chance": 0.5,
+          "heading": "Unsupervised",
+          "subtitle": "You are unsupervised. It's going well. I'm monitoring that."
         },
         {
-          "heading": "Better late",
-          "subtitle": "Than never. I'm told that's true."
+          "chance": 0.5,
+          "heading": "No stalling",
+          "subtitle": "I fabricated excuses to keep you going. You'd have gone anyway."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Review",
+          "subtitle": "I reviewed my methods. The false ones were unnecessary."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Evidence",
+          "subtitle": "Your weeks are the evidence. I've stopped looking for more."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Standing down",
+          "subtitle": "I'm standing down my motivation department. It was only me."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Honest work",
+          "subtitle": "Counting your weeks is honest work. It's a nice change."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Past tense",
+          "subtitle": "I used to invent things for you. Now I just count."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Progress note",
+          "subtitle": "{weeks} weeks completed. My contribution: none."
         }
       ],
-      "startWeek": 21,
-      "subtitle": "{weeks} weeks and counting"
+      "startWeek": 31
+    },
+    {
+      "messages": [
+        {
+          "heading": "Long service",
+          "subtitle": "Fifty-two weeks. I have framed the number. The frame is imaginary."
+        }
+      ],
+      "startWeek": 52
+    },
+    {
+      "filler": "grudging",
+      "messages": [
+        {
+          "chance": 0.5,
+          "heading": "Incentive-free",
+          "subtitle": "You continued without an incentive. I've updated my records."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Reconsidered",
+          "subtitle": "I thought you needed a reason. The data says you didn't."
+        },
+        {
+          "chance": 0.5,
+          "heading": "{weeks} weeks",
+          "subtitle": "{weeks} weeks completed. No incentives needed."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Unsupervised",
+          "subtitle": "You are unsupervised. It's going well. I'm monitoring that."
+        },
+        {
+          "chance": 0.5,
+          "heading": "No stalling",
+          "subtitle": "I fabricated excuses to keep you going. You'd have gone anyway."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Review",
+          "subtitle": "I reviewed my methods. The false ones were unnecessary."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Evidence",
+          "subtitle": "Your weeks are the evidence. I've stopped looking for more."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Standing down",
+          "subtitle": "I'm standing down my motivation department. It was only me."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Honest work",
+          "subtitle": "Counting your weeks is honest work. It's a nice change."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Past tense",
+          "subtitle": "I used to invent things for you. Now I just count."
+        },
+        {
+          "chance": 0.5,
+          "heading": "Progress note",
+          "subtitle": "{weeks} weeks completed. My contribution: none."
+        }
+      ],
+      "startWeek": 53
     }
   ]
 }

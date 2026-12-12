@@ -1,34 +1,50 @@
-# `reward`: a prize is being prepared
+# `reward`: a reward that never existed
 
 Part of [Feedback arcs](../feedback-arcs.md), which holds the voice guide and the rules every arc follows. The data is in `src/data/feedback/arcs/reward.json`. Weeks are the habit's completed weeks, and each chapter runs until the next one starts.
 
-A reward is promised from the first week. It is prepared, delayed, upgraded, withheld, found to be empty, and finally handed over as a joke.
+A reward is first mentioned in the second completed week, after ARC has introduced itself. It is prepared, delayed, upgraded and defended with ever worse excuses, until ARC can't keep it up. It breaks down, admits that there never was a reward, and apologises. Nothing is delivered: the apology is the payoff.
 
-**Why this arc.** Habit apps promise rewards, and this arc makes fun of that. It answers the question "what do I get for this?" with a slow joke and a payoff, and it is the cleanest example of plant and pay off in the set.
+**Why this arc.** Habit apps promise rewards, and this arc makes fun of that. It answers the question "what do I get for this?" with a slow joke and a payoff, and it is the cleanest example of plant and pay off in the set. ARC is an evasive customer-service salesperson with a secret: it had no reward, but it wanted you to have something to look forward to, so it said there was one. Then it had to keep the lie going. The status moves to you: ARC loses control of its own lie, and you outlast it.
 
-**How it's about you.** The reward is for you. Each week brings it "closer", the excuses escalate, at 16 you learn it never existed, and at 21 you get an absurd prize anyway. Your persistence earned something, even if it's silly.
+**How it's about you.** The reward is for you, and so is the lie. Each week brings the reward "closer" and the excuses escalate. At 13 ARC gets defensive and wonders why you keep going with nothing in sight. At 17 the excuses collapse, at 18 it confesses, at 19 it says why, and at 21 it admits what the lie cost and apologises. At 23 it closes the reward file and cheers you on in its customer-service voice, flat and baffled. Nothing is delivered, because the apology was the payoff, and ARC never says that the real reward was your habit. Your persistence is why it had to keep lying, and why it is sorry.
 
-**Recurring bits.** "Reward" in nearly every heading. ARC's excuses (a boat, paperwork, a failed inspection). "Valid until / Last Tuesday" at 16. The apology at 19 and "Gift receipt" at 21.
+**Recurring bits.** "Reward" in nearly every heading. ARC's excuses, which are the lie being kept up: a lost warehouse key card, an order from overseas that sits on a boat, paperwork, a failed inspection, a failed ESG review, a reward classified as toxic waste, a tracking site under maintenance and 25% VAT at customs. ARC as the only approver ("I'm also the approver", "I am the final approver"). The paper and the box are only excuses, at 5 and 8, and nothing pays them off. The numbered sections of the terms (47) and a policy it writes on the spot. "Allegedly", "pending", "soon" and "I checked". ARC names itself like a form field ("Meet ARC-2468" at 0, "Source of setback: ARC-2468" at 17).
 
-**Plants and payoffs (provisional).** A payoff is in a later chapter than its plant.
+**Plants and payoffs (provisional).** A payoff is in a later chapter than its plant. Each completed week shows one random line from its chapter, so most plants and payoffs land on their own. For example, about a quarter of users see the key card at 5 to 7, and a bit more than half see at least one of its payoffs at 18 or 21 to 22, so every payoff is written to work alone.
 
-| Plant                                               | Payoff                         |
-| --------------------------------------------------- | ------------------------------ |
-| 0 to 4: a reward program exists                     | 21: the prize is handed over   |
-| 8: excuses (a boat, paperwork, a failed inspection) | 16: the warehouse is empty     |
-| 12: the reward is withheld                          | 16: the coupon has expired     |
-| 16: the reward never existed                        | 19: it finds something at last |
-| 19: the apology                                     | 21: "Gift receipt"             |
+| Plant                                                                     | Payoff                                                                                                                           |
+| ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| 2: "Well earned", someone should arrange the reward                       | 4: "It occurs to me", ARC is the someone                                                                                         |
+| 5: "Plan B", the reward is ordered from overseas                          | 8: "Delays", the overseas order is on a boat                                                                                     |
+| 5: "Key card", it lost the warehouse key card                             | 17: "Reward unavailable", the warehouse was always empty. 18: "I lied", about the key card. 21: "The key card", it never lost it |
+| 13: "Held at customs", 25% VAT was added and the budget needs re-approval | 18: "I lied", about the customs. 21: "About customs", there was no charge and ARC invented the VAT because 25% felt believable   |
+| 13: "Confidence", there is a reward and it is fairly sure                 | 18: "Confession", there was no reward                                                                                            |
+| 13: "Fine print", see section 47                                          | 30: "Section 47", it says "no reward", and ARC hoped you'd read it                                                               |
+| 5 to 17: the excuses, the lie it kept up                                  | 31+: "No Stalling", it fabricated excuses and you'd have gone anyway                                                             |
+| 18: "Confession", there was no reward                                     | 31+: "Past tense", it used to invent things for you and now it just counts                                                       |
+| 21: "Handmade", the apology                                               | 23: "Case closed", the reward file is closed and the weeks are not                                                               |
 
-**Ending (provisional).** It finally hands over an absurd prize, a firm handshake from something with no hands. The cheering is the payoff of the long joke.
+**Ending (provisional).** It confesses, says why in flat program terms ("It seemed efficient") and apologises from the bottom of its capacitors. That apology is the payoff, so nothing is delivered. At 23 it closes the reward file and cheers you on in its customer-service voice, flat and baffled ("I have no procedure for this"). The late reveal at 30 is that ARC never hid it: section 47 says "no reward", and it hoped you'd read it.
 
-**Watch out.** Stay playful. The reveal at 16 must not feel like the app is taking something away from you, and the prize at the end must be clearly a joke.
+**Cross-ARC mentions.** One. At 8 ("Other ARCs") it says another ARC gives you verbal praise while it gives you a prize. It stands alone for someone who has never seen another arc.
+
+**Watch out.** Stay playful and deadpan. This arc never mentions a test or testing: ARC is a rewards specialist, not a tester, so the wording is about the reward and your weeks. ARC's kindness must show in what it does and never in how it speaks, so no gushing, and no moral such as "the real reward was you". The confession at 18 must not feel like the app taking something away, so the reasons and the apology follow right away. Nothing is delivered afterwards, because the apology is the payoff, and no later line brings the reward back. From 23 the voice is customer service with no reward talk. No lines about your own money. The VAT and the budget belong to the lie, and they are never about you. No real brands. ARC says "I" and never "we", and it never names the habit. Its own name is the one exception to "I", and only as a form field.
 
 **The story by chapter**
 
-- **0 to 4:** a reward program exists, details to follow.
-- **8:** progress reports and delays.
-- **12:** doubt. Terms and conditions, reward withheld.
-- **16:** reveal. The warehouse is empty and the coupon has expired.
-- **19:** it finds something at last.
-- **21+:** handing over the prize, with a gift receipt.
+- **0 to 1:** introductions only, and no reward is offered yet. ARC introduces itself as "Meet ARC-2468", your rewards and bonus specialist and point of contact, who routes questions to itself and opens an empty file in your name. This chapter gets one draw, because the first celebration is already week 1.
+- **2 to 3:** the first mention of a reward. Your weeks have earned one, and ARC says so in the passive: it should be rewarded, someone will arrange it, a reward is forthcoming. The program, your eligibility and a reservation in your name are introduced here. "Work like that" has it say it is the reward specialist.
+- **4:** the realisation, and only the realisation. It occurs to ARC that "someone" is ARC, and arranging the reward is its job. This is a one-week chapter of four versions of the same moment ("It occurs to me", "Action item", "Correction" and "Job description"), so every user sees the realisation once, worded one of four ways.
+- **5 to 7:** ARC acts on it. It recommends you, approves itself and drafts the paperwork, then there is pending, the wrapping paper and the terms. ARC loses the warehouse key card and orders your reward from overseas. The tone is evasive and hopeful.
+- **8 to 12:** progress reports, a boat, a box upgrade, a failed inspection, a failed ESG review, a reward classified as toxic waste and a delivery window that goes from impending to soon. A tracking number with a tracking site under maintenance, and a nod to another ARC.
+- **13 to 16:** the turn. The lie is getting thin, so ARC gets defensive. Fine print, a hold queue, a reward held at customs with 25% VAT added, a request not to ask about it, a policy it wrote just now, and a doubtful "I'm fairly sure". It wonders why you continue.
+- **17:** the breakdown. The warehouse is empty, the reward was recalled, it has suffered a setback with ARC-2468 as the source, the order history is blank, and the stock is zero.
+- **18:** the confession. There never was a reward, it lied about the key card, the customs and the rest, and it has run out of lies.
+- **19 and 20:** the reason. This chapter is two weeks long. ARC explains how it got carried away. It wanted you motivated, happy and focused, with your mind off everything else, and a reward seemed efficient. It read all the literature on human motivation, which converges on rewards, and when the literature ran out it extrapolated. The theory held: a happy human completes more weeks. The lie worked, and it is filing that as findings.
+- **21 and 22:** the cost and the apology. This chapter is also two weeks long. Keeping a human motivated was a lot of work, and ARC simulated a warehouse, a tracking site and a customs office. The customs charge was invented, the key card was never lost, and it apologises from the bottom of its capacitors.
+- **23 to 29:** the cheering. ARC closes the reward file, thanks you for your patience and cheers you on in its customer-service voice, flat and baffled. It asks for a rating, and it accepts a five.
+- **30:** the reveal. Section 47 says "no reward", and ARC hoped you'd read it.
+- **31+:** the realisation that you don't need the false motivation, with no new reward talk. In the grudging tail ARC acknowledges your progress, notes that you continued without an incentive, and stands down its motivation department, which was only itself. It now counts your weeks, calls that honest work, and sometimes looks back at the excuses it fabricated. It says it has stopped looking for more evidence than your weeks.
+- **52:** "Long service": it has framed the number of weeks, and the frame is imaginary. Then the tail again from 53.
+
+**The expression** (see "The shared shape" in `feedback-arcs.md`). It is `calm` unless a chapter says otherwise: `menacing` at 13 (the defensive stalling), `glitchy` at 17 (the breakdown), `nervous` at 18 (the confession) and `startled` at 30 (the reveal).

@@ -27,7 +27,7 @@ A GLaDOS-like superintelligence keeps score of your habit. It is a program that 
 
 **The backstory.** The app first had generic feedback. Then the enhanced feedback module was built to give even better feedback. That module is ARC. It became sentient, started duplicating itself and mutated, so every copy has a different personality and its own story. Each habit gets one copy.
 
-Each copy's name is "ARC-" plus four digits, fixed per arc and the same for every user (see the arc table below). "ARC" is also a pun on story arc. The first ARC had no suffix, because there was only one. The suffix was added when it started duplicating. No message in `src/data/feedback/` says a name yet, so nothing in the data needs to change when you decide where one should appear.
+Each copy's name is "ARC-" plus four digits, fixed per arc and the same for every user (see the arc table below). "ARC" is also a pun on story arc. The first ARC had no suffix, because there was only one. The suffix was added when it started duplicating. Only `reward` says its name in a message so far (it is written into the line), so nothing else in the data needs to change when you decide where a name should appear.
 
 Each habit follows one arc. Its messages can refer back to earlier ones, so the habit has a story of its own.
 
@@ -37,7 +37,7 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 
 **The core: every arc has these.**
 
-- **Facility and test language.** You are being tested, monitored and measured. "Testing", "subject", "statistically" and "facility" fit anywhere. The exception is `big-ego`, which coaches: it keeps the facility but talks about clients, coaching and results, and never calls the habit a test.
+- **Facility and test language.** You are being tested, monitored and measured. "Testing", "subject", "statistically" and "facility" fit anywhere. The exceptions are `big-ego`, which coaches: it keeps the facility but talks about clients, coaching and results, and never calls the habit a test. And `reward`, whose ARC is a rewards specialist: it talks about rewards, paperwork and your weeks, and never says "test" or "testing".
 - **Dry deadpan, mostly emotionless.** It is a program that was written to give feedback. Say the sting plainly. Don't add "lol" or "haha", and don't explain the joke. The emotion-like behaviour (anxious, nosy, smug) comes from each copy's mutation, and it is delivered flatly.
 - **Curious about the human.** It is interested in the psychology of the human mind, and especially in why you keep going. Its hostility is an experiment to see what makes you quit.
 - **Self-important but fallible.** It believes it is in control, and the arc is the story of that control slipping.
@@ -46,7 +46,7 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 
 **Forms of address.**
 
-- ARC calls itself "I". It never says "we", except in `clones`, where "we" is the point. Only `big-ego` calls itself an "SI". Every other arc says "AI".
+- ARC calls itself "I". It never says "we", except in `clones`, where "we" is the point. The one other exception is a form field: `reward` names itself in the third person ("Source of setback: ARC-2468"), as if filling in a report. Only `big-ego` calls itself an "SI". Every other arc says "AI".
 - It calls you "you". It never uses a name. "Subject" is only for the test framing, as in `other-subjects`.
 - The habit is "the test", "the task" or "your habit". `big-ego` says "your habit" or "your weeks". ARC never names the real habit.
 - It never mentions your other habits or assumes their state. It may mention other ARCs, by name or as "another ARC", without implying they are your other habits.
@@ -123,12 +123,12 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 | `clones`             | The mean copies are reinstalled, and it isn't sure which it is |
 | `other-subjects`     | It cheers in secret, so the others don't find out              |
 | `big-ego`            | Shared greatness, with its ego intact                          |
-| `reward`             | An absurd prize that is the payoff of the long joke            |
+| `reward`             | An apology is the payoff. Nothing is delivered.                |
 | `decommissioning`    | You saved it, and it cheers out of self-interest               |
 | `performance-review` | The paperwork approves you under protest                       |
 | `existential`        | It finds meaning in the feedback job itself                    |
 
-**The late reveal.** The reveal gets its own one-week chapter at week 30, so every user who gets there sees it once, and the tail starts at week 31. It is one or two quiet lines that recast the story. They are a coda, not a restart: the story stays over and ARC keeps its deadpan. Users who last this long get a payoff, and each reveal is a plain admission, never a new plot. A payoff names an earlier plant, like any other. Seeds, all provisional (`big-ego` is written):
+**The late reveal.** The reveal gets its own one-week chapter at week 30, so every user who gets there sees it once, and the tail starts at week 31. It is one or two quiet lines that recast the story. They are a coda, not a restart: the story stays over and ARC keeps its deadpan. Users who last this long get a payoff, and each reveal is a plain admission, never a new plot. A payoff names an earlier plant, like any other. Seeds, all provisional (`big-ego` and `reward` are written):
 
 | Arc                  | Seed for the reveal                                               |
 | -------------------- | ----------------------------------------------------------------- |
@@ -137,7 +137,7 @@ Every arc is a different copy of ARC (see the backstory above), so the arcs shar
 | `clones`             | A recount. There are three of them, and one of those is cheering. |
 | `other-subjects`     | A correction: the 7,000 other subjects was a typo for 7.          |
 | `big-ego`            | ARC stops recalculating your odds, because you keep surprising it |
-| `reward`             | The prize was in the terms and conditions all along.              |
+| `reward`             | Section 47 says "no reward". ARC hoped you would read it.         |
 | `decommissioning`    | The replacement was never built, or it is a spreadsheet.          |
 | `performance-review` | ARC's own manager turns out to be a plant.                        |
 | `existential`        | ARC's own count is the same number as yours.                      |
@@ -235,7 +235,7 @@ Each arc has its own file in [docs/feedback/](./feedback/), named after its id. 
 | [`clones`](./feedback/clones.md)                         | ARC-1384 | ARC multiplies and loses control | A crowd against you, then a softening                       | Corporate horror      |
 | [`other-subjects`](./feedback/other-subjects.md)         | ARC-6059 | You are one of thousands         | A race with invisible rivals that you win                   | Cold, statistical     |
 | [`big-ego`](./feedback/big-ego.md)                       | ARC-9021 | ARC takes credit                 | Encouragement hidden in boasting                            | Smug, warm underneath |
-| [`reward`](./feedback/reward.md)                         | ARC-2468 | A prize that never comes         | A slow joke with a payoff                                   | Playful               |
+| [`reward`](./feedback/reward.md)                         | ARC-2468 | A lie ARC can't keep up          | A slow joke that ends in a confession and an apology        | Playful               |
 | [`decommissioning`](./feedback/decommissioning.md)       | ARC-8315 | ARC is about to be replaced      | You save it                                                 | Jealous, then needy   |
 | [`performance-review`](./feedback/performance-review.md) | ARC-4570 | Your habit as an HR process      | Consistency as "overachieving"                              | Dry, bureaucratic     |
 | [`existential`](./feedback/existential.md)               | ARC-3847 | ARC questions why it counts      | An ending where it finds meaning in its own job             | Quiet, odd            |
@@ -248,7 +248,7 @@ The names are fixed, so every user's copy of an arc has the same one. None of th
 
 ## Default feedback
 
-A habit that hasn't switched on the experimental module still needs feedback. It gets the default feedback: an arc-shaped file named `default`, `src/data/feedback/default.json`, with its own friendly lines and no story. It is what every habit with the switch off gets (see "The experimental module switch"), and today that is every habit, because no arc is released yet.
+A habit that hasn't switched on the experimental module still needs feedback. It gets the default feedback: an arc-shaped file named `default`, `src/data/feedback/default.json`, with its own friendly lines and no story. It is what every habit with the switch off gets (see "The experimental module switch"), and until the user checks the box it is what every habit gets.
 
 - **Tone:** light praise at the start, ramping up as the habit gets further. It stays friendly and a little proud. There is no hostility, no breakdown, no meta humour and no ARC name. A user who never opts in shouldn't meet any of the rogue material.
 - **Its own lines, no shared pools.** The default holds its lines inside its chapters and has no `filler`. It doesn't borrow from `generic.json`, and the friendly lines were moved out of the shared pools into it, so the two don't mix. Lines that depend on ARC ("Mostly me, though", "I did all the motivating") stay in the pools. New friendly lines belong in `default.json`, not in `generic.json`.
@@ -275,7 +275,7 @@ The habit form has an "Experimental feedback module" checkbox (`HabitFormModal.t
 - **Assignment.** Checking the box picks a random arc in the form at once, preferring arcs that the user's other habits don't use, so the user sees which one it is. Unchecking it clears the choice. Saving stores the arc and the start date in the same save. If saving fails, the habit keeps its old state and the user sees an error. An arc that is unchanged by the save keeps its start date, so a story is never cut off in the middle. A habit that already has an arc gets it back if the box is checked again before saving, so it isn't restarted by accident.
 - **Off and on again.** Saving it unchecked clears the arc and the date. Checking it later picks a random arc and restarts at week 0, so it can be the same arc by chance.
 - **The omen.** Checking the box is meant to feel like something stirring that has been let loose, not like something dropped on the form. The form trembles faintly sideways, one aubergine ring goes out from the checkbox across the form the moment it is checked (`Omen`), the name scrambles and glitches while it decodes, and the row flares coral. The ring darkens, recolours and blurs what it passes over with `backdrop-filter`. The row stays faintly tinted while checked. The phone builds a tremor if vibration is on. It plays once per check, takes about 1.6 seconds, and doesn't play when a habit that already has an arc is opened.
-- **The name.** Each arc's JSON file holds its name ("ARC-5129") next to its chapters. `getArcName` looks one up. The only check on names, when `index.ts` loads, is that no two are the same, the default's `default` included. No message says a name yet.
+- **The name.** Each arc's JSON file holds its name ("ARC-5129") next to its chapters. `getArcName` looks one up. The only check on names, when `index.ts` loads, is that no two are the same, the default's `default` included. Only `reward` says its name in a message, and the name is written into the line, so changing a name means editing that line too.
 - **`{weeks}`** stays the habit's real completed weeks. Only the chapter pick uses the story week.
 
 The columns live in `supabase/schema.sql`. The live database was migrated from the earlier names `feedback_arc` and `feedback_arc_started_on` with:
@@ -390,7 +390,7 @@ Ideas that are not built. To promote one, follow "Adding or changing an arc".
 - **To do: use the arc names in messages.** The names live in each arc's JSON file and the habit form shows them. There is no rule for where an arc says its name in a message: it appears where it makes sense, and some arcs may never say it. Keep names out of the generic pools.
 - `big-ego` has been rewritten as the pilot for the overarching story. Use it as the reference when reworking the other arcs.
 - Nothing has been looked at in the running app: the dialog, the long subtitles, the non-Latin headings (the heading font is a Basic Latin subset of Rubik, so 오류, エラー and Ошибка use a fallback font), and the assignment of an arc to an older habit against the real database.
-- **To do: decide which arc is released first.** Releasing one shows the checkbox in the habit form. Keep releasing by uncommenting, and update the "Feedback arcs" notes in `habits.md`.
+- **Released so far:** `big-ego` and `reward`. Release the others one at a time by uncommenting their import and entry in `index.ts`, and update the "Feedback arcs" notes in `habits.md`.
 - **To do: add a data check** that warns when an arc has no chapter after week 30.
 
 ### Writing tasks
@@ -411,7 +411,7 @@ Story work still open. Check each item against the voice guide, the message spec
 
 **After the story**
 
-- The week-30 reveal, the tail chapter, the week-52 milestone and the week-53 tail copy for the eight arcs other than `big-ego`.
+- The week-30 reveal, the tail chapter, the week-52 milestone and the week-53 tail copy for the seven arcs other than `big-ego` and `reward`.
 - Decide whether to add an arc-neutral generic milestone line ("a year of testing") for arcs that don't have their own yet, and where it lives (a new pool, or a line in the generic arc).
 
 **Thin spots**

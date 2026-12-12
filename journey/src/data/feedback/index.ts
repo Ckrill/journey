@@ -5,6 +5,7 @@ import type { Arc, FeedbackPools } from '../../helpers/feedback';
 
 // Data
 import bigEgo from './arcs/big-ego.json';
+import reward from './arcs/reward.json';
 import defaultFeedback from './default.json';
 import generic from './generic.json';
 // import clones from './arcs/clones.json';
@@ -13,7 +14,6 @@ import generic from './generic.json';
 // import otherSubjects from './arcs/other-subjects.json';
 // import performanceReview from './arcs/performance-review.json';
 // import phoneHack from './arcs/phone-hack.json';
-// import reward from './arcs/reward.json';
 // import virusFirmware from './arcs/virus-firmware.json';
 
 export const feedbackPools: FeedbackPools = generic;
@@ -21,13 +21,13 @@ export const feedbackPools: FeedbackPools = generic;
 // The ids are stored on habits (habits.arc), so don't rename them.
 const arcs: Record<string, Arc> = {
   'big-ego': bigEgo,
+  reward,
   // clones,
   // decommissioning,
   // existential,
   // 'other-subjects': otherSubjects,
   // 'performance-review': performanceReview,
   // 'phone-hack': phoneHack,
-  // reward,
   // 'virus-firmware': virusFirmware,
 };
 
