@@ -45,9 +45,7 @@ export interface Arc {
 
 export type FeedbackPools = Partial<Record<string, PoolEntry[]>>;
 
-const random = () =>
-  // eslint-disable-next-line sonarjs/pseudo-random
-  Math.random();
+const random = () => Math.random();
 
 export function pickRandom<T>(items: readonly [T, ...T[]]): T;
 export function pickRandom<T>(items: readonly T[]): T | undefined;

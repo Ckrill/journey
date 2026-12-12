@@ -40,12 +40,10 @@ interface Spray {
 
 /** Rolls a random turn and size so no two sprays look the same. */
 const rollSpray = (id: number, immediate: boolean): Spray => ({
-  /* eslint-disable sonarjs/pseudo-random -- Only used for decoration. */
   angle: Math.random() * 360,
   id,
   immediate,
   reach: 0.75 + Math.random() * 0.6,
-  /* eslint-enable sonarjs/pseudo-random */
 });
 
 /**
