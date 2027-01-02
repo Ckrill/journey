@@ -305,15 +305,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ecies/ciphers@npm:^0.2.7":
-  version: 0.2.7
-  resolution: "@ecies/ciphers@npm:0.2.7"
-  peerDependencies:
-    "@noble/ciphers": ^1.1.3
-  checksum: 10/f001e886c4f35b0299c97676cef3129c0a9a63db4d5a3243602f2d39bcf23f853958c567cf1100ea13be578abd455a42e45117e4fbb169327d1c79c62aac4fba
-  languageName: node
-  linkType: hard
-
 "@emnapi/core@npm:2.0.0-beta.3":
   version: 2.0.0-beta.3
   resolution: "@emnapi/core@npm:2.0.0-beta.3"
@@ -769,29 +760,6 @@ __metadata:
     "@emnapi/core": ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
     "@emnapi/runtime": ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
   checksum: 10/e95ccbdeaab96c5f7e6e11c6bb3deb4ed47a795188990f6a025488d8611b82aa2c6c24f3017a6c04747fa4a5975962ed59bb89a44540431a52dac770a8afc165
-  languageName: node
-  linkType: hard
-
-"@noble/ciphers@npm:^1.3.0":
-  version: 1.3.0
-  resolution: "@noble/ciphers@npm:1.3.0"
-  checksum: 10/051660051e3e9e2ca5fb9dece2885532b56b7e62946f89afa7284a0fb8bc02e2bd1c06554dba68162ff42d295b54026456084198610f63c296873b2f1cd7a586
-  languageName: node
-  linkType: hard
-
-"@noble/curves@npm:^1.9.7":
-  version: 1.9.7
-  resolution: "@noble/curves@npm:1.9.7"
-  dependencies:
-    "@noble/hashes": "npm:1.8.0"
-  checksum: 10/3cfe2735ea94972988ca9e217e0ebb2044372a7160b2079bf885da789492a6291fc8bf76ca3d8bf8dee477847ee2d6fac267d1e6c4f555054059f5e8c4865d44
-  languageName: node
-  linkType: hard
-
-"@noble/hashes@npm:1.8.0, @noble/hashes@npm:^1.8.0":
-  version: 1.8.0
-  resolution: "@noble/hashes@npm:1.8.0"
-  checksum: 10/474b7f56bc6fb2d5b3a42132561e221b0ea4f91e590f4655312ca13667840896b34195e2b53b7f097ec080a1fdd3b58d902c2a8d0fbdf51d2e238b53808a177e
   languageName: node
   linkType: hard
 
@@ -1633,58 +1601,58 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@supabase/cli-darwin-arm64@npm:2.122.1":
-  version: 2.122.1
-  resolution: "@supabase/cli-darwin-arm64@npm:2.122.1"
+"@supabase/cli-darwin-arm64@npm:3.8.0":
+  version: 3.8.0
+  resolution: "@supabase/cli-darwin-arm64@npm:3.8.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@supabase/cli-darwin-x64@npm:2.122.1":
-  version: 2.122.1
-  resolution: "@supabase/cli-darwin-x64@npm:2.122.1"
+"@supabase/cli-darwin-x64@npm:3.8.0":
+  version: 3.8.0
+  resolution: "@supabase/cli-darwin-x64@npm:3.8.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@supabase/cli-linux-arm64-musl@npm:2.122.1":
-  version: 2.122.1
-  resolution: "@supabase/cli-linux-arm64-musl@npm:2.122.1"
+"@supabase/cli-linux-arm64-musl@npm:3.8.0":
+  version: 3.8.0
+  resolution: "@supabase/cli-linux-arm64-musl@npm:3.8.0"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@supabase/cli-linux-arm64@npm:2.122.1":
-  version: 2.122.1
-  resolution: "@supabase/cli-linux-arm64@npm:2.122.1"
+"@supabase/cli-linux-arm64@npm:3.8.0":
+  version: 3.8.0
+  resolution: "@supabase/cli-linux-arm64@npm:3.8.0"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@supabase/cli-linux-x64-musl@npm:2.122.1":
-  version: 2.122.1
-  resolution: "@supabase/cli-linux-x64-musl@npm:2.122.1"
+"@supabase/cli-linux-x64-musl@npm:3.8.0":
+  version: 3.8.0
+  resolution: "@supabase/cli-linux-x64-musl@npm:3.8.0"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@supabase/cli-linux-x64@npm:2.122.1":
-  version: 2.122.1
-  resolution: "@supabase/cli-linux-x64@npm:2.122.1"
+"@supabase/cli-linux-x64@npm:3.8.0":
+  version: 3.8.0
+  resolution: "@supabase/cli-linux-x64@npm:3.8.0"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@supabase/cli-windows-arm64@npm:2.122.1":
-  version: 2.122.1
-  resolution: "@supabase/cli-windows-arm64@npm:2.122.1"
+"@supabase/cli-windows-arm64@npm:3.8.0":
+  version: 3.8.0
+  resolution: "@supabase/cli-windows-arm64@npm:3.8.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@supabase/cli-windows-x64@npm:2.122.1":
-  version: 2.122.1
-  resolution: "@supabase/cli-windows-x64@npm:2.122.1"
+"@supabase/cli-windows-x64@npm:3.8.0":
+  version: 3.8.0
+  resolution: "@supabase/cli-windows-x64@npm:3.8.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -2587,18 +2555,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eciesjs@npm:^0.5.0":
-  version: 0.5.1
-  resolution: "eciesjs@npm:0.5.1"
-  dependencies:
-    "@ecies/ciphers": "npm:^0.2.7"
-    "@noble/ciphers": "npm:^1.3.0"
-    "@noble/curves": "npm:^1.9.7"
-    "@noble/hashes": "npm:^1.8.0"
-  checksum: 10/b983550385f07e741b97e5415c0686b88a8ea616d8b7af0b58a819d71e6c71f643aaba788922d581546785b50253d359d7c27eeabf0f23a65be528c96dff369f
-  languageName: node
-  linkType: hard
-
 "electron-to-chromium@npm:^1.5.486":
   version: 1.5.501
   resolution: "electron-to-chromium@npm:1.5.501"
@@ -3332,13 +3288,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jose@npm:^6.2.10":
-  version: 6.3.0
-  resolution: "jose@npm:6.3.0"
-  checksum: 10/b687dcc068dc38016948f4d987667bd7d593489b67b795948a7e2b24e5a4e4770cd6cd02c26297d2ac66fb6c246c69bc0bc2b9a3577161b40b6ace4a39c653ed
-  languageName: node
-  linkType: hard
-
 "journey@workspace:.":
   version: 0.0.0-use.local
   resolution: "journey@workspace:."
@@ -3382,7 +3331,7 @@ __metadata:
     stylelint-config-recess-order: "npm:^7.10.2"
     stylelint-config-standard-scss: "npm:^18.0.0"
     stylelint-order: "npm:^9.0.0"
-    supabase: "npm:^2.122.1"
+    supabase: "npm:^3.8.0"
     temporal-polyfill: "npm:^1.0.9"
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.77.0"
@@ -4954,20 +4903,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"supabase@npm:^2.122.1":
-  version: 2.122.1
-  resolution: "supabase@npm:2.122.1"
+"supabase@npm:^3.8.0":
+  version: 3.8.0
+  resolution: "supabase@npm:3.8.0"
   dependencies:
-    "@supabase/cli-darwin-arm64": "npm:2.122.1"
-    "@supabase/cli-darwin-x64": "npm:2.122.1"
-    "@supabase/cli-linux-arm64": "npm:2.122.1"
-    "@supabase/cli-linux-arm64-musl": "npm:2.122.1"
-    "@supabase/cli-linux-x64": "npm:2.122.1"
-    "@supabase/cli-linux-x64-musl": "npm:2.122.1"
-    "@supabase/cli-windows-arm64": "npm:2.122.1"
-    "@supabase/cli-windows-x64": "npm:2.122.1"
-    eciesjs: "npm:^0.5.0"
-    jose: "npm:^6.2.10"
+    "@supabase/cli-darwin-arm64": "npm:3.8.0"
+    "@supabase/cli-darwin-x64": "npm:3.8.0"
+    "@supabase/cli-linux-arm64": "npm:3.8.0"
+    "@supabase/cli-linux-arm64-musl": "npm:3.8.0"
+    "@supabase/cli-linux-x64": "npm:3.8.0"
+    "@supabase/cli-linux-x64-musl": "npm:3.8.0"
+    "@supabase/cli-windows-arm64": "npm:3.8.0"
+    "@supabase/cli-windows-x64": "npm:3.8.0"
   dependenciesMeta:
     "@supabase/cli-darwin-arm64":
       optional: true
@@ -4987,7 +4934,7 @@ __metadata:
       optional: true
   bin:
     supabase: dist/supabase.js
-  checksum: 10/6c41750ba50037dff46886edc3e4d54da81b0d52abc1aceb1c44504e253b0562570d63c6b8fa58ab0622a3de9fbc4ea41b527a49e5cad38d1867f8448ae5ee0a
+  checksum: 10/dc3bbd1f303e8f1f7e0469c29251c66e097351b916c8eb47891613338a03d0ff5aa6fcaf47682940e8a7e1996bfbcf3d6c7a6058773fa86a43257bf4ee3f72f9
   languageName: node
   linkType: hard
 

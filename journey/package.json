@@ -8,7 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "gen:types": "supabase gen types typescript --project-id iywutqjtpeersutylvmd --schema public > src/types/database.types.ts",
+    "gen:types": "supabase gen types typescript --remote=iywutqjtpeersutylvmd --schema public > src/types/database.types.ts",
     "format": "oxfmt --list-different",
     "format:fix": "oxfmt",
     "lint": "yarn lint:css && yarn lint:js",
@@ -63,7 +63,7 @@
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-standard-scss": "^18.0.0",
     "stylelint-order": "^9.0.0",
-    "supabase": "^2.122.1",
+    "supabase": "^3.8.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.77.0",
     "vite": "^8.4.6"
